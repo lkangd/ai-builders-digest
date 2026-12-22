@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="index,follow" />
+  <meta name="gt-edition" content="official" />
+  <meta name="gt-date" content="2026-12-22" />
+  <meta name="gt-label" content="2026-12-22" />
+  
+  <title>GitHub Trending 精选 — 2026-12-22</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7f7f7; color: #222222; font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: #ff385c; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 72px; }
+    .banner { background: #fff1f2; border: 1px solid #ffd5dc; border-radius: 14px; padding: 14px 16px; }
+    .banner strong { display: block; color: #ff385c; font-size: 14px; line-height: 1.5; }
+    .banner p, .source p, .block p, .mention p, .intro p, .lede p { margin: 8px 0 0; font-size: 15px; line-height: 1.75; color: #3f3f3f; }
+    .path { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+    .mast { margin: 22px 0 8px; }
+    .pill { display: inline-block; background: #fff1f2; color: #ff385c; border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700; }
+    h1 { margin: 12px 0 0; font-size: 32px; line-height: 1.25; font-weight: 600; letter-spacing: -0.03em; }
+    .sub { margin: 8px 0 0; color: #6a6a6a; font-size: 15px; line-height: 1.5; }
+    h2 { margin: 0 0 8px; font-size: 20px; line-height: 1.35; font-weight: 600; }
+    h3 { margin: 0; font-size: 20px; line-height: 1.35; font-weight: 600; }
+    h3 a, .repo a { text-decoration: none; }
+    h3 a:hover, .repo a:hover, .toc a:hover { text-decoration: underline; }
+    .card { background: #ffffff; border: 1px solid #ebebeb; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); padding: 22px 24px; margin-top: 14px; }
+    .featured { box-shadow: inset 3px 0 0 #ff385c, 0 2px 8px rgba(0,0,0,0.04); }
+    .kicker { margin: 0 0 6px; font-size: 12px; font-weight: 700; color: #6a6a6a; }
+    .pick-head { display: flex; gap: 14px; align-items: flex-start; }
+    .rank { flex: 0 0 auto; width: 36px; height: 36px; border-radius: 999px; background: #fff1f2; color: #ff385c; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+    .repo, .recorded-title, .as-recorded, .license, .mention-metrics { margin: 6px 0 0; color: #6a6a6a; font-size: 13px; line-height: 1.6; word-break: break-word; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .badge { background: #f7f7f7; border-radius: 999px; padding: 3px 8px; font-size: 12px; font-weight: 600; color: #222222; }
+    .metrics { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
+    .metric { min-width: 108px; border: 1px solid #ebebeb; border-radius: 10px; padding: 10px 12px; background: #ffffff; }
+    .metric dt { margin: 0; font-size: 11px; font-weight: 700; color: #6a6a6a; }
+    .metric dd { margin: 4px 0 0; font-size: 18px; line-height: 1.2; font-weight: 700; }
+    .block { margin-top: 16px; }
+    .block h4 { margin: 0; font-size: 13px; }
+    .fact, .try { border-radius: 10px; padding: 12px 14px; }
+    .fact { background: #f7f7f7; }
+    .try { background: #fff1f2; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; }
+    .toc a { font-size: 14px; font-weight: 600; text-decoration: none; }
+    .mention { padding: 16px 0; border-top: 1px solid #ebebeb; }
+    .mention:first-of-type { border-top: 0; padding-top: 0; }
+    .mention h3 { font-size: 16px; }
+    footer { margin-top: 18px; color: #6a6a6a; font-size: 13px; line-height: 1.7; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; background: #f7f7f7; border-radius: 4px; padding: 0 4px; }
+    @media (max-width: 640px) {
+      .wrap { padding: 16px 14px 48px; }
+      h1 { font-size: 26px; }
+      .card { padding: 16px; }
+      .metric { min-width: calc(50% - 8px); flex: 1 1 calc(50% - 8px); }
+      .metric dd { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" data-gt-page="issue">
+    
+    <header class="mast">
+      <span class="pill">独立精选 · 不是 GitHub 官方界面</span>
+      <h1>GitHub Trending 精选</h1>
+      <p class="sub">2026-12-22</p>
+    </header>
+    <section class="card source">
+      <h2>榜单从哪里来</h2>
+      <p>唯一榜单事实来源是 GitHub 官方 Trending，范围是每日、所有编程语言。本页不另排榜，也不把 star 热度写成成熟度。</p>
+      <p><a href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">https://github.com/trending?since=daily</a></p>
+      <p>采集时间 <time datetime="2026-12-22T08:22:06+08:00">2026-12-22 08:22</time>（Asia/Shanghai，CST）。当日页面列出 15 个仓库，这里展开 7 个，点名 8 个。</p>
+    </section>
+    <section class="card intro">
+      <h2>今天怎么读</h2>
+      <p>这是 2026-12-22 的 GitHub Trending 精选。榜单来自官方每日页面（所有编程语言）：<a href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">https://github.com/trending?since=daily</a> ，采集时间为 2026-12-22 08:22（Asia/Shanghai，CST）。当日页面共列出 15 个仓库。上一期正式刊是 2026-12-21，采集时间为 2026-12-21 08:22（Asia/Shanghai，CST）。与近期各期相比，NVIDIA/garak、deepseek-ai/3FS、affaan-m/ECC、scenario-labs/skills 与 MengTo/Skills 为近期首次展开；1jehuang/jcode 与 fastrepl/anarlog 昨日已展开，今日仍有较多实质提交，故保留为精简追踪项说明新增变化。昨日转入点名的 Leonxlnx/cinetic 今日虽升至榜首，但自 2026-12-19 后无新增提交；HiveForensics-AI/knolo-core 昨日以来仅有 5 笔例行维护提交，两者均转入文末点名。其余 6 个偏向嵌入式固件、渗透测试、三维人体视觉、语音多媒体或金融交易的仓库在文末客观列出。下面展开项里的语言、star 总数和「今日新增」均引自榜单页面当时显示的数字；榜单行未显示许可证，因此指标里不填写许可证。这是独立精选，不是 GitHub 官方界面。不要把热度当成成熟度。</p>
+    </section>
+    <section class="card lede featured">
+      <p class="kicker">开头先看</p>
+      <h2>今天值得先打开的</h2>
+      <p>今天最值得先看的是两个分别落在「LLM 应用安全测试」与「AI 训推存储基础设施」的新展开项目：garak 与 3FS。garak（NVIDIA/garak）在今日榜单排第 7，README 自述是面向大语言模型应用的漏洞扫描与红队评估工具，内置超过 190 项探针，覆盖提示词注入、数据泄露、幻觉、越狱与有害输出等风险，既可测裸模型也可测带护栏和工具调用的完整应用。3FS（deepseek-ai/3FS）排第 13，README 自述是面向 AI 训练与推理负载的高性能分布式文件系统，利用现代 SSD 与 RDMA 提供共享存储层；其默认分支 vnext 在 main 基础上新增纠删码（EC）支持以及直接通过 chunk API 访问存储服务的专用 KVCache 客户端。以上能力描述来自项目自述，许可证、分支、提交与版本记录来自 GitHub 公开元数据，本报告未安装或运行这两个项目。</p>
+    </section>
+    <nav class="toc" aria-label="本页目录"><a href="#pick-1">1 garak</a><a href="#pick-2">2 3FS</a><a href="#pick-3">3 ECC</a><a href="#pick-4">4 Scenario Agent Skills</a><a href="#pick-5">5 MengTo/Skills</a><a href="#pick-6">6 jcode</a><a href="#pick-7">7 anarlog</a><a href="#mentions">其余点名</a></nav>
+    <article class="card pick featured" id="pick-1">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">1</div>
+      <div>
+        <h3><a href="https://github.com/NVIDIA/garak" target="_blank" rel="noopener noreferrer">garak</a></h3>
+        <p class="repo"><a href="https://github.com/NVIDIA/garak" target="_blank" rel="noopener noreferrer">https://github.com/NVIDIA/garak</a></p>
+        <div class="badges"><span class="badge">先看</span></div>
+        
+        
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>11,871</dd></div><div class="metric"><dt>今日新增</dt><dd>+678</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 11,871 stars · 今日 +678</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 garak（Generative AI Red-teaming &amp; Assessment Kit）是一款 LLM 漏洞扫描器，定位类似安全领域的 nmap 或 Metasploit，用于系统性检测大语言模型应用是否会出现非预期失效。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 称已内置 190 余种探针并持续扩充，覆盖幻觉、数据泄露、提示词注入、虚假信息、毒性输出与越狱等弱点；支持静态、动态与自适应探针组合，可直接对接裸模型，也可测试带护栏和工具链的完整应用。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对正在把 LLM 接入生产或内部工具的工程团队来说，它提供了一套开源、可重复执行的自动化红队基线，有助于在上线前或模型升级后批量回归安全与合规边界，而不只依赖零散人工抽测。</p>
+  </section>
+    
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2023-05-10，默认分支为 main，许可证为 Apache-2.0；最新 Release 为 v0.18.0（2026-12-04 发布），最近推送时间为 2026-12-17，昨日采集以来默认分支无新增提交，今日上榜并非当日新版本驱动。本报告未实际运行扫描或验证检出率。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>先对照 README 与探针列表挑选与自家业务最相关的 1–2 类（如 prompt injection 或数据泄露），在非生产测试环境对单个模型端点跑一次小范围探针演练，观察报告格式与误报情况后再决定是否接入 CI。</p>
+  </section>
+  </article><article class="card pick featured" id="pick-2">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">2</div>
+      <div>
+        <h3><a href="https://github.com/deepseek-ai/3FS" target="_blank" rel="noopener noreferrer">3FS</a></h3>
+        <p class="repo"><a href="https://github.com/deepseek-ai/3FS" target="_blank" rel="noopener noreferrer">https://github.com/deepseek-ai/3FS</a></p>
+        <div class="badges"><span class="badge">先看</span></div>
+        
+        
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>C++</dd></div><div class="metric"><dt>Star 总数</dt><dd>11,590</dd></div><div class="metric"><dt>今日新增</dt><dd>+396</dd></div></dl>
+    <p class="as-recorded">榜单实录：C++ · 11,590 stars · 今日 +396</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 3FS 是面向 AI 训练与推理负载设计的高性能分布式文件系统，借助现代 SSD 与 RDMA 网络提供统一共享存储层，简化分布式 AI 应用的数据访问。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 介绍其采用存算分离架构与 CRAQ 强一致性协议，元数据服务无状态并基于事务型 KV（如 FoundationDB），同时提供 FUSE 与用户态 USRBIO 接口；默认分支 vnext 较 main 新增纠删码（EC）支持，以及绕过常规文件接口、直接经 chunk API 读写存储服务的专用 KVCache 客户端。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对关注大模型训练吞吐、Checkpoint 读写与推理 KVCache 卸载的基础设施工程师，仓库与随附论文提供了可研读的工业级存储架构实现，尤其适合对照学习 KVCache 直连块接口与强一致分布式设计。</p>
+  </section>
+    
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2025-02-27，许可证为 MIT，当前默认分支为 vnext，无 GitHub Release 记录；最近推送时间为 2026-12-21T10:01Z，昨日采集以来有 1 笔提交（docs(build): update minimum Rust version to 1.95 (#510)）。本报告未搭建集群或复现吞吐数据。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>不建议直接在个人开发机部署整套 RDMA 集群；最轻量的入门方式是先阅读根目录 README、docs/3fs_paper.pdf 与 src/client/kvcache/lib/README.md，评估其架构思路与自身基础设施瓶颈的匹配度。</p>
+  </section>
+  </article><article class="card pick" id="pick-3">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">3</div>
+      <div>
+        <h3><a href="https://github.com/affaan-m/ECC" target="_blank" rel="noopener noreferrer">ECC</a></h3>
+        <p class="repo"><a href="https://github.com/affaan-m/ECC" target="_blank" rel="noopener noreferrer">https://github.com/affaan-m/ECC</a></p>
+        
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://ecc.tools" target="_blank" rel="noopener noreferrer">https://ecc.tools</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>JavaScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>326,304</dd></div><div class="metric"><dt>今日新增</dt><dd>+616</dd></div></dl>
+    <p class="as-recorded">榜单实录：JavaScript · 326,304 stars · 今日 +616</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>仓库简介与 README 自述 ECC 是面向 Claude Code、Codex、Opencode、Cursor 等编码代理的 harness 性能优化与配置体系，整合了 skills、instincts、记忆、安全与研究优先开发流程。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 强调一套开源配置跨 7 种代理 harness 复用，采用「开源仓库 MIT 免费 + 面向私有仓库的托管 GitHub App（ECC Pro）」模式；同时在醒目位置提醒仅通过官方仓库、ecc.tools 与官方 npm 包安装，警惕第三方镜像风险。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对高频使用多款 AI 编码代理的开发者，可作为现成的规则组织、上下文记忆与隐私脱敏实践参考；但仓库体量与 star 基数很大，照单全收容易造成提示词与插件膨胀，更适合按需拆解借鉴。</p>
+  </section>
+    
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2026-01-18，默认分支为 main，许可证为 MIT；最新 GitHub Release 停留在 v2.2.3（2026-10-01），但默认分支迭代极快，最近推送时间为 2026-12-22T00:03Z，昨日采集以来新增 63 笔提交，涵盖 tsc 进程退出清理、Windows 测试稳定性、代理角色摘要修复与隐私脱敏更新。本报告未安装其插件。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>先不整套安装插件，直接浏览仓库中与你当前主力工具（如 Cursor 或 Claude Code）对应的单个目录，挑 1–2 条规则或工作流脚本在沙盒仓库试用，确认对响应速度与输出质量有正向帮助再扩展。</p>
+  </section>
+  </article><article class="card pick" id="pick-4">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">4</div>
+      <div>
+        <h3><a href="https://github.com/scenario-labs/skills" target="_blank" rel="noopener noreferrer">Scenario Agent Skills</a></h3>
+        <p class="repo"><a href="https://github.com/scenario-labs/skills" target="_blank" rel="noopener noreferrer">https://github.com/scenario-labs/skills</a></p>
+        
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://www.skills.sh/scenario-labs/skills" target="_blank" rel="noopener noreferrer">https://www.skills.sh/scenario-labs/skills</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>5,665</dd></div><div class="metric"><dt>今日新增</dt><dd>+115</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 5,665 stars · 今日 +115</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述这是一套遵循 Agent Skills 规范的技能集合，让 Claude Code、Cursor、Codex 等编码代理能通过 Scenario MCP 生成图像、视频、音频、贴图与 3D 资产，或直接驱动本地创意与游戏引擎软件。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>设计上分为两层：一层面向 Scenario MCP，强调按任务自动选模型、生成前先估价并保持角色与品牌一致性；另一层面向本地安装的 Blender、Maya、ZBrush、Unreal、Unity、Godot 等软件，不依赖 Scenario MCP，且 README 注明每个工具族目录会记录构建来源与已验证范围。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对需要把 AI 编码代理延伸到前端视觉素材、游戏开发或 3D 管线的团队，其「先估价再调用」与「按目录标注验证边界」的技能编写方式，即使不用 Scenario 服务本身也具备工程参考价值。</p>
+  </section>
+    
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2026-08-12，默认分支为 main，许可证为 MIT；最新 Release 为 skills-v0.64.0（2026-12-14 发布），最近推送时间为 2026-12-20T18:02Z，昨日采集以来无新增提交。本报告未连接 Scenario MCP 或实测本地 DCC 插件。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>如果不使用 Scenario 云端服务，可直接打开仓库里某个你已安装的本地工具族目录（如 Blender 或 Godot），先读该目录 README 中的验证记录，再挑一个独立 skill 在测试项目里试用。</p>
+  </section>
+  </article><article class="card pick" id="pick-5">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">5</div>
+      <div>
+        <h3><a href="https://github.com/MengTo/Skills" target="_blank" rel="noopener noreferrer">MengTo/Skills</a></h3>
+        <p class="repo"><a href="https://github.com/MengTo/Skills" target="_blank" rel="noopener noreferrer">https://github.com/MengTo/Skills</a></p>
+        
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://designcode.io" target="_blank" rel="noopener noreferrer">https://designcode.io</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>HTML</dd></div><div class="metric"><dt>Star 总数</dt><dd>12,427</dd></div><div class="metric"><dt>今日新增</dt><dd>+505</dd></div></dl>
+    <p class="as-recorded">榜单实录：HTML · 12,427 stars · 今日 +505</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述这是作者从真实落地页、交互动效、游戏与短片项目中提炼并开源的 Agent Skills（SKILL.md）集合，供设计师与开发者交给 Codex、Claude Code 或 Cursor 复现高完成度前端视觉与交互。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>每个技能对应可预览的成品案例（如 3D 交互扫描界面、玻璃按钮雨滴效果、水墨分层悬停动画与粒子消散等），直接以独立 SKILL.md 文件交付，方便把具体设计技法封装为代理可复用的上下文。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对希望提升 AI 生成前端页面质感、摆脱千篇一律模板感的工程师，这类以真实案例反推的 SKILL.md 比泛泛的风格提示词更容易落地，也适合作为团队沉淀自身 UI 动效规范的样板。</p>
+  </section>
+    
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2026-02-03，默认分支为 main，许可证为 MIT；最新 Release 为 bw（2026-12-01 发布），最近推送时间为 2026-12-21T09:29Z，昨日采集以来有 1 笔提交（在介绍中补充 DesignCode 课程链接）。本报告未实际运行其示例页面。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>在仓库中挑选 1 个与你当前落地页需求接近的 SKILL.md，单独复制进测试项目的提示或技能目录，让编码代理生成一个最小静态页面并观察其样式与性能开销。</p>
+  </section>
+  </article><article class="card pick" id="pick-6">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">6</div>
+      <div>
+        <h3><a href="https://github.com/1jehuang/jcode" target="_blank" rel="noopener noreferrer">jcode</a></h3>
+        <p class="repo"><a href="https://github.com/1jehuang/jcode" target="_blank" rel="noopener noreferrer">https://github.com/1jehuang/jcode</a></p>
+        <div class="badges"><span class="badge">再次入选</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://jcode.sh" target="_blank" rel="noopener noreferrer">https://jcode.sh</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Rust</dd></div><div class="metric"><dt>Star 总数</dt><dd>23,426</dd></div><div class="metric"><dt>今日新增</dt><dd>+442</dd></div></dl>
+    <p class="as-recorded">榜单实录：Rust · 23,426 stars · 今日 +442</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>Rust 编写的高性能多代理编码运行框架（harness），昨日已详细介绍，本期仅追踪 24 小时内的热度与代码变化。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>单日新增 star 由昨日的 +180 升至今日 +442，总 star 从 23,047 增至 23,426；主分支开发节奏保持极高密度。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对关注多代理编排可靠性的工程师，这批关于「结果丢失恢复」与「未确认输入禁止自动重试」的提交，直接触及生产级代理运行时的核心幂等与安全问题。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>自 2026-12-21 08:22（CST）以来默认分支 master 新增 131 笔提交（最近推送 2026-12-21T22:28Z），集中在托管 TUI/桌面端发送链路的安全加固：将未确认的发送保留给人工复核而非盲目自动重放、拆分桌面端启动通道，以及补充原生代理提交在结果丢失后的精确恢复测试；最新 Release 仍为 v1.11.7（2026-12-19）。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认许可证为 MIT，默认分支为 master；提交接口按两页完整统计自 2026-12-21T00:22:57Z 起共 131 笔提交。本报告未编译或运行该项目。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>若昨日已关注该项目，今日可直接浏览其最近 24 小时的提交记录，重点看未确认发送人工复核与结果丢失恢复的实现思路。</p>
+  </section>
+  </article><article class="card pick" id="pick-7">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">7</div>
+      <div>
+        <h3><a href="https://github.com/fastrepl/anarlog" target="_blank" rel="noopener noreferrer">anarlog</a></h3>
+        <p class="repo"><a href="https://github.com/fastrepl/anarlog" target="_blank" rel="noopener noreferrer">https://github.com/fastrepl/anarlog</a></p>
+        <div class="badges"><span class="badge">再次入选</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://anarlog.so" target="_blank" rel="noopener noreferrer">https://anarlog.so</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Rust</dd></div><div class="metric"><dt>Star 总数</dt><dd>12,527</dd></div><div class="metric"><dt>今日新增</dt><dd>+793</dd></div></dl>
+    <p class="as-recorded">榜单实录：Rust · 12,527 stars · 今日 +793</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>本地优先的开源 AI 会议纪要工具（Rust/GPUI + 本地 SQLite），12-20 与 12-21 已介绍，本期仅做增量追踪。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>排名升至榜单第 5，单日新增 star 从昨日 +533 升至 +793，总 star 从 11,760 增至 12,527。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>适合关注本地优先桌面应用与 GPUI 状态管理演进的开发者持续跟进其交互细节打磨。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>自 2026-12-21 08:22（CST）以来默认分支 main 新增 26 笔提交（最近推送 2026-12-22T00:18Z），新增可撤销的对话摘要编辑、桌面端紧凑 Toast 栈、笔记切换守卫与标题重命名状态收敛，并清理了 owhisper-client 的冗余会话覆盖；最新 Release 仍为 desktop_v2.0.20（2026-12-18）。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认许可证为 MIT，默认分支为 main；提交接口单页完整返回 26 笔提交。本报告未编译或运行桌面端。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>如已试用过 desktop_v2.0.20，可等待包含上述「摘要编辑可撤销」改动的下一个桌面版 Release 再更新验证。</p>
+  </section>
+  </article>
+    <section class="card" id="mentions">
+      <h2>其余上榜项目</h2>
+      <p class="kicker">点名，未展开。数字仍是采集当时的实录。</p>
+      <article class="mention">
+    <h3><a href="https://github.com/Leonxlnx/cinetic" target="_blank" rel="noopener noreferrer">Leonxlnx/cinetic</a></h3>
+    <p class="repo"><a href="https://github.com/Leonxlnx/cinetic" target="_blank" rel="noopener noreferrer">https://github.com/Leonxlnx/cinetic</a></p>
+    <p class="mention-metrics">Star 总数 8,803 · 今日新增 +1,926</p>
+    <p>代码驱动动效与发布视频框架（12-19、12-20 已展开）；今日以 +1,926 升至榜首，但自 2026-12-19 后无新增提交，故不重复展开。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/HiveForensics-AI/knolo-core" target="_blank" rel="noopener noreferrer">HiveForensics-AI/knolo-core</a></h3>
+    <p class="repo"><a href="https://github.com/HiveForensics-AI/knolo-core" target="_blank" rel="noopener noreferrer">https://github.com/HiveForensics-AI/knolo-core</a></p>
+    <p class="mention-metrics">Star 总数 1,185 · 今日新增 +471</p>
+    <p>面向 AI 代理的本地知识镜像与 MCP 挂载框架（12-20、12-21 已展开）；昨日以来仅新增 5 笔维护修复提交（含 watch 等待保活、TrustBench 哈希刷新与 12 月 21 日 npm 打包标记），变化偏小故精简转入点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/HuskerMinion/techo5" target="_blank" rel="noopener noreferrer">HuskerMinion/techo5</a></h3>
+    <p class="repo"><a href="https://github.com/HuskerMinion/techo5" target="_blank" rel="noopener noreferrer">https://github.com/HuskerMinion/techo5</a></p>
+    <p class="mention-metrics">Star 总数 1,712 · 今日新增 +159</p>
+    <p>Echo Show 5 开源固件，以 Alpine Linux 替代 Android 并接入本地 Home Assistant、SSH 与 A/B OTA；昨日发布 v1.6.85 并新增 64 笔提交，偏嵌入式与智能家居领域。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/openhackai/OpenHack" target="_blank" rel="noopener noreferrer">openhackai/OpenHack</a></h3>
+    <p class="repo"><a href="https://github.com/openhackai/OpenHack" target="_blank" rel="noopener noreferrer">https://github.com/openhackai/OpenHack</a></p>
+    <p class="mention-metrics">Star 总数 4,065 · 今日新增 +1,134</p>
+    <p>开源渗透测试框架（Open Source Pentest Harness），偏攻击性安全测试领域，本期仅作客观记录。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/google/GNM" target="_blank" rel="noopener noreferrer">google/GNM</a></h3>
+    <p class="repo"><a href="https://github.com/google/GNM" target="_blank" rel="noopener noreferrer">https://github.com/google/GNM</a></p>
+    <p class="mention-metrics">Star 总数 6,597 · 今日新增 +1,839</p>
+    <p>参数化人体模型与感知栈开放生态（GNM Head），偏三维视觉与数字人研究。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/debpalash/VoiceStudio" target="_blank" rel="noopener noreferrer">debpalash/VoiceStudio</a></h3>
+    <p class="repo"><a href="https://github.com/debpalash/VoiceStudio" target="_blank" rel="noopener noreferrer">https://github.com/debpalash/VoiceStudio</a></p>
+    <p class="mention-metrics">Star 总数 133,125 · 今日新增 +1,640</p>
+    <p>本地化语音克隆、配音、转写与有声书工具，偏语音多媒体应用。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/HKUDS/Vibe-Trading" target="_blank" rel="noopener noreferrer">HKUDS/Vibe-Trading</a></h3>
+    <p class="repo"><a href="https://github.com/HKUDS/Vibe-Trading" target="_blank" rel="noopener noreferrer">https://github.com/HKUDS/Vibe-Trading</a></p>
+    <p class="mention-metrics">Star 总数 41,683 · 今日新增 +311</p>
+    <p>个人交易代理项目，偏量化与金融交易应用。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/ZhuLinsen/daily_stock_analysis" target="_blank" rel="noopener noreferrer">ZhuLinsen/daily_stock_analysis</a></h3>
+    <p class="repo"><a href="https://github.com/ZhuLinsen/daily_stock_analysis" target="_blank" rel="noopener noreferrer">https://github.com/ZhuLinsen/daily_stock_analysis</a></p>
+    <p class="mention-metrics">Star 总数 78,125 · 今日新增 +137</p>
+    <p>LLM 驱动的多市场股票分析与定时推送系统，偏金融分析应用。</p>
+  </article>
+    </section>
+    <section class="card">
+      <h2>数据说明</h2>
+      <p>官方每日榜单页面（<a href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">https://github.com/trending?since=daily</a>）在 2026-12-22 08:22（Asia/Shanghai，CST）通过 curl 完整采集，共列出 15 个仓库；页面未显示许可证，因此指标里不填写许可证；语言、star 总数与今日新增均直接引自当日官方 HTML。仓库许可证、默认分支、创建时间、最近推送时间、Release 与默认分支提交记录通过 GitHub 只读接口读取，并与项目 README 自述分开书写。提交接口按默认分支自上次采集 2026-12-21T00:22:57Z 起拉取，1jehuang/jcode 分两页共取得 131 笔，其余仓库均为单页完整结果。Release 时间取自 GitHub Release 记录的发布时间。本报告未安装或运行任何仓库代码，也未调用额外翻译或模型 API。</p>
+      <p>语言、许可证、star 总数或今日新增如果当时没有记到，页面就留空，不补 0，也不写「未知」。</p>
+    </section>
+    <footer>
+      <nav aria-label="归档"><a href="../index.html">精选归档</a></nav>
+      <p>正式刊在 trending/2026-12-22/。根目录仍是 AI Builders Digest，不受本页影响。</p>
+    </footer>
+  </div>
+</body>
+</html>
