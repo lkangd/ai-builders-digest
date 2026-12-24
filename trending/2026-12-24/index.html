@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="index,follow" />
+  <meta name="gt-edition" content="official" />
+  <meta name="gt-date" content="2026-12-24" />
+  <meta name="gt-label" content="2026-12-24" />
+  
+  <title>GitHub Trending 精选 — 2026-12-24</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7f7f7; color: #222222; font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: #ff385c; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 72px; }
+    .banner { background: #fff1f2; border: 1px solid #ffd5dc; border-radius: 14px; padding: 14px 16px; }
+    .banner strong { display: block; color: #ff385c; font-size: 14px; line-height: 1.5; }
+    .banner p, .source p, .block p, .mention p, .intro p, .lede p { margin: 8px 0 0; font-size: 15px; line-height: 1.75; color: #3f3f3f; }
+    .path { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+    .mast { margin: 22px 0 8px; }
+    .pill { display: inline-block; background: #fff1f2; color: #ff385c; border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700; }
+    h1 { margin: 12px 0 0; font-size: 32px; line-height: 1.25; font-weight: 600; letter-spacing: -0.03em; }
+    .sub { margin: 8px 0 0; color: #6a6a6a; font-size: 15px; line-height: 1.5; }
+    h2 { margin: 0 0 8px; font-size: 20px; line-height: 1.35; font-weight: 600; }
+    h3 { margin: 0; font-size: 20px; line-height: 1.35; font-weight: 600; }
+    h3 a, .repo a { text-decoration: none; }
+    h3 a:hover, .repo a:hover, .toc a:hover { text-decoration: underline; }
+    .card { background: #ffffff; border: 1px solid #ebebeb; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); padding: 22px 24px; margin-top: 14px; }
+    .featured { box-shadow: inset 3px 0 0 #ff385c, 0 2px 8px rgba(0,0,0,0.04); }
+    .kicker { margin: 0 0 6px; font-size: 12px; font-weight: 700; color: #6a6a6a; }
+    .pick-head { display: flex; gap: 14px; align-items: flex-start; }
+    .rank { flex: 0 0 auto; width: 36px; height: 36px; border-radius: 999px; background: #fff1f2; color: #ff385c; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+    .repo, .recorded-title, .as-recorded, .license, .mention-metrics { margin: 6px 0 0; color: #6a6a6a; font-size: 13px; line-height: 1.6; word-break: break-word; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .badge { background: #f7f7f7; border-radius: 999px; padding: 3px 8px; font-size: 12px; font-weight: 600; color: #222222; }
+    .metrics { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
+    .metric { min-width: 108px; border: 1px solid #ebebeb; border-radius: 10px; padding: 10px 12px; background: #ffffff; }
+    .metric dt { margin: 0; font-size: 11px; font-weight: 700; color: #6a6a6a; }
+    .metric dd { margin: 4px 0 0; font-size: 18px; line-height: 1.2; font-weight: 700; }
+    .block { margin-top: 16px; }
+    .block h4 { margin: 0; font-size: 13px; }
+    .fact, .try { border-radius: 10px; padding: 12px 14px; }
+    .fact { background: #f7f7f7; }
+    .try { background: #fff1f2; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; }
+    .toc a { font-size: 14px; font-weight: 600; text-decoration: none; }
+    .mention { padding: 16px 0; border-top: 1px solid #ebebeb; }
+    .mention:first-of-type { border-top: 0; padding-top: 0; }
+    .mention h3 { font-size: 16px; }
+    footer { margin-top: 18px; color: #6a6a6a; font-size: 13px; line-height: 1.7; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; background: #f7f7f7; border-radius: 4px; padding: 0 4px; }
+    @media (max-width: 640px) {
+      .wrap { padding: 16px 14px 48px; }
+      h1 { font-size: 26px; }
+      .card { padding: 16px; }
+      .metric { min-width: calc(50% - 8px); flex: 1 1 calc(50% - 8px); }
+      .metric dd { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" data-gt-page="issue">
+    
+    <header class="mast">
+      <span class="pill">独立精选 · 不是 GitHub 官方界面</span>
+      <h1>GitHub Trending 精选</h1>
+      <p class="sub">2026-12-24</p>
+    </header>
+    <section class="card source">
+      <h2>榜单从哪里来</h2>
+      <p>唯一榜单事实来源是 GitHub 官方 Trending，范围是每日、所有编程语言。本页不另排榜，也不把 star 热度写成成熟度。</p>
+      <p><a href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">https://github.com/trending?since=daily</a></p>
+      <p>采集时间 <time datetime="2026-12-24T08:16:38+08:00">2026-12-24 08:16</time>（Asia/Shanghai，CST）。当日页面列出 23 个仓库，这里展开 8 个，点名 15 个。</p>
+    </section>
+    <section class="card intro">
+      <h2>今天怎么读</h2>
+      <p>这是 2026-12-24 的 GitHub Trending 精选。榜单来自官方每日页面（所有编程语言）：<a href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">https://github.com/trending?since=daily</a> ，采集时间为 2026-12-24 08:16（Asia/Shanghai，CST）。当日页面共列出 23 个仓库，整体以成熟的基础设施、语言与框架项目为主，今日新增普遍只有几十个；今日新增较高的是 NVIDIA/NOCA（+2,957）、nextlevelbuilder/ui-ux-pro-max-skill（+1,249）、kalil0321/reverse-api-engineer（+851）与 ruvnet/RuView（+649）。上一期正式刊是 2026-12-23，采集时间为 2026-12-23 08:19（Asia/Shanghai，CST）。与近期各期相比，mlflow/mlflow、appwrite/appwrite、vllm-project/vllm、pydantic/pydantic 与 gohugoio/hugo 在本系列历史各期中均未出现过，今日首次展开；n8n-io/n8n 上一次展开是 2026-11-18，之后未再出现，今日再次展开并说明这段时间内的发布情况；昨日展开的 NVIDIA/NOCA 与 alibaba/open-code-review 今日仍在榜且各有新版本，作为精简追踪项说明变化。昨日展开的 earendil-works/pi 与 nextlevelbuilder/ui-ux-pro-max-skill 变化以测试、文档或小修复为主，转入文末点名。下面展开项里的语言、star 总数和「今日新增」均引自榜单页面当时显示的数字；榜单行未显示许可证，因此指标里不填写许可证，许可证信息写在各项目的已核对事实中。这是独立精选，不是 GitHub 官方界面。不要把热度当成成熟度。</p>
+    </section>
+    <section class="card lede featured">
+      <p class="kicker">开头先看</p>
+      <h2>今天值得先打开的</h2>
+      <p>今天最值得先看的是两个首次进入本系列精选的成熟项目：MLflow 与 Appwrite。MLflow（mlflow/mlflow）居今日榜首，README 自述为面向代理、大语言模型与机器学习模型的开源 AI 工程平台，覆盖追踪、评估、提示词管理与 AI Gateway，并可自行托管；12-21 发布的 v3.19.0 加入了从 Python 发起的实验性「问题检测」运行、更丰富的 trace 检索，以及把 trace 与 Playground 提示词转成回归测试数据集的功能，同时要求 Python 3.11 或更高版本。Appwrite（appwrite/appwrite）排第 20，README 自述为面向代理与开发者的开源后端平台，提供认证、数据库、存储、函数、消息、实时订阅与托管，并内置 MCP 供编码代理操作项目；它在 12-23 发布了安全版本 2.8.2，修复了 MariaDB 上 upsert 可能覆盖其他文档的问题以及若干访问与信息泄露问题，发布说明建议所有 2.8 安装升级。以上功能描述来自项目自述与发布说明，许可证与提交记录来自 GitHub 公开元数据，本报告未安装或运行这两个项目。</p>
+    </section>
+    <nav class="toc" aria-label="本页目录"><a href="#pick-1">1 MLflow</a><a href="#pick-2">2 Appwrite</a><a href="#pick-3">3 vLLM</a><a href="#pick-4">4 Pydantic</a><a href="#pick-5">5 n8n</a><a href="#pick-6">6 Hugo</a><a href="#pick-7">7 NOCA</a><a href="#pick-8">8 Open Code Review</a><a href="#mentions">其余点名</a></nav>
+    <article class="card pick featured" id="pick-1">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">1</div>
+      <div>
+        <h3><a href="https://github.com/mlflow/mlflow" target="_blank" rel="noopener noreferrer">MLflow</a></h3>
+        <p class="repo"><a href="https://github.com/mlflow/mlflow" target="_blank" rel="noopener noreferrer">https://github.com/mlflow/mlflow</a></p>
+        <div class="badges"><span class="badge">先看</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://mlflow.org" target="_blank" rel="noopener noreferrer">https://mlflow.org</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>29,415</dd></div><div class="metric"><dt>今日新增</dt><dd>+14</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 29,415 stars · 今日 +14</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 MLflow 是面向代理、大语言模型与机器学习模型的开源 AI 工程平台，帮助团队调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理对模型与数据的访问。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 把面向 LLM 与代理的能力分为四块：基于 OpenTelemetry 的可观测性与完整 trace 记录；支持 50 多种内置指标与 LLM 评判器的系统化评估；提示词的版本管理、测试、部署与自动优化；以及统一多家模型提供商的 AI Gateway，提供凭据管理、限流、回退、护栏与流量拆分。传统机器学习部分仍包括实验跟踪、模型评估、模型注册与部署。README 列出 60 多个框架的一行式自动追踪集成，并称可在 Docker、Kubernetes 或任意云上自行托管；「每月超过 6000 万次下载」等规模数字为项目自述。README 还介绍了一个设置向导，可在装有 Claude Code、Codex 或 OpenCode 的项目仓库中启动编码代理为应用添加追踪。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对正在把 LLM 应用或代理推向生产、需要可追踪执行过程并做回归评估的团队，MLflow 提供了一套可自行托管的追踪、评估与网关组合；升级到 3.19.0 前需要先确认运行环境的 Python 版本满足 3.11 及以上的要求。今日新增只有 14 个，热度不高，但这不影响它作为成熟工程平台的参考价值。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>本系列历史各期均未收录 MLflow，今日首次展开。最新 Release 为 v3.19.0（2026-12-21 发布），发布说明的主要新功能包括：从 Python 发起实验性的问题检测运行并查看进度与 trace 证据；借助已配置的 AI Gateway 端点预览 AI 生成的筛选条件、按 trace 名称列表或数值评估比较检索 trace；把实验中的 trace 加入单轮评估数据集、保存 Prompt Playground 中的示例。破坏性变更包括安装 mlflow、mlflow-skinny 或 mlflow-tracing 需要 Python 3.11 或更高版本。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2018-06-05，默认分支为 master，许可证为 Apache-2.0。Release 记录中最新正式版本为 v3.19.0（2026-12-21T05:24Z 发布），另有按周更新的 model-catalog/latest。上一期采集（2026-12-23T00:19:54Z）以来默认分支新增 58 笔提交，大量集中在评审队列（按条目分配评审人、批量分配、按负责人筛选）与 trace 界面（AI trace 分析流式展示、把分析发现关联到支撑 span、trace 预览与正则筛选），另有 SQLite 下 start_trace 占用两个连接池连接的修复、S3 缺失产物返回 404 等。本报告未安装或运行 MLflow。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>在本地虚拟环境中用 uvx mlflow server 启动服务，对一个调用 OpenAI 兼容接口的小脚本开启 mlflow.openai.autolog()，在本地 UI 中查看 trace；若项目已接入 MLflow，先核对 Python 版本，再在测试环境升级到 3.19.0 试用把 trace 加入评估数据集的功能。</p>
+  </section>
+  </article><article class="card pick featured" id="pick-2">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">2</div>
+      <div>
+        <h3><a href="https://github.com/appwrite/appwrite" target="_blank" rel="noopener noreferrer">Appwrite</a></h3>
+        <p class="repo"><a href="https://github.com/appwrite/appwrite" target="_blank" rel="noopener noreferrer">https://github.com/appwrite/appwrite</a></p>
+        <div class="badges"><span class="badge">先看</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://appwrite.io" target="_blank" rel="noopener noreferrer">https://appwrite.io</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>59,209</dd></div><div class="metric"><dt>今日新增</dt><dd>+34</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 59,209 stars · 今日 +34</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Appwrite 是面向代理与开发者的开源平台，提供认证、数据库、存储、函数、站点托管、消息、防火墙与实时订阅等后端能力，既可作为托管云服务使用，也可在自己控制的基础设施上自托管。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 称 MCP 已内置，Cursor、Claude Code、Codex 等编码代理可通过托管的 MCP 服务器操作 Appwrite 项目；自托管通过 Docker 安装脚本完成。产品列表包括支持邮箱、短信、OAuth、匿名会话与魔法链接的 Auth，可使用 Appwrite 数据库或托管 PostgreSQL 与 MySQL 的 Databases，带压缩、加密与图像变换的 Storage，以及隔离运行时的 Functions 等。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对使用 Appwrite 2.8 自托管或评估其后端能力的团队，2.8.2 的 upsert 覆盖问题直接关系到多用户集合的数据完整性，值得尽快安排升级；对使用编码代理搭建后端的开发者，它内置的 MCP 也是一种让代理直接操作项目资源的方式。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>本系列此前仅在 2026-11-18 于文末点名过 Appwrite，今日首次展开。12-23 发布的 2.8.2 被发布说明标注为安全版本：在 MariaDB 上，upsert 的唯一值若属于另一个文档，过去会覆盖该文档及其权限，现在改为返回 409 且不写入；从不允许读取的游标列出文档或行时可能泄露该文档存在及其值的问题也已修复；函数与站点构建日志会遮蔽秘密变量与构建 API key，但发布说明提醒被分段打印的值仍可能泄露，升级前已存储的日志不会被修改。发布说明建议所有 2.8 安装升级，并说明没有 schema 变更。前一个版本 2.8.1（12-18）同样是安全版本，将服务端与 executor 升级到 PHP 8.5.14。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2019-04-08，默认分支为 main，许可证为 BSD-3-Clause。Release 记录显示 2.8.2 于 2026-12-23T19:30Z 发布，2.8.1 于 2026-12-18 发布，2.8.0 于 2026-12-08 发布。上一期采集以来，提交接口在默认分支上返回 390 笔提交（其中 154 笔为合并提交），涉及 databases、console、functions、rust 与 s3 等多个范围，包括存储读取时跳过多余的 S3 HEAD 请求、拒绝非 UTF-8 的异步函数执行、补充审计记录等。本报告未部署或运行 Appwrite。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>如果你在自托管 Appwrite 2.8，先阅读 2.8.2 发布说明，在测试实例上按说明执行 upgrade 与迁移，再用带唯一索引、允许多个用户写入的集合验证 upsert 冲突是否返回 409；如果只是了解，可先阅读 README 的 Products 与 Self-Hosting 部分。</p>
+  </section>
+  </article><article class="card pick" id="pick-3">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">3</div>
+      <div>
+        <h3><a href="https://github.com/vllm-project/vllm" target="_blank" rel="noopener noreferrer">vLLM</a></h3>
+        <p class="repo"><a href="https://github.com/vllm-project/vllm" target="_blank" rel="noopener noreferrer">https://github.com/vllm-project/vllm</a></p>
+        
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://vllm.ai" target="_blank" rel="noopener noreferrer">https://vllm.ai</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>99,410</dd></div><div class="metric"><dt>今日新增</dt><dd>+55</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 99,410 stars · 今日 +55</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 vLLM 是一个快速、易用的大语言模型推理与服务库，最早由加州大学伯克利分校 Sky Computing Lab 开发。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 列出的特性包括 PagedAttention 对注意力 KV 内存的管理、连续批处理、分块预填充与前缀缓存，多种量化格式，FlashAttention、FlashInfer 等优化注意力内核，投机解码，以及预填充、解码与编码的分离部署；接口方面提供 OpenAI 兼容 API 服务器，并支持 Anthropic Messages API 与 gRPC，以及结构化输出、工具调用与推理解析器。README 称支持 NVIDIA、AMD、Intel GPU 与多种 CPU，并通过硬件插件支持更多加速器，支持 Hugging Face 上 200 多种模型架构；这些数量为项目自述。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对需要自建 LLM 推理服务、关注吞吐与显存利用率的工程团队，vLLM 的 OpenAI 兼容接口便于替换现有调用端点；近期提交显示 KV 卸载与 Rust 前端仍在持续调整，升级生产环境前宜查看对应版本的发布说明。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>本系列历史各期均未收录 vLLM，今日首次展开。最新 Release 为 v0.35.0（2026-12-08 发布）。上一期采集以来默认分支新增 93 笔提交，包括 KV 缓存卸载相关的容量检查与连接路由修复、Rust 前端对聊天内容格式与工具声明的多项调整、ROCm 平台修复、针对小批量的 MXFP8 GEMM 性能改动，以及新增 Lara Mini 模型支持等。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2023-02-09，默认分支为 main，许可证为 Apache-2.0，最近推送时间为 2026-12-23T23:43Z。本报告未安装 vLLM 或运行任何模型。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>如果有可用的 GPU 测试机，可按 README 用 uv 安装 vLLM，选取一个较小的开源模型启动 OpenAI 兼容服务器，再用现有的 OpenAI SDK 脚本把 base URL 指向本地服务，比较输出是否一致。</p>
+  </section>
+  </article><article class="card pick" id="pick-4">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">4</div>
+      <div>
+        <h3><a href="https://github.com/pydantic/pydantic" target="_blank" rel="noopener noreferrer">Pydantic</a></h3>
+        <p class="repo"><a href="https://github.com/pydantic/pydantic" target="_blank" rel="noopener noreferrer">https://github.com/pydantic/pydantic</a></p>
+        
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://pydantic.dev/docs/validation" target="_blank" rel="noopener noreferrer">https://pydantic.dev/docs/validation</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>30,114</dd></div><div class="metric"><dt>今日新增</dt><dd>+34</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 30,114 stars · 今日 +34</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Pydantic 使用 Python 类型注解进行数据校验：用标准的 Python 类型声明数据应有的结构，再由 Pydantic 负责校验与解析。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 说明 Pydantic V2 是相比 V1 的彻底重写，带来许多新特性与性能改进，也有一些破坏性变更；V2 内置了最新的 Pydantic V1，可以通过 from pydantic import v1 as pydantic_v1 逐步迁移。README 的示例展示了字符串形式的数字与日期会被转换为对应的 Python 类型。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对编写 Python 服务、配置解析或代理工具参数模型的开发者，Pydantic 是常见的数据校验基础库；它也常被用作结构化输出的 schema 定义工具。今日上榜更多是成熟项目的常规曝光，而非出现重大更新。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>本系列历史各期均未收录 Pydantic，今日首次展开。最新 Release 为 v2.14.4（2026-11-19 发布），上一期采集以来默认分支没有新增提交，最近推送时间为 2026-12-22T17:16Z，因此本次没有可报告的新版本变化。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2017-05-03，默认分支为 main，许可证为 MIT。Release 记录中最近几个版本依次为 v2.14.4（2026-11-19）、v2.14.3（2026-11-05）与 v2.14.2（2026-10-29）。本报告未安装或运行 Pydantic。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>在一个小脚本中定义一个 BaseModel，传入类型不完全匹配的字典，观察转换结果与校验错误信息；如果代码库仍在使用 V1，可对照 README 中的 V1 与 V2 说明评估迁移方式。</p>
+  </section>
+  </article><article class="card pick" id="pick-5">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">5</div>
+      <div>
+        <h3><a href="https://github.com/n8n-io/n8n" target="_blank" rel="noopener noreferrer">n8n</a></h3>
+        <p class="repo"><a href="https://github.com/n8n-io/n8n" target="_blank" rel="noopener noreferrer">https://github.com/n8n-io/n8n</a></p>
+        
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://n8n.io" target="_blank" rel="noopener noreferrer">https://n8n.io</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>215,118</dd></div><div class="metric"><dt>今日新增</dt><dd>+139</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 215,118 stars · 今日 +139</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 n8n 是用于构建和部署 AI 代理与工作流的 fair-code 平台，可把可视化画布与自定义代码结合，支持自托管或云服务。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 强调可连接 OpenAI、Anthropic、Google 或开源模型并切换提供商，可在多步 AI 工作流中加入逻辑、工具调用、人工审批与可观测性，并可用 JavaScript、Python 与 npm 包扩展。README 写有 1500+ 集成，而榜单描述写的是 400+ integrations，两个数字都来自页面或项目自述，本报告未逐项清点。许可证方面，README 说明其采用 Sustainable Use License 与 n8n Enterprise License。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对已经在用 n8n 编排自动化或 AI 代理工作流的团队，3.x 版本线的出现意味着需要关注升级路径与兼容性；仍停留在 2.x 的用户可以继续关注 2.50.x 的维护版本。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>n8n 上一次在本系列展开是 2026-11-18，当时记录的稳定正式版为 n8n@2.48.5。此后 Release 记录显示已出现 3.x 版本线：12-23 发布了标记为 stable 的 n8n@3.7.5，同日还发布了 n8n@2.50.19 与 n8n@1.123.112，说明 2.x 与 1.x 线仍在维护。上一期采集以来默认分支新增 64 笔提交，包括为步骤失败引入重试策略、支持重试失败步骤、在 engine v2 执行中实时显示工具与模型运行，以及为代理回合加入可选时间限制等。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2019-06-22，默认分支为 master，许可证字段为 NOASSERTION，与 README 所述的 fair-code 许可方式一致，但元数据本身不给出具体 SPDX 标识。今日榜单该行显示 215,118 stars。本报告未运行 n8n。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>如果正在自托管 n8n，先在非生产实例上查看当前版本线的发布说明，确认是否需要迁移到 3.x；如果只是了解，阅读 README 与最近的 stable 发布说明即可，不要在生产机器上直接执行远程安装脚本。</p>
+  </section>
+  </article><article class="card pick" id="pick-6">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">6</div>
+      <div>
+        <h3><a href="https://github.com/gohugoio/hugo" target="_blank" rel="noopener noreferrer">Hugo</a></h3>
+        <p class="repo"><a href="https://github.com/gohugoio/hugo" target="_blank" rel="noopener noreferrer">https://github.com/gohugoio/hugo</a></p>
+        
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://gohugo.io" target="_blank" rel="noopener noreferrer">https://gohugo.io</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Go</dd></div><div class="metric"><dt>Star 总数</dt><dd>90,850</dd></div><div class="metric"><dt>今日新增</dt><dd>+14</dd></div></dl>
+    <p class="as-recorded">榜单实录：Go · 90,850 stars · 今日 +14</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>榜单描述称 Hugo 是构建网站的框架；README 说明它以 Go 编写，提供标准版与带直接云部署功能的 deploy 版。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 提到 Hugo Modules 可以通过公开或私有 Git 仓库在项目之间共享内容、资源、数据、翻译、主题、模板与配置，并说明从源码构建需要 Go 1.27.0 或更高版本。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对使用 Hugo 构建文档站、博客或主题站点的开发者，v0.173.0 的安全修复是升级的主要理由；使用内置搜索的站点也可以评估新的搜索元数据与分面能力。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>本系列历史各期均未收录 Hugo，今日首次展开。12-22 发布的 v0.173.0 发布说明称带来新的、更快的压缩器（minifier），并大幅升级 v0.172.0 引入的内置客户端搜索：新增 search-meta 构建钩子为索引中的页面附加自定义元数据，改进分面筛选，新增无需查询即可分页浏览索引页面的 list() 方法；发布说明还表示该版本包含多项安全修复，建议升级，尤其是使用不受信任的第三方主题时。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2013-07-04，默认分支为 master，许可证为 Apache-2.0。Release 记录显示 v0.173.0 于 2026-12-22T15:33Z 发布；上一期采集以来默认分支没有新增提交。本报告未运行 Hugo 构建。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>在一个 Hugo 站点的副本中升级到 v0.173.0，先运行一次完整构建并对比压缩产物，再查看发布说明中的搜索相关变更是否适用于你的站点。</p>
+  </section>
+  </article><article class="card pick" id="pick-7">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">7</div>
+      <div>
+        <h3><a href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener noreferrer">NOCA</a></h3>
+        <p class="repo"><a href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener noreferrer">https://github.com/NVIDIA/NOCA</a></p>
+        <div class="badges"><span class="badge">再次入选</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://docs.nvidia.com/noca/docs/overview" target="_blank" rel="noopener noreferrer">https://docs.nvidia.com/noca/docs/overview</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>11,144</dd></div><div class="metric"><dt>今日新增</dt><dd>+2,957</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 11,144 stars · 今日 +2,957</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 NVIDIA Open Computer Agent（NOCA）是面向研究 AI 代理如何安全操作计算机的实验性工具包，覆盖桌面应用、浏览器与终端；昨日（12-23）已作为重点展开，本期仅追踪新增变化。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>今日榜单排第 18，总 star 从昨日的 8,712 增至 11,144，今日新增 2,957，为当日榜单最高。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对关注计算机操作代理实验环境的研究者，v0.0.2 是首个在昨日预发布之后的正式版本，模型兼容设置与增量事件拉取有助于在不同开放权重模型之间做对比实验；升级时需留意 Codex 沙箱镜像的构建要求。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>自 2026-12-23 08:19（CST）以来，NOCA 发布了正式版 v0.0.2（2026-12-23T04:48Z，即 12:48 CST），取代昨日记录的预发布版本 v0.0.2-dev-v1。发布说明列出：为部分 Qwen、DeepSeek、Kimi、GLM、Gemma、Nemotron 与 Inkling 版本加入自动模型兼容设置；对格式错误的参数与提供商 schema 拒绝加入按模型的恢复逻辑；新增 noca sandbox config set、view、reset 管理已保存的兼容设置；新增 noca task events --after 按序号增量拉取任务事件；加入仓库内的 Codex harness 与 Docker 镜像构建。修复包括视觉动作后重复附加截图、Linux 动作截图等待重绘等。升级说明提到 Codex 沙箱现在需要本地构建的 noca-codex:local 镜像。上一期采集以来默认分支共新增 5 笔提交，时间均在 v0.0.2 发布之前，包括修复 Windows 控制器 SBOM 解压、改进代理镜像发布流程、清单与小幅更新等。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认许可证为 Apache-2.0，默认分支为 main，最近推送时间为 2026-12-23T04:48Z。Release 记录现有 v0.0.1（2026-12-16）与 v0.0.2（2026-12-23）。本报告未部署虚拟机或运行代理。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>如果此前读过昨日的 NOCA 介绍，可先阅读 v0.0.2 发布说明中的 New features 与 Upgrade notes，再决定是否在测试环境中更新；使用 Codex 沙箱的用户需先按说明构建 noca-codex:local 镜像。</p>
+  </section>
+  </article><article class="card pick" id="pick-8">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">8</div>
+      <div>
+        <h3><a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener noreferrer">Open Code Review</a></h3>
+        <p class="repo"><a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener noreferrer">https://github.com/alibaba/open-code-review</a></p>
+        <div class="badges"><span class="badge">再次入选</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://open-codereview.ai" target="_blank" rel="noopener noreferrer">https://open-codereview.ai</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Go</dd></div><div class="metric"><dt>Star 总数</dt><dd>60,351</dd></div><div class="metric"><dt>今日新增</dt><dd>+414</dd></div></dl>
+    <p class="as-recorded">榜单实录：Go · 60,351 stars · 今日 +414</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Open Code Review 是一个 AI 驱动的代码评审 CLI，读取 Git diff 并生成精确到行的结构化评审意见，也可用 ocr scan 审查整个文件；昨日（12-23）已展开，本期仅追踪新增变化。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>今日榜单排第 21，总 star 从昨日的 59,982 增至 60,351，今日新增 414，高于昨日的 63。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对已在试用 OCR 的团队，--max-tools 语义修正会影响工具调用次数的限制方式，遥测开关则为有合规要求的环境提供了关闭指标导出的方式。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>自 2026-12-23 08:19（CST）以来发布了 v1.15.1（2026-12-23T11:58Z，即 19:58 CST）。发布说明列出：遥测支持 OTEL_METRICS_EXPORTER=none；修复 scan 在初始化出错后未释放会话的问题；修复 --max-tools 被当作下限而非上限的问题；修复 skill 在 OCR_HOME 拒绝 PR 时应报告原因而不是转向 ocr review；性能方面减少证据检查点之后不必要的搜索；文档方面按 AACR-Bench 版本披露评判模型与设置，并为委托模式 skill 补充 GitHub PR 范围模式的步骤。上一期采集以来默认分支新增 9 笔提交，其中包括 v1.15.1 发布之后的 fix(scan): record the git branch in saved sessions。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认许可证为 Apache-2.0，默认分支为 main，最近推送时间为 2026-12-23T12:09Z。本报告未安装 CLI 或运行评审。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>如果此前已试用过 OCR，可在测试仓库中升级到 v1.15.1，用同一组改动对比 --max-tools 的行为是否符合预期。</p>
+  </section>
+  </article>
+    <section class="card" id="mentions">
+      <h2>其余上榜项目</h2>
+      <p class="kicker">点名，未展开。数字仍是采集当时的实录。</p>
+      <article class="mention">
+    <h3><a href="https://github.com/apache/kafka" target="_blank" rel="noopener noreferrer">apache/kafka</a></h3>
+    <p class="repo"><a href="https://github.com/apache/kafka" target="_blank" rel="noopener noreferrer">https://github.com/apache/kafka</a></p>
+    <p class="mention-metrics">Star 总数 34,435 · 今日新增 +17</p>
+    <p>居本期榜单第 3，今日 +17。分布式事件流平台。上一期采集以来默认分支 trunk 新增 12 笔提交，包括重新引导时关闭所有连接、kafka-consumer-groups --describe 处理已删除主题、弃用 Authorizer#aclCount 等。偏消息基础设施，本期只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/solidjs/solid" target="_blank" rel="noopener noreferrer">solidjs/solid</a></h3>
+    <p class="repo"><a href="https://github.com/solidjs/solid" target="_blank" rel="noopener noreferrer">https://github.com/solidjs/solid</a></p>
+    <p class="mention-metrics">Star 总数 37,176 · 今日新增 +1</p>
+    <p>居本期榜单第 4，今日 +1。前端 UI 库，今日新增 1。上一期采集以来默认分支新增 17 笔提交，多为 signals 在乐观更新（guess）场景下的修复与 SSR 相关修复。11-18 曾在文末点名，本期只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/sveltejs/svelte" target="_blank" rel="noopener noreferrer">sveltejs/svelte</a></h3>
+    <p class="repo"><a href="https://github.com/sveltejs/svelte" target="_blank" rel="noopener noreferrer">https://github.com/sveltejs/svelte</a></p>
+    <p class="mention-metrics">Star 总数 90,218 · 今日新增 +24</p>
+    <p>居本期榜单第 5，今日 +24。前端框架。上一期采集以来默认分支新增 13 笔提交，多为边界（boundary）重复内容、自定义元素监听器队列、store 绑定等修复。最新 Release 为 svelte@5.63.0（2026-12-20）。11-18 曾在文末点名，本期只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/golang/go" target="_blank" rel="noopener noreferrer">golang/go</a></h3>
+    <p class="repo"><a href="https://github.com/golang/go" target="_blank" rel="noopener noreferrer">https://github.com/golang/go</a></p>
+    <p class="mention-metrics">Star 总数 138,387 · 今日新增 +45</p>
+    <p>居本期榜单第 6，今日 +45。Go 编程语言。上一期采集以来默认分支 master 新增 4 笔提交，涉及 pure-Go cgo 下 sanitizer 使用 C sigaction、通过 tsan 构建标签静态选择 TSAN、RISC-V 汇编检查与 cgo 文档更新。本期只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/dmlc/xgboost" target="_blank" rel="noopener noreferrer">dmlc/xgboost</a></h3>
+    <p class="repo"><a href="https://github.com/dmlc/xgboost" target="_blank" rel="noopener noreferrer">https://github.com/dmlc/xgboost</a></p>
+    <p class="mention-metrics">Star 总数 29,152 · 今日新增 +5</p>
+    <p>居本期榜单第 7，今日 +5。梯度提升库。最新 Release 为 v3.5.0（2026-12-21）。上一期采集以来默认分支新增 2 笔提交：ppc64le 基础支持与 R 接口的不稳定兼容性检查修复。偏机器学习库，本期只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/electron/electron" target="_blank" rel="noopener noreferrer">electron/electron</a></h3>
+    <p class="repo"><a href="https://github.com/electron/electron" target="_blank" rel="noopener noreferrer">https://github.com/electron/electron</a></p>
+    <p class="mention-metrics">Star 总数 124,502 · 今日新增 +17</p>
+    <p>居本期榜单第 10，今日 +17。跨平台桌面应用框架。上一期采集以来默认分支没有新增提交；最新稳定 Release 为 v45.8.2（2026-12-18），另有预发布 v46.0.0-beta.7（2026-12-21）。本期只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/eslint/eslint" target="_blank" rel="noopener noreferrer">eslint/eslint</a></h3>
+    <p class="repo"><a href="https://github.com/eslint/eslint" target="_blank" rel="noopener noreferrer">https://github.com/eslint/eslint</a></p>
+    <p class="mention-metrics">Star 总数 27,772 · 今日新增 +4</p>
+    <p>居本期榜单第 11，今日 +4。JavaScript 代码检查工具。上一期采集以来默认分支新增 2 笔提交，均为文档更新。最新 Release 为 v10.17.0（2026-12-11）。本期只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/ruvnet/RuView" target="_blank" rel="noopener noreferrer">ruvnet/RuView</a></h3>
+    <p class="repo"><a href="https://github.com/ruvnet/RuView" target="_blank" rel="noopener noreferrer">https://github.com/ruvnet/RuView</a></p>
+    <p class="mention-metrics">Star 总数 110,035 · 今日新增 +649</p>
+    <p>居本期榜单第 12，今日 +649。仓库描述称可把普通 WiFi 信号转化为实时空间感知、生命体征监测与存在检测。上一期采集以来默认分支没有新增提交，最新 Release 为 v3899（2026-12-03）。偏无线感知应用，与本期工程与开发效率主线不符，只作记录。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener noreferrer">nextlevelbuilder/ui-ux-pro-max-skill</a></h3>
+    <p class="repo"><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener noreferrer">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</a></p>
+    <p class="mention-metrics">Star 总数 168,510 · 今日新增 +1,249</p>
+    <p>居本期榜单第 14，今日 +1,249。面向编码代理的 UI/UX 设计技能库，昨日已展开。今日居第 14，今日新增 1,249。上一期采集以来默认分支新增 4 笔提交，均为小修复：设计展示中纳入 JPEG 与 WebP 模型图、Three.js 指针坐标换算减去画布偏移、全局安装时在目标目录检测助手、普通实现清单为每一步显示复选框。最新 Release 仍为 v2.15.0（2026-08-13），变化较小，今日只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/mongodb/mongo" target="_blank" rel="noopener noreferrer">mongodb/mongo</a></h3>
+    <p class="repo"><a href="https://github.com/mongodb/mongo" target="_blank" rel="noopener noreferrer">https://github.com/mongodb/mongo</a></p>
+    <p class="mention-metrics">Star 总数 28,772 · 今日新增 +7</p>
+    <p>居本期榜单第 15，今日 +7。MongoDB 数据库。上一期采集以来默认分支 master 新增 61 笔提交。偏数据库内核，本期只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/keycloak/keycloak" target="_blank" rel="noopener noreferrer">keycloak/keycloak</a></h3>
+    <p class="repo"><a href="https://github.com/keycloak/keycloak" target="_blank" rel="noopener noreferrer">https://github.com/keycloak/keycloak</a></p>
+    <p class="mention-metrics">Star 总数 38,570 · 今日新增 +23</p>
+    <p>居本期榜单第 16，今日 +23。开源身份与访问管理。最新 Release 为 26.8.4（2026-12-21）。上一期采集以来默认分支新增 5 笔提交，包括创建用户时未知组路径返回 400、领域导入指南提醒不要内联凭据等。本期只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener noreferrer">kalil0321/reverse-api-engineer</a></h3>
+    <p class="repo"><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener noreferrer">https://github.com/kalil0321/reverse-api-engineer</a></p>
+    <p class="mention-metrics">Star 总数 8,577 · 今日新增 +851</p>
+    <p>居本期榜单第 17，今日 +851。榜单描述称可把任意网站逆向为类型化 API 客户端，并支持多种编码代理。昨日在文末点名，当时最新 Release 为 v0.18.0；今日发布了 v0.19.0（2026-12-23T03:58Z），上一期采集以来默认分支新增 4 笔提交，包括 Antigravity 相关后端与代理运行支持。涉及对第三方网站接口的逆向，使用前需确认目标网站条款与授权，本期只作记录，不展开也不提供使用建议。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/earendil-works/pi" target="_blank" rel="noopener noreferrer">earendil-works/pi</a></h3>
+    <p class="repo"><a href="https://github.com/earendil-works/pi" target="_blank" rel="noopener noreferrer">https://github.com/earendil-works/pi</a></p>
+    <p class="mention-metrics">Star 总数 128,959 · 今日新增 +526</p>
+    <p>居本期榜单第 19，今日 +526。AI 代理工具包与编码代理 CLI，昨日作为重点展开。上一期采集以来提交接口在默认分支上返回 469 笔提交（其中 159 笔为合并提交），多数属于 pi-roam 范围，且以测试（test）与修复为主，另有 macOS 发布流程调整、移除 compaction 摘要请求的固定输出上限等；用自有 OAuth 应用登录 MCP 服务器的改动随后被回退。最新 Release 仍为 v1.11.0（2026-12-21）。今日只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/mrdoob/three.js" target="_blank" rel="noopener noreferrer">mrdoob/three.js</a></h3>
+    <p class="repo"><a href="https://github.com/mrdoob/three.js" target="_blank" rel="noopener noreferrer">https://github.com/mrdoob/three.js</a></p>
+    <p class="mention-metrics">Star 总数 122,270 · 今日新增 +150</p>
+    <p>居本期榜单第 22，今日 +150。JavaScript 3D 库。最新 Release 为 r188（2026-12-21）。上一期采集以来默认分支 dev 新增 11 笔提交，包括 TSL 新增视差遮蔽映射、切线坐标系与色彩空间转换修复等。偏三维图形，本期只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/evanw/esbuild" target="_blank" rel="noopener noreferrer">evanw/esbuild</a></h3>
+    <p class="repo"><a href="https://github.com/evanw/esbuild" target="_blank" rel="noopener noreferrer">https://github.com/evanw/esbuild</a></p>
+    <p class="mention-metrics">Star 总数 40,303 · 今日新增 +4</p>
+    <p>居本期榜单第 23，今日 +4。面向 Web 的打包工具。最近推送仍为 2026-08-09，最新 Release 为 v0.28.2（2026-08-08），上一期采集以来默认分支没有新增提交。本期只点名。</p>
+  </article>
+    </section>
+    <section class="card">
+      <h2>数据说明</h2>
+      <p>官方每日榜单页面（<a href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">https://github.com/trending?since=daily</a>）在 2026-12-24 08:16（Asia/Shanghai，CST）通过 HTTP 完整采集，页面标题为当日（today）榜单，共列出 23 个仓库；其中 solidjs/solid 一行显示为「1 star today」，其余各行均显示 stars today。页面未显示许可证，因此指标里不填写许可证；语言、star 总数与今日新增均直接引自当日官方 HTML。仓库许可证、默认分支、创建时间、最近推送时间、Release 与默认分支提交记录通过 GitHub 只读接口读取，并与项目 README 自述分开书写。提交接口按默认分支自上次采集 2026-12-23T00:19:54Z 起分页拉取，返回结果中没有晚于本次采集时刻 00:16:38Z 的提交。earendil-works/pi 与 appwrite/appwrite 的提交数包含合并提交。Release 时间取自 GitHub Release 记录的发布时间。本报告未安装或运行任何仓库代码，也未调用额外翻译或模型 API。</p>
+      <p>语言、许可证、star 总数或今日新增如果当时没有记到，页面就留空，不补 0，也不写「未知」。</p>
+    </section>
+    <footer>
+      <nav aria-label="归档"><a href="../index.html">精选归档</a></nav>
+      <p>正式刊在 trending/2026-12-24/。根目录仍是 AI Builders Digest，不受本页影响。</p>
+    </footer>
+  </div>
+</body>
+</html>
