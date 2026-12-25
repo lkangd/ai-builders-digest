@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="index,follow" />
+  <meta name="gt-edition" content="official" />
+  <meta name="gt-date" content="2026-12-25" />
+  <meta name="gt-label" content="2026-12-25" />
+  
+  <title>GitHub Trending 精选 — 2026-12-25</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7f7f7; color: #222222; font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: #ff385c; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 72px; }
+    .banner { background: #fff1f2; border: 1px solid #ffd5dc; border-radius: 14px; padding: 14px 16px; }
+    .banner strong { display: block; color: #ff385c; font-size: 14px; line-height: 1.5; }
+    .banner p, .source p, .block p, .mention p, .intro p, .lede p { margin: 8px 0 0; font-size: 15px; line-height: 1.75; color: #3f3f3f; }
+    .path { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+    .mast { margin: 22px 0 8px; }
+    .pill { display: inline-block; background: #fff1f2; color: #ff385c; border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700; }
+    h1 { margin: 12px 0 0; font-size: 32px; line-height: 1.25; font-weight: 600; letter-spacing: -0.03em; }
+    .sub { margin: 8px 0 0; color: #6a6a6a; font-size: 15px; line-height: 1.5; }
+    h2 { margin: 0 0 8px; font-size: 20px; line-height: 1.35; font-weight: 600; }
+    h3 { margin: 0; font-size: 20px; line-height: 1.35; font-weight: 600; }
+    h3 a, .repo a { text-decoration: none; }
+    h3 a:hover, .repo a:hover, .toc a:hover { text-decoration: underline; }
+    .card { background: #ffffff; border: 1px solid #ebebeb; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); padding: 22px 24px; margin-top: 14px; }
+    .featured { box-shadow: inset 3px 0 0 #ff385c, 0 2px 8px rgba(0,0,0,0.04); }
+    .kicker { margin: 0 0 6px; font-size: 12px; font-weight: 700; color: #6a6a6a; }
+    .pick-head { display: flex; gap: 14px; align-items: flex-start; }
+    .rank { flex: 0 0 auto; width: 36px; height: 36px; border-radius: 999px; background: #fff1f2; color: #ff385c; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+    .repo, .recorded-title, .as-recorded, .license, .mention-metrics { margin: 6px 0 0; color: #6a6a6a; font-size: 13px; line-height: 1.6; word-break: break-word; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .badge { background: #f7f7f7; border-radius: 999px; padding: 3px 8px; font-size: 12px; font-weight: 600; color: #222222; }
+    .metrics { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
+    .metric { min-width: 108px; border: 1px solid #ebebeb; border-radius: 10px; padding: 10px 12px; background: #ffffff; }
+    .metric dt { margin: 0; font-size: 11px; font-weight: 700; color: #6a6a6a; }
+    .metric dd { margin: 4px 0 0; font-size: 18px; line-height: 1.2; font-weight: 700; }
+    .block { margin-top: 16px; }
+    .block h4 { margin: 0; font-size: 13px; }
+    .fact, .try { border-radius: 10px; padding: 12px 14px; }
+    .fact { background: #f7f7f7; }
+    .try { background: #fff1f2; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; }
+    .toc a { font-size: 14px; font-weight: 600; text-decoration: none; }
+    .mention { padding: 16px 0; border-top: 1px solid #ebebeb; }
+    .mention:first-of-type { border-top: 0; padding-top: 0; }
+    .mention h3 { font-size: 16px; }
+    footer { margin-top: 18px; color: #6a6a6a; font-size: 13px; line-height: 1.7; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; background: #f7f7f7; border-radius: 4px; padding: 0 4px; }
+    @media (max-width: 640px) {
+      .wrap { padding: 16px 14px 48px; }
+      h1 { font-size: 26px; }
+      .card { padding: 16px; }
+      .metric { min-width: calc(50% - 8px); flex: 1 1 calc(50% - 8px); }
+      .metric dd { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" data-gt-page="issue">
+    
+    <header class="mast">
+      <span class="pill">独立精选 · 不是 GitHub 官方界面</span>
+      <h1>GitHub Trending 精选</h1>
+      <p class="sub">2026-12-25</p>
+    </header>
+    <section class="card source">
+      <h2>榜单从哪里来</h2>
+      <p>唯一榜单事实来源是 GitHub 官方 Trending，范围是每日、所有编程语言。本页不另排榜，也不把 star 热度写成成熟度。</p>
+      <p><a href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">https://github.com/trending?since=daily</a></p>
+      <p>采集时间 <time datetime="2026-12-25T08:22:23+08:00">2026-12-25 08:22</time>（Asia/Shanghai，CST）。当日页面列出 18 个仓库，这里展开 7 个，点名 11 个。</p>
+    </section>
+    <section class="card intro">
+      <h2>今天怎么读</h2>
+      <p>这是 2026-12-25 的 GitHub Trending 精选。榜单来自官方每日页面（所有编程语言）：<a href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">https://github.com/trending?since=daily</a> ，采集时间为 2026-12-25 08:22（Asia/Shanghai，CST）。当日页面共列出 18 个仓库，今日新增最高的是 stablyai/orca（+3,035），其次是 NVIDIA/NOCA（+1,669）、nextlevelbuilder/ui-ux-pro-max-skill（+1,251）与 pingdotgg/t3code（+1,051）。上一期正式刊是 2026-12-24，采集时间为 2026-12-24 08:16（Asia/Shanghai，CST）。与近期各期相比，stablyai/orca、pingdotgg/t3code、BerriAI/litellm、anthropics/skills、anthropics/sandbox-runtime、pydantic/monty 与 google-gemini/demolab 在本系列历史各期中均未出现过，今日首次展开，主题集中在编码代理的统一控制、Agent Skills、LLM 网关与 AI 生成代码的沙箱。12-22 至 12-24 已展开或点名过的 nextlevelbuilder/ui-ux-pro-max-skill、google/skills、NVIDIA/NOCA、earendil-works/pi、alibaba/open-code-review、kalil0321/reverse-api-engineer 与 fastrepl/anarlog 今日仍在榜，变化以修复和小幅功能为主，转入文末点名并简述变化。下面展开项里的语言、star 总数和「今日新增」均引自榜单页面当时显示的数字；榜单行未显示许可证，因此指标里不填写许可证，许可证信息写在各项目的已核对事实中。这是独立精选，不是 GitHub 官方界面。不要把热度当成成熟度。</p>
+    </section>
+    <section class="card lede featured">
+      <p class="kicker">开头先看</p>
+      <h2>今天值得先打开的</h2>
+      <p>今天最值得先看的是两个首次进入本系列精选、都围绕「同时驾驭多个编码代理」的项目：Orca 与 T3 Code。Orca（stablyai/orca）居今日榜单第 6，今日新增 3,035 为全榜最高，README 自述为一个开源的代理开发环境，可使用你自己的 Claude Code 或 Codex 订阅，在 Slack、Linear 或 GitHub 中把任务交给 bot，并通过并行 worktree、远程服务器与手机端跟进和审阅代理的工作；它在 12-24 发布了 v1.4.322，加入跨窗口拖拽、重新打开已关闭的聊天、Muse Code 聊天，以及在界面中提交 GitHub PR 评审。T3 Code（pingdotgg/t3code）居第 14，今日新增 1,051，README 自述为编码代理的开源控制平面，在本机运行 Claude Code、Codex、OpenCode 等代理并提供统一界面，桌面、网页与手机端显示同一组线程；上一期采集以来默认分支新增 220 笔提交，其中包括把 GitHub Copilot 作为内置提供商接入，最新稳定版仍为 v0.1.17（12-19），期间发布了多个 v0.1.18 nightly 预发布。以上功能描述来自项目自述与发布说明，许可证与提交记录来自 GitHub 公开元数据，本报告未安装或运行这两个项目。</p>
+    </section>
+    <nav class="toc" aria-label="本页目录"><a href="#pick-1">1 Orca</a><a href="#pick-2">2 T3 Code</a><a href="#pick-3">3 LiteLLM</a><a href="#pick-4">4 Anthropic Skills</a><a href="#pick-5">5 Sandbox Runtime</a><a href="#pick-6">6 Monty</a><a href="#pick-7">7 Gemini DemoLab</a><a href="#mentions">其余点名</a></nav>
+    <article class="card pick featured" id="pick-1">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">1</div>
+      <div>
+        <h3><a href="https://github.com/stablyai/orca" target="_blank" rel="noopener noreferrer">Orca</a></h3>
+        <p class="repo"><a href="https://github.com/stablyai/orca" target="_blank" rel="noopener noreferrer">https://github.com/stablyai/orca</a></p>
+        <div class="badges"><span class="badge">先看</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://orca.dev" target="_blank" rel="noopener noreferrer">https://orca.dev</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>210,737</dd></div><div class="metric"><dt>今日新增</dt><dd>+3,035</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 210,737 stars · 今日 +3,035</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Orca 是一个开源的代理开发环境（ADE），口号是「自带一切」：使用你自己的 Claude Code 或 Codex、本地或远程机器与工具，可以从 Slack 或手机发起请求，代理需要你介入时只需切换一个标签页。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 介绍的能力包括：Orca Bots，在 Slack、Linear 或 GitHub 中让 bot 修 bug，bot 运行在你自己的 Claude Code 或 Codex 上，完成后可在 Orca 中审阅或接手；同一代理会话可在聊天界面与原始 CLI 之间切换而不丢失上下文；把大任务交给一个代理，由它拆分并在独立工作区启动工作代理；并行 worktree 让多个代理互不干扰；可配对远程 Orca 服务器、SSH 主机或为 worktree 分配云端虚拟机；手机端可在代理需要你时收到提醒并回复；还可在 diff 的具体行上留言反馈给代理，并从 diff 起草提交信息与 PR。bot 的记忆以 Markdown 文件保存，便于阅读和修改。这些均为项目自述。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对同时使用多个编码代理、希望把任务分派、并行执行、审阅 diff 与手机跟进放在一个界面里的开发者，Orca 提供了一个可对照的工作方式；它依赖你已有的代理订阅，README 也说明会收集匿名使用数据并提供退出方式，试用前值得先看隐私说明。今日新增为全榜最高，但这只代表关注度，不代表稳定性。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>本系列历史各期均未收录 Orca，今日首次展开。Release 记录中最新桌面版为 v1.4.322（2026-12-24T15:06Z 发布），发布说明列出：在 Orca 窗口之间拖动 bot、工作区、项目或标签页；用快捷键重新打开已关闭的聊天；为聊天或 bot 选择 Muse Code；可开启提示建议；在合并按钮旁选择 Approve 或打开 Review 提交评论、请求修改；手机端可直接在聊天中回答 bot 的问题。另有 Android 预发布 android-v0.0.83（2026-12-24T21:49Z）。上一期采集（2026-12-24T00:16:38Z）以来，截至本次采集，默认分支新增 1,125 笔提交，其中约 813 笔为 fix、97 笔为 perf，feat 类约 45 笔，包括模拟器面板的多项操作、原生聊天显示编排工作代理当前使用的工具与模型、文件与 Git 操作改走桌面后端等。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2026-03-17，默认分支为 main，许可证为 MIT，最近推送时间为 2026-12-25T00:23Z。Release 记录显示 12-22 至 12-24 几乎每天发布一个桌面版本（v1.4.318 至 v1.4.322）。提交统计不含本次采集时刻之后的 3 笔提交。本报告未安装或运行 Orca。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>如果本机已登录 Claude Code 或 Codex，可从 orca.dev 下载桌面版，在一个测试仓库中新建两个 worktree，分别交给代理处理互不相关的小改动，再在 diff 视图中逐行留言并观察反馈是否回到对应代理。</p>
+  </section>
+  </article><article class="card pick featured" id="pick-2">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">2</div>
+      <div>
+        <h3><a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener noreferrer">T3 Code</a></h3>
+        <p class="repo"><a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener noreferrer">https://github.com/pingdotgg/t3code</a></p>
+        <div class="badges"><span class="badge">先看</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://t3.codes" target="_blank" rel="noopener noreferrer">https://t3.codes</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>110,991</dd></div><div class="metric"><dt>今日新增</dt><dd>+1,051</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 110,991 stars · 今日 +1,051</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 T3 Code 是编码代理的开源控制平面：它在你的机器上运行编码代理，并提供一个统一、快速的界面，可以在桌前开始一个线程，再从手机上批准下一步。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 称它支持 Claude Code、Codex、OpenCode、Grok Build、Antigravity、Kiro、Pi、Muse Code、fx、GitHub Copilot 以及任意 ACP 代理，只要代理已在电脑上配置好即可控制；它不转售模型用量，而是驱动你已经登录的代理。其他自述特点包括：在同一线程中途切换模型、让 Claude 把任务交给 Codex；一个服务端对应桌面、网页与手机客户端并显示相同线程；可通过局域网、Tailscale 或 T3 Connect 远程连接；每个线程可在独立 worktree 中工作，审阅 diff 后一键提交、推送并创建 PR。README 还说明 MIT 许可证只覆盖源代码，不授予 T3 Code 名称与标识的商标权，公开分支需使用自己的品牌。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对在多个编码代理之间切换、又希望在桌面和手机上接续同一会话的开发者，T3 Code 提供了统一的线程、worktree 与 PR 流程。项目仍处于 0.1.x 版本，且日常以 nightly 预发布推进，适合在测试仓库中试用，不宜直接作为团队唯一的工作入口。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>本系列历史各期均未收录 T3 Code，今日首次展开。Release 记录中最新稳定版为 v0.1.17（2026-12-19T03:06Z 发布），发布说明列出语音笔记、在线程浏览器中打开终端命令启动的页面、按所有者或仓库选择 GitHub 账号、用于屏幕共享时遮蔽敏感信息的广播模式（beta）等。上一期采集以来发布了 4 个 v0.1.18 nightly 预发布，最新为 v0.1.18-nightly.20261224.6746（2026-12-24T20:21Z）。同期默认分支截至本次采集新增 220 笔提交，其中 feat 类 20 笔，包括 GitHub Copilot 通过其 SDK 作为内置提供商运行、在 T3 Code 中登录或退出 Copilot、源码托管支持 Bitbucket Data Center，以及多项移动端的提供商与模型管理功能；其余多为修复与性能改进。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2026-02-08，默认分支为 main，许可证为 MIT，最近推送时间为 2026-12-25T00:23Z。Release 接口返回的最近记录中，稳定版只有 v0.1.17 等少数几个，其余为 nightly 预发布。提交统计不含本次采集时刻之后的 1 笔提交。本报告未安装或运行 T3 Code。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>在一个测试仓库中安装 T3 Code 桌面版，选择本机已配置的一个编码代理新建线程，让它在独立 worktree 中完成一个小改动，然后在 diff 视图中审阅并尝试一键提交；如需从手机接续，再按文档配对移动端。</p>
+  </section>
+  </article><article class="card pick" id="pick-3">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">3</div>
+      <div>
+        <h3><a href="https://github.com/BerriAI/litellm" target="_blank" rel="noopener noreferrer">LiteLLM</a></h3>
+        <p class="repo"><a href="https://github.com/BerriAI/litellm" target="_blank" rel="noopener noreferrer">https://github.com/BerriAI/litellm</a></p>
+        
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://docs.litellm.ai/docs/" target="_blank" rel="noopener noreferrer">https://docs.litellm.ai/docs/</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>65,772</dd></div><div class="metric"><dt>今日新增</dt><dd>+75</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 65,772 stars · 今日 +75</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 LiteLLM 是一个开源 AI 网关，用 OpenAI 格式提供统一接口调用 100 多家 LLM 提供商，可作为 Python SDK 直接集成，也可部署为代理服务器，作为团队或组织的集中式服务。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 列出的网关能力包括虚拟密钥、花费跟踪、护栏、负载均衡与管理面板，并支持 /chat/completions、/responses、/embeddings、/batches、/rerank、/messages 等端点，以及自动路由和 A2A 代理调用。README 提到「8ms P95 延迟（1k RPS）」与 Netflix 等采用者，均为项目自述。README 还介绍了一个独立的 litellm-core 发行包，仅提供 SDK，不含可选依赖、CLI 与面板，并提示不要与 litellm 装在同一环境。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对需要在多家模型提供商之间统一接口、按团队分配虚拟密钥并统计花费的工程团队，LiteLLM 是常见的自托管网关选择；升级 LTS 版本前应核对 PgBouncer 密码这一变更是否影响现有部署。今日新增只有 75，热度不高，但它的工程参考价值不取决于当日排名。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>本系列历史各期均未收录 LiteLLM，今日首次展开。Release 记录中最新的正式版本按发布时间是 1.108.35（LTS，2026-12-23T23:07Z），版本号更高的正式版为 v1.115.0（2026-12-22T21:49Z），另有预发布 v1.116.0-rc.1（2026-12-23）。1.108.35 的发布说明提示：启用了花费日志收集 sidecar 与内置 PgBouncer 的部署，需要确保数据库连接串包含密码，因为内置 PgBouncer 升级到 1.26.2 后会拒绝空密码；该版本还修复了 Claude Code 请求在 /v1/messages 上被护栏返回 400 等问题。上一期采集以来，截至本次采集，默认分支新增 216 笔提交，其中 feat 类约 31 笔，集中在角色（roles）管理：代理管理员可创建、编辑、删除角色并分配给用户，角色可在面板中添加、审核 MCP 服务器与管理 MCP 工具集；另有云端代理发现的界面与路由限制，以及多项路由、计费与 Bedrock 相关修复。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2023-07-27，默认分支为 main，最近推送时间为 2026-12-25T00:22Z。GitHub 将许可证标记为 Other（NOASSERTION）；仓库 LICENSE 文件写明 litellm/enterprise/ 目录下的内容适用该目录中的单独许可证，其余内容适用 MIT。提交统计不含本次采集时刻之后的 1 笔提交。本报告未部署代理或调用任何模型接口。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>在本地用 uv tool install &#39;litellm[proxy]&#39; 安装代理，配置一个自己已有的模型后启动 litellm，再用 OpenAI SDK 把 base_url 指向本地端口发送一次请求，观察花费记录是否出现在管理面板中。</p>
+  </section>
+  </article><article class="card pick" id="pick-4">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">4</div>
+      <div>
+        <h3><a href="https://github.com/anthropics/skills" target="_blank" rel="noopener noreferrer">Anthropic Skills</a></h3>
+        <p class="repo"><a href="https://github.com/anthropics/skills" target="_blank" rel="noopener noreferrer">https://github.com/anthropics/skills</a></p>
+        
+        
+        
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>211,877</dd></div><div class="metric"><dt>今日新增</dt><dd>+414</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 211,877 stars · 今日 +414</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 说明该仓库收录 Anthropic 为 Claude 实现的 skills：skills 是由说明、脚本与资源组成的文件夹，Claude 会按需动态加载，以可重复的方式完成特定任务，例如按公司品牌规范创建文档或按组织流程分析数据。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 称仓库中的 skills 覆盖创意与设计、开发与技术（如 Web 应用测试、MCP 服务器生成）、企业沟通流程以及文档处理；每个 skill 独立成文件夹，核心是包含说明与元数据的 SKILL.md。仓库还包含 spec 目录中的 Agent Skills 规范与 template 目录中的模板。README 特别说明，skills/docx、skills/pdf、skills/pptx 与 skills/xlsx 是支撑 Claude 文档能力的文档创建与编辑 skills，作为复杂 skill 的参考公开。README 的免责声明写明这些 skills 仅用于演示与教学，实际 Claude 中的行为可能不同，用于关键任务前应充分测试。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对想为自己的团队编写可复用代理技能、或想了解 SKILL.md 结构与 Agent Skills 规范的开发者，这个仓库提供了从简单模板到复杂文档处理 skill 的参考实现；由于项目自述其为演示与教学用途，直接用于生产流程前需要自行验证。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>本系列历史各期均未收录 anthropics/skills，今日首次展开。仓库没有 Release 记录。上一期采集以来默认分支没有新增提交，最近推送时间为 2026-12-22T19:50Z。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2025-09-22，默认分支为 main。GitHub 接口未返回仓库级许可证，仓库根目录也没有 LICENSE 文件；README 称其中许多 skills 采用 Apache 2.0，skills/docx 与 skills/pdf 目录下确有 Apache License 2.0 文本。本报告未安装任何 skill。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>在 Claude Code 中运行 /plugin marketplace add anthropics/skills，安装 example-skills，然后打开其中一个 skill 的 SKILL.md，对照 template 目录的模板，为自己团队的一项重复性任务草拟一个 skill。</p>
+  </section>
+  </article><article class="card pick" id="pick-5">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">5</div>
+      <div>
+        <h3><a href="https://github.com/anthropics/sandbox-runtime" target="_blank" rel="noopener noreferrer">Sandbox Runtime</a></h3>
+        <p class="repo"><a href="https://github.com/anthropics/sandbox-runtime" target="_blank" rel="noopener noreferrer">https://github.com/anthropics/sandbox-runtime</a></p>
+        
+        
+        
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>8,354</dd></div><div class="metric"><dt>今日新增</dt><dd>+435</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 8,354 stars · 今日 +435</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Anthropic Sandbox Runtime（srt）是一个轻量沙箱工具，在操作系统层面为任意进程强制实施文件系统与网络限制，无需容器。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 称 srt 使用操作系统原生沙箱机制（macOS 上的 sandbox-exec、Linux 上的 bubblewrap）以及基于代理的网络过滤，可用于限制代理、本地 MCP 服务器、bash 命令与任意进程，既可作为 CLI 也可作为库使用。默认策略是进程以最小权限启动：写操作默认全部禁止，需显式允许路径；网络默认全部禁止，需显式允许域名；读取默认允许，可通过 denyRead 限制。README 给出的示例是用 srt 包裹 MCP 文件系统服务器，并通过 ~/.srt-settings.json 配置限制。README 标明这是为 Claude Code 开发的 Beta 研究预览，API 与配置格式可能变化；Windows 部分还列出了已知限制，例如过滤规则不会跟随在创建套接字前替换线程凭据的进程。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对希望在不引入容器的情况下，限制编码代理或本地 MCP 服务器能读写哪些文件、能访问哪些域名的开发者，srt 提供了一个默认收紧、按需放开的方案；但它仍是研究预览，且各平台的隔离机制与限制不同，不能把它当作完备的安全边界。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>本系列历史各期均未收录 sandbox-runtime，今日首次展开。最新 Release 为 v0.0.84（2026-12-18T22:00Z），变更列表包括：新增只限制网络的 macOS 配置 networkOnly；新增网络请求的默认允许或拒绝以及规则；srt-proxy 新增 --parent-proxy，把所有请求转发给另一个代理；以及 CI 调整。上一期采集以来默认分支没有新增提交，最近推送时间为 2026-12-23T00:29Z。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2025-10-20，默认分支为 main，许可证为 Apache-2.0。本报告未安装 srt，也未执行其中的示例命令。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>阅读 README 的 How It Works 与对应平台的已知限制后，可在一次性的测试目录中全局安装 @anthropic-ai/sandbox-runtime，配置只允许写入当前目录、不允许网络的设置，再用 srt 运行一条只读取文件的命令，观察限制是否按预期生效。</p>
+  </section>
+  </article><article class="card pick" id="pick-6">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">6</div>
+      <div>
+        <h3><a href="https://github.com/pydantic/monty" target="_blank" rel="noopener noreferrer">Monty</a></h3>
+        <p class="repo"><a href="https://github.com/pydantic/monty" target="_blank" rel="noopener noreferrer">https://github.com/pydantic/monty</a></p>
+        
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://pydantic.dev/docs/monty/" target="_blank" rel="noopener noreferrer">https://pydantic.dev/docs/monty/</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Rust</dd></div><div class="metric"><dt>Star 总数</dt><dd>9,855</dd></div><div class="metric"><dt>今日新增</dt><dd>+118</dd></div></dl>
+    <p class="as-recorded">榜单实录：Rust · 9,855 stars · 今日 +118</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Monty 是一个用 Rust 编写的安全 Python 沙箱，用于运行 AI 编写的代码，目标是避免基于容器的沙箱在运行大模型生成代码时的延迟、复杂度与成本。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 称 Monty 有两种形态：以软件包安装、MIT 许可的 OSS Monty（Python 3.15 沙箱），以及托管在 Pydantic Logfire 中的 Agent Sandboxes。README 给出的延迟数字是：从运行中的池里新建一个 OSS Monty 沙箱不到 1 毫秒，Agent Sandboxes 经网络约 20 毫秒，而某类沙箱服务约 1,500 毫秒，这些均为项目自述。README 强调沙箱内部不存在文件系统、环境变量与网络，只能通过调用方传入的函数与挂载访问宿主；宿主函数执行后，沙箱只能看到返回值。提供 Python、JavaScript/TypeScript 与 Rust 安装方式，并说明 Monty 为 Pydantic AI 的 Code Mode 提供运行环境。文档另列有安全模型、资源限制、快照与支持的 Python 子集。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对让代理编写并执行 Python 代码、又不想为每次执行启动容器的开发者，Monty 提供了一个由宿主显式授权外部能力的沙箱思路；由于它只支持 Python 子集且最新版本线仍是 beta，接入前应对照文档确认所需语法与标准库是否受支持。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>本系列历史各期均未收录 Monty，今日首次展开。Release 记录中最新的是预发布 v1.8.0-beta.4（2026-12-18T10:44Z），最新正式版为 v1.7.0（2026-11-24）。上一期采集以来默认分支新增 2 笔提交：Path.read_text 处理通用换行，以及普通函数的关键字参数绑定不再走通用绑定逻辑。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2023-05-28，默认分支为 main，许可证为 MIT，最近推送时间为 2026-12-24T22:37Z。Monty 的 Release 列表最初通过 GitHub 网页的 releases 订阅源读取，之后用 GitHub 接口复核，两者一致。本报告未安装 Monty 或执行示例代码。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>在本地虚拟环境中用 uv add pydantic-monty 安装，运行 README 中的示例，把一段模型生成的小段 Python 代码交给沙箱执行，并尝试只通过 external_lookup 暴露一个宿主函数，观察沙箱是否只能通过该函数访问外部数据。</p>
+  </section>
+  </article><article class="card pick" id="pick-7">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">7</div>
+      <div>
+        <h3><a href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener noreferrer">Gemini DemoLab</a></h3>
+        <p class="repo"><a href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener noreferrer">https://github.com/google-gemini/demolab</a></p>
+        
+        
+        
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>JavaScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>9,374</dd></div><div class="metric"><dt>今日新增</dt><dd>+560</dd></div></dl>
+    <p class="as-recorded">榜单实录：JavaScript · 9,374 stars · 今日 +560</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Gemini DemoLab 是 Gemini 团队整理的一组创意、前端与实验性代理 skills，用于设计和构建应用、网页界面与交互式演示。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 列出 4 个 skill：deep-research，派生并行子代理分别检索、核对一手来源并综合成带引用的报告；gemini-frontend-design，按需求设计与构建网页，涵盖首屏形式、布局、配色、字体、图像、文案与动效；nano-banana-parallax，构建滚动驱动的多层 2.5D 视差叙事网站；research-visuals，作为 deep-research 的配套，把核实过的证据转成图表、示意图与插图。README 给出了多项偏好评测结果，例如称 deep-research 在数百次盲评中获得评审偏好的比例超过 90%，这些均为项目自述，未经独立复核。安装方式包括 Vercel skills CLI、Context7、Antigravity、Claude Code、Cursor 与 Codex。README 声明这不是 Google 官方支持的产品。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对使用编码代理做前端设计、资料调研或演示页面的开发者，DemoLab 提供了可直接安装的 skill 样例，也可以作为编写自己 skill 的参考；其中部分 skill 面向特定 Gemini 模型能力，换用其他模型时效果可能不同。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>本系列历史各期均未收录 DemoLab，今日首次展开。仓库没有 Release 记录。上一期采集以来默认分支新增 1 笔提交，为合并 PR #12「fix/deep-research-match-user-language」，从标题看是让 deep-research 匹配用户语言的修复。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2026-10-20，默认分支为 main，许可证为 Apache-2.0，最近推送时间为 2026-12-24T15:00Z。本报告未安装这些 skills。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>可以用 npx skills add google-gemini/demolab --skill gemini-frontend-design 安装单个 skill，然后让编码代理用同一份简短需求分别在加载与不加载该 skill 的情况下生成一个页面，比较布局与文案差异。</p>
+  </section>
+  </article>
+    <section class="card" id="mentions">
+      <h2>其余上榜项目</h2>
+      <p class="kicker">点名，未展开。数字仍是采集当时的实录。</p>
+      <article class="mention">
+    <h3><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener noreferrer">nextlevelbuilder/ui-ux-pro-max-skill</a></h3>
+    <p class="repo"><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener noreferrer">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</a></p>
+    <p class="mention-metrics">Star 总数 169,997 · 今日新增 +1,251</p>
+    <p>居本期榜单第 1，今日 +1,251。面向编码代理的 UI/UX 设计技能库，12-23 已展开，12-24 在文末点名。上一期采集以来默认分支新增 3 笔提交：把 RSC 相关依赖的安全下限提高到 19.2.9 与 19.3.1、把 MCP 预批准限定在随附服务器范围内、缺少必需数据文件时搜索直接失败。最新 Release 仍为 v2.15.0（2026-08-13）。今日只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/google/skills" target="_blank" rel="noopener noreferrer">google/skills</a></h3>
+    <p class="repo"><a href="https://github.com/google/skills" target="_blank" rel="noopener noreferrer">https://github.com/google/skills</a></p>
+    <p class="mention-metrics">Star 总数 27,438 · 今日新增 +267</p>
+    <p>居本期榜单第 3，今日 +267。面向 Google 产品与技术的 Agent Skills，12-18 与 12-23 曾展开。上一期采集以来默认分支新增 1 笔提交，为 litert-google-tensor 2.0.2 更新 Developer Device Platform 技能引用。仓库没有 Release 记录。今日只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener noreferrer">NVIDIA/NOCA</a></h3>
+    <p class="repo"><a href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener noreferrer">https://github.com/NVIDIA/NOCA</a></p>
+    <p class="mention-metrics">Star 总数 12,287 · 今日新增 +1,669</p>
+    <p>居本期榜单第 4，今日 +1,669。NVIDIA 面向隔离目标机器的计算机操作代理与 CLI，12-23 作为重点展开，12-24 追踪过正式版 v0.0.2。上一期采集以来默认分支没有新增提交，最近推送仍为 2026-12-23T04:48Z，最新 Release 仍为 v0.0.2。没有新变化，今日只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/earendil-works/pi" target="_blank" rel="noopener noreferrer">earendil-works/pi</a></h3>
+    <p class="repo"><a href="https://github.com/earendil-works/pi" target="_blank" rel="noopener noreferrer">https://github.com/earendil-works/pi</a></p>
+    <p class="mention-metrics">Star 总数 129,389 · 今日新增 +422</p>
+    <p>居本期榜单第 5，今日 +422。AI 代理工具包与编码代理 CLI，12-23 作为重点展开，12-24 在文末点名。上一期采集以来默认分支新增 33 笔提交，多数属于 pi-roam 范围，包括移除 p2 及其 Mac 应用、移除 chord 的 app kit 与 workers 组件、设备码显示地址与二维码、消息搜索支持在句子中查找中日韩词语等，另有多项测试稳定性修复。最新 Release 仍为 v1.11.0（2026-12-21）。今日只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener noreferrer">kalil0321/reverse-api-engineer</a></h3>
+    <p class="repo"><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener noreferrer">https://github.com/kalil0321/reverse-api-engineer</a></p>
+    <p class="mention-metrics">Star 总数 9,970 · 今日新增 +986</p>
+    <p>居本期榜单第 7，今日 +986。榜单描述称可把任意网站逆向为类型化 API 客户端。12-23 与 12-24 均在文末点名。上一期采集以来默认分支新增 18 笔提交，包括批量运行与成本上限、--sandbox 限制代理的命令与文件、默认 Claude 模型调整等。最新 Release 仍为 v0.19.0（2026-12-23）。涉及对第三方网站接口的逆向，使用前需确认目标网站条款与授权，本期只作记录。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/f/prompts.chat" target="_blank" rel="noopener noreferrer">f/prompts.chat</a></h3>
+    <p class="repo"><a href="https://github.com/f/prompts.chat" target="_blank" rel="noopener noreferrer">https://github.com/f/prompts.chat</a></p>
+    <p class="mention-metrics">Star 总数 181,105 · 今日新增 +127</p>
+    <p>居本期榜单第 8，今日 +127。社区提示词分享与收集站点，可自行托管。上一期采集以来默认分支没有新增提交，仓库没有 Release 记录。偏提示词内容库，与本期开发工具主线关系较弱，只作记录。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/hacksider/Deep-Live-Cam" target="_blank" rel="noopener noreferrer">hacksider/Deep-Live-Cam</a></h3>
+    <p class="repo"><a href="https://github.com/hacksider/Deep-Live-Cam" target="_blank" rel="noopener noreferrer">https://github.com/hacksider/Deep-Live-Cam</a></p>
+    <p class="mention-metrics">Star 总数 101,888 · 今日新增 +450</p>
+    <p>居本期榜单第 9，今日 +450。仓库描述称可实时换脸并用单张图片生成视频深度伪造，12-23 曾在文末记录。上一期采集以来默认分支没有新增提交，最新 Release 仍为 2.9（2026-12-14）。偏多媒体应用且涉及伪造内容风险，只作记录。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener noreferrer">alibaba/open-code-review</a></h3>
+    <p class="repo"><a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener noreferrer">https://github.com/alibaba/open-code-review</a></p>
+    <p class="mention-metrics">Star 总数 60,840 · 今日新增 +444</p>
+    <p>居本期榜单第 10，今日 +444。AI 驱动的代码评审 CLI，12-23 已展开，12-24 追踪过 v1.15.1。上一期采集以来默认分支新增 7 笔提交，包括新增带 OCR 健康检查的 DeepSeek Harness bundle、SDK 重试上限可配置、模型建议中加入 Claude Opus 5.6 与 Sonnet 5.6，以及 PR 关闭或合并时取消未完成检查与评审的 CI 调整。最新 Release 仍为 v1.15.1（2026-12-23）。今日只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/fastrepl/anarlog" target="_blank" rel="noopener noreferrer">fastrepl/anarlog</a></h3>
+    <p class="repo"><a href="https://github.com/fastrepl/anarlog" target="_blank" rel="noopener noreferrer">https://github.com/fastrepl/anarlog</a></p>
+    <p class="mention-metrics">Star 总数 14,163 · 今日新增 +373</p>
+    <p>居本期榜单第 12，今日 +373。本地优先的开源 AI 会议笔记工具，12-20 至 12-22 连续展开，12-23 在文末点名。上一期采集以来默认分支新增 34 笔提交，多为修复，另有首页会议图标、用 Record 或 Cmd+N 开始录音、悬停显示实时转写，以及德语、法语、荷兰语与日语落地页。最新 Release 为 desktop_v2.0.21（2026-12-23）。偏会议记录应用，今日只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener noreferrer">Thysrael/Horizon</a></h3>
+    <p class="repo"><a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener noreferrer">https://github.com/Thysrael/Horizon</a></p>
+    <p class="mention-metrics">Star 总数 16,918 · 今日新增 +361</p>
+    <p>居本期榜单第 17，今日 +361。仓库描述称可用 AI 生成中英文每日新闻简报。上一期采集以来发布了 v2.0.0（2026-12-24T07:45Z），默认分支新增 11 笔提交，多为 2.0 更新日志、迁移指南与发布流程文档，另有升级 brotli 与 brotlicffi 的安全修复。偏资讯聚合应用，只作记录。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/x119/OpenIHU" target="_blank" rel="noopener noreferrer">x119/OpenIHU</a></h3>
+    <p class="repo"><a href="https://github.com/x119/OpenIHU" target="_blank" rel="noopener noreferrer">https://github.com/x119/OpenIHU</a></p>
+    <p class="mention-metrics">Star 总数 226 · 今日新增 +37</p>
+    <p>居本期榜单第 18，今日 +37，总 star 226。仓库描述为 Take control of your Volvo。上一期采集以来默认分支没有新增提交，仓库没有 Release 记录，GitHub 接口未返回许可证。偏车辆控制应用，与本期开发工具主线不符，只作记录。</p>
+  </article>
+    </section>
+    <section class="card">
+      <h2>数据说明</h2>
+      <p>官方每日榜单页面（<a href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">https://github.com/trending?since=daily</a>）在 2026-12-25 08:22（Asia/Shanghai，CST）通过 curl 完整采集，页面标题为当日（today）榜单，共列出 18 个仓库，各行均显示 stars today。页面未显示许可证，因此指标里不填写许可证；语言、star 总数与今日新增均直接引自当日官方 HTML。仓库许可证、默认分支、创建时间、最近推送时间与 Release 通过 GitHub 只读接口读取；stablyai/orca 与 pydantic/monty 的 Release 接口一度因未认证请求频率限制返回 403，随后分别改用 releases 订阅源与 GitHub 接口读取。anthropics/skills 的 GitHub 接口未返回仓库级许可证，根目录也没有 LICENSE 文件；BerriAI/litellm 的许可证被 GitHub 标记为 Other，按 LICENSE 文件说明为 MIT 与 enterprise 目录单独许可证并存。默认分支提交记录通过 GitHub 只读接口按上次采集 2026-12-24T00:16:38Z 起分页拉取，stablyai/orca 共 12 页；统计时剔除了晚于本次采集时刻 2026-12-25T00:22:19Z 的提交（stablyai/orca 3 笔、BerriAI/litellm 1 笔、pingdotgg/t3code 1 笔）。google-gemini/demolab 的 1 笔提交为合并提交。Release 时间取自 GitHub Release 记录的发布时间。本报告未安装或运行任何仓库代码，也未调用额外翻译或模型 API。</p>
+      <p>语言、许可证、star 总数或今日新增如果当时没有记到，页面就留空，不补 0，也不写「未知」。</p>
+    </section>
+    <footer>
+      <nav aria-label="归档"><a href="../index.html">精选归档</a></nav>
+      <p>正式刊在 trending/2026-12-25/。根目录仍是 AI Builders Digest，不受本页影响。</p>
+    </footer>
+  </div>
+</body>
+</html>
