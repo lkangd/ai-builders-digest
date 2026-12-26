@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="index,follow" />
+  <meta name="gt-edition" content="official" />
+  <meta name="gt-date" content="2026-12-26" />
+  <meta name="gt-label" content="2026-12-26" />
+  
+  <title>GitHub Trending 精选 — 2026-12-26</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7f7f7; color: #222222; font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: #ff385c; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 72px; }
+    .banner { background: #fff1f2; border: 1px solid #ffd5dc; border-radius: 14px; padding: 14px 16px; }
+    .banner strong { display: block; color: #ff385c; font-size: 14px; line-height: 1.5; }
+    .banner p, .source p, .block p, .mention p, .intro p, .lede p { margin: 8px 0 0; font-size: 15px; line-height: 1.75; color: #3f3f3f; }
+    .path { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+    .mast { margin: 22px 0 8px; }
+    .pill { display: inline-block; background: #fff1f2; color: #ff385c; border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700; }
+    h1 { margin: 12px 0 0; font-size: 32px; line-height: 1.25; font-weight: 600; letter-spacing: -0.03em; }
+    .sub { margin: 8px 0 0; color: #6a6a6a; font-size: 15px; line-height: 1.5; }
+    h2 { margin: 0 0 8px; font-size: 20px; line-height: 1.35; font-weight: 600; }
+    h3 { margin: 0; font-size: 20px; line-height: 1.35; font-weight: 600; }
+    h3 a, .repo a { text-decoration: none; }
+    h3 a:hover, .repo a:hover, .toc a:hover { text-decoration: underline; }
+    .card { background: #ffffff; border: 1px solid #ebebeb; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); padding: 22px 24px; margin-top: 14px; }
+    .featured { box-shadow: inset 3px 0 0 #ff385c, 0 2px 8px rgba(0,0,0,0.04); }
+    .kicker { margin: 0 0 6px; font-size: 12px; font-weight: 700; color: #6a6a6a; }
+    .pick-head { display: flex; gap: 14px; align-items: flex-start; }
+    .rank { flex: 0 0 auto; width: 36px; height: 36px; border-radius: 999px; background: #fff1f2; color: #ff385c; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+    .repo, .recorded-title, .as-recorded, .license, .mention-metrics { margin: 6px 0 0; color: #6a6a6a; font-size: 13px; line-height: 1.6; word-break: break-word; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .badge { background: #f7f7f7; border-radius: 999px; padding: 3px 8px; font-size: 12px; font-weight: 600; color: #222222; }
+    .metrics { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
+    .metric { min-width: 108px; border: 1px solid #ebebeb; border-radius: 10px; padding: 10px 12px; background: #ffffff; }
+    .metric dt { margin: 0; font-size: 11px; font-weight: 700; color: #6a6a6a; }
+    .metric dd { margin: 4px 0 0; font-size: 18px; line-height: 1.2; font-weight: 700; }
+    .block { margin-top: 16px; }
+    .block h4 { margin: 0; font-size: 13px; }
+    .fact, .try { border-radius: 10px; padding: 12px 14px; }
+    .fact { background: #f7f7f7; }
+    .try { background: #fff1f2; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; }
+    .toc a { font-size: 14px; font-weight: 600; text-decoration: none; }
+    .mention { padding: 16px 0; border-top: 1px solid #ebebeb; }
+    .mention:first-of-type { border-top: 0; padding-top: 0; }
+    .mention h3 { font-size: 16px; }
+    footer { margin-top: 18px; color: #6a6a6a; font-size: 13px; line-height: 1.7; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; background: #f7f7f7; border-radius: 4px; padding: 0 4px; }
+    @media (max-width: 640px) {
+      .wrap { padding: 16px 14px 48px; }
+      h1 { font-size: 26px; }
+      .card { padding: 16px; }
+      .metric { min-width: calc(50% - 8px); flex: 1 1 calc(50% - 8px); }
+      .metric dd { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" data-gt-page="issue">
+    
+    <header class="mast">
+      <span class="pill">独立精选 · 不是 GitHub 官方界面</span>
+      <h1>GitHub Trending 精选</h1>
+      <p class="sub">2026-12-26</p>
+    </header>
+    <section class="card source">
+      <h2>榜单从哪里来</h2>
+      <p>唯一榜单事实来源是 GitHub 官方 Trending，范围是每日、所有编程语言。本页不另排榜，也不把 star 热度写成成熟度。</p>
+      <p><a href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">https://github.com/trending?since=daily</a></p>
+      <p>采集时间 <time datetime="2026-12-26T08:19:37+08:00">2026-12-26 08:19</time>（Asia/Shanghai，CST）。当日页面列出 15 个仓库，这里展开 7 个，点名 8 个。</p>
+    </section>
+    <section class="card intro">
+      <h2>今天怎么读</h2>
+      <p>这是 2026-12-26 的 GitHub Trending 精选。榜单来自官方每日页面（所有编程语言）：<a href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">https://github.com/trending?since=daily</a> ，采集时间为 2026-12-26 08:19（Asia/Shanghai，CST）。当日页面共列出 15 个仓库，今日新增最高的是 ccch1mneyyy/dsh-Go（+2,375），其次是 nextlevelbuilder/ui-ux-pro-max-skill（+1,962）、kalil0321/reverse-api-engineer（+1,504）与 pingdotgg/t3code（+1,281）。上一期正式刊是 2026-12-25，采集时间为 2026-12-25 08:22（Asia/Shanghai，CST）。与本系列历史各期相比，ccch1mneyyy/dsh-Go、ccch1mneyyy/dsh-TUI 与 0x0funky/agent-sprite-forge 此前从未出现，今日首次展开；thesysdev/openui 在 12-04 至 12-09 连续展开过，今日再次上榜，作为再次入选追踪。昨日首次展开的 pingdotgg/t3code 与 BerriAI/litellm，以及 12-23、12-24 展开过的 alibaba/open-code-review，今日仍在榜，继续追踪新增变化。12-23 至 12-25 已展开或点名过的 nextlevelbuilder/ui-ux-pro-max-skill、google-gemini/demolab、mlflow/mlflow、pydantic/monty、kalil0321/reverse-api-engineer 与 Thysrael/Horizon，以及偏智能家居的 Gamer92000/echo-dot-assist 与非官方 VPN 客户端 armanlife/arman-vpn-client，转入文末点名。下面展开项里的语言、star 总数和「今日新增」均引自榜单页面当时显示的数字；榜单行未显示许可证，因此指标里不填写许可证，许可证信息写在各项目的已核对事实中。这是独立精选，不是 GitHub 官方界面。不要把热度当成成熟度。</p>
+    </section>
+    <section class="card lede featured">
+      <p class="kicker">开头先看</p>
+      <h2>今天值得先打开的</h2>
+      <p>今天最值得先看的是首次进入本系列的 DSH Go，以及昨日首次展开、今日仍保持高频迭代的 T3 Code。DSH Go（ccch1mneyyy/dsh-Go）居今日榜单第 2，今日新增 2,375 为全榜最高，README 自述为 DeepSeek Harness 及其他编码代理的社区客户端，覆盖 Android、iOS、HarmonyOS、Windows、macOS 与 Linux，可在手机本机运行 DSH，也可通过 SSH 或局域网网关遥控电脑，并在同一界面切换 Claude Code、Codex、Gemini CLI 等代理；最新版本为 v2.3.3（12-23 发布），上一期采集以来默认分支没有新增提交。T3 Code（pingdotgg/t3code）居第 15，今日新增 1,281，README 自述为编码代理的开源控制平面；上一期采集以来默认分支新增 232 笔提交，其中 194 笔为修复、27 笔为性能改进，最新稳定版仍为 v0.1.17（12-19），期间又发布了 5 个 v0.1.18 nightly 预发布。以上功能描述来自项目自述与发布说明，许可证与提交记录来自 GitHub 公开元数据，本报告未安装或运行这两个项目。</p>
+    </section>
+    <nav class="toc" aria-label="本页目录"><a href="#pick-1">1 DSH Go</a><a href="#pick-2">2 T3 Code</a><a href="#pick-3">3 DSH TUI</a><a href="#pick-4">4 OpenUI</a><a href="#pick-5">5 Agent Sprite Forge</a><a href="#pick-6">6 Open Code Review</a><a href="#pick-7">7 LiteLLM</a><a href="#mentions">其余点名</a></nav>
+    <article class="card pick featured" id="pick-1">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">1</div>
+      <div>
+        <h3><a href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank" rel="noopener noreferrer">DSH Go</a></h3>
+        <p class="repo"><a href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank" rel="noopener noreferrer">https://github.com/ccch1mneyyy/dsh-Go</a></p>
+        <div class="badges"><span class="badge">先看</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://go.chimneys.ai" target="_blank" rel="noopener noreferrer">https://go.chimneys.ai</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Dart</dd></div><div class="metric"><dt>Star 总数</dt><dd>77,612</dd></div><div class="metric"><dt>今日新增</dt><dd>+2,375</dd></div></dl>
+    <p class="as-recorded">榜单实录：Dart · 77,612 stars · 今日 +2,375</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 DSH Go 是 DeepSeek Harness（DSH）及其他编码代理的社区客户端，可在 Android、iOS、HarmonyOS、Windows、macOS 与 Linux 上使用；FAQ 明确说明它不是官方产品，与 DeepSeek 没有隶属或背书关系。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 介绍的能力包括：在手机上原生与 DSH 对话，或在同一界面切换到 Claude Code、Codex、Antigravity、Gemini CLI、OpenCode、Qwen Code、Goose、Pi 及自定义 ACP 代理；在「模型渠道」中填写一次 API 密钥即可在兼容代理间共用，也可通过 SSH 连接没有安装 DSH 的机器。Android、iOS 与 HarmonyOS 会在本机打包 DSH 0.3.0-rc.2 运行环境，桌面端打包 Node 22 并提供加密的局域网网关。「Agent Hive」把手机、电脑与服务器上的代理放到同一张蜂巢图上，可在共享任务板上分工或让各代理独立思考，并按席位设置权限。其他自述功能包括插件市场、飞书、企业微信、钉钉、Notion 与 Linear 连接器、MCP 服务器管理，以及可选的手机自动化；README 说明密码、支付等敏感步骤默认保持阻止。此外还有 Live2D 伙伴房间、宠物等偏娱乐的模块，可在简洁模式中隐藏。这些均为项目自述。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对希望离开电脑后仍能在手机上发起、跟进编码代理任务，或在多个代理之间切换的开发者，DSH Go 提供了一个跨平台的移动与桌面入口。需要注意的是，它是社区项目，README 说明目前不接受外部 Pull Request；手机自动化会操作真实应用与账号，试用时应保留默认的敏感操作限制。今日新增为全榜最高，但这只代表关注度，不代表稳定性。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>本系列历史各期均未收录 DSH Go，今日首次展开。Release 记录中最新版本为 v2.3.3（2026-12-23T10:23Z 发布），发布说明列出：Skydive 后台屏可搜索并选择要打开的应用，在可拖动、缩放的悬浮窗中查看操作；五项操控权限集中在 Skydive 首页管理；首次使用默认选择主屏并打开语音；连接状态随无障碍与 Shizuku 等通道变化刷新。前一版本 v2.3.2（2026-12-23T03:37Z）是 Android 紧急修复，修复 2.3.1 正式包缺少 Flutter 插件注册代码导致的启动闪退。上一期采集（2026-12-25T00:22:23Z）以来，默认分支没有新增提交，最近一次提交为 2026-12-24T19:09Z，内容是按渠道清理 GitHub 上已归档的旧 Android 安装包。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2026-10-25，默认分支为 main，许可证为 AGPL-3.0，最近推送时间为 2026-12-24T19:10Z。README 补充说明核心代码采用 AGPL-3.0，sdk/ 与 examples/ 目录采用 MIT，名称、标志与吉祥物不在 AGPL-3.0 覆盖范围内。仓库根目录包含 app、runtime、sdk、market、services 等目录。本报告未安装或运行 DSH Go。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>如果使用 Android 且已有可用的模型渠道，可从 Release 页面下载 arm64 APK，首次启动选择「本机」或「远程主机」，在一个测试项目里让代理完成一个只读的小任务（例如解释某个文件），观察会话记录与权限提示；涉及手机自动化的功能先不要开启。</p>
+  </section>
+  </article><article class="card pick featured" id="pick-2">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">2</div>
+      <div>
+        <h3><a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener noreferrer">T3 Code</a></h3>
+        <p class="repo"><a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener noreferrer">https://github.com/pingdotgg/t3code</a></p>
+        <div class="badges"><span class="badge">先看</span><span class="badge">再次入选</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://t3.codes" target="_blank" rel="noopener noreferrer">https://t3.codes</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>112,244</dd></div><div class="metric"><dt>今日新增</dt><dd>+1,281</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 112,244 stars · 今日 +1,281</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 T3 Code 是编码代理的开源控制平面：它在你的机器上运行 Claude Code、Codex 等编码代理并提供统一界面，可以在桌前开始一个线程，再从手机上批准下一步。昨日（12-25）首次展开，本期追踪新增变化。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 称它支持 Claude Code、Codex、OpenCode、GitHub Copilot 以及任意 ACP 代理，只要代理已在电脑上配置好即可控制；一个服务端对应桌面、网页与手机客户端并显示相同线程；每个线程可在独立 worktree 中工作，审阅 diff 后提交、推送并创建 PR。这些均为项目自述，与昨日记录相比 README 的定位描述没有变化。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对在多个编码代理之间切换、又希望在桌面和手机上接续同一会话的开发者，T3 Code 仍是值得关注的统一入口。项目仍处于 0.1.x 版本，日常以 nightly 预发布推进，一天内两百多笔提交多数是修复，说明迭代很快但也意味着行为可能频繁变化，适合在测试仓库中试用。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>与昨日（2026-12-25）相比：最新稳定版仍为 v0.1.17（2026-12-19T03:06Z）。上一期采集以来又发布了 5 个 v0.1.18 nightly 预发布，最新为 v0.1.18-nightly.20261225.6803（2026-12-25T23:45Z）；另有一个 nightly 于本次采集时刻之后发布，未计入。同期默认分支截至本次采集新增 232 笔提交，其中 194 笔为修复、27 笔为性能改进，feat 类 3 笔：新增 T3 Code Wrapped 2026、桌面端关闭到托盘时保持代理运行、改进提供商设置。性能改进包括新建线程的 worktree 在按下发送时已就绪、代理回合写入的数据库页减少等。昨日记录的是新增 220 笔提交并把 GitHub Copilot 作为内置提供商接入；今日的变化以修复与性能为主，没有新的稳定版。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认默认分支为 main，许可证为 MIT，最近推送时间为 2026-12-26T00:21Z。Release 接口返回的最近 30 条记录中，稳定版只有 v0.1.17，其余为 nightly 预发布。提交统计来自 GitHub 只读接口分页拉取的 3 页结果，不含本次采集时刻之后的 1 笔提交。本报告未安装或运行 T3 Code。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>如果昨天已经在测试仓库中试用过，可以对照 nightly 发布说明看看提供商设置的变化；如果还没试过，可安装桌面版，选择本机已配置的一个编码代理新建线程，让它在独立 worktree 中完成一个小改动，再在 diff 视图中审阅。</p>
+  </section>
+  </article><article class="card pick" id="pick-3">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">3</div>
+      <div>
+        <h3><a href="https://github.com/ccch1mneyyy/dsh-TUI" target="_blank" rel="noopener noreferrer">DSH TUI</a></h3>
+        <p class="repo"><a href="https://github.com/ccch1mneyyy/dsh-TUI" target="_blank" rel="noopener noreferrer">https://github.com/ccch1mneyyy/dsh-TUI</a></p>
+        
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://tui.chimneys.ai/" target="_blank" rel="noopener noreferrer">https://tui.chimneys.ai/</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>9,659</dd></div><div class="metric"><dt>今日新增</dt><dd>+83</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 9,659 stars · 今日 +83</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 DSH TUI 是 DeepSeek Harness 的终端界面插件，与 DSH Go 出自同一作者，主打高性能、低占用，可通过 npm 一键安装。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 介绍的能力包括：流式显示思考过程、分栏 diff 卡片、可用 Ctrl+B 打开的可调宽度侧栏（9 个内置面板）、可点击的时间线与实时 TPS 指示；通过 /kernel 在 DSH、Claude 与 Codex 之间切换，并用 dsh-tui migrate 只读导入 Claude Code、Codex 等工具的历史会话；ACP 代理也可共用同一界面。还提供无界面的自动化命令 dst -p、插件管理命令与两套主题。README 称其为 DeepSeek Harness 官方负责人首推的社区插件，这是项目自述。README 特别提醒：Windows 默认配置以 danger-full-access 与 never 审批运行，在敏感凭据或不可信仓库附近使用前应收紧权限。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对习惯在终端里工作、同时使用 DSH 与其他编码代理的开发者，DSH TUI 提供了一个可切换内核的终端界面，并支持只读迁移已有会话。它与今日榜单第 2 的 DSH Go 同属一个作者的配套项目，但面向终端而非手机。Windows 默认权限较宽，试用前应先阅读其权限说明。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>本系列历史各期均未收录 DSH TUI，今日首次展开。最新 Release 为 v0.21.4（2026-12-25T08:42Z 发布），发布说明称自 v0.21.3 以来加入完整的 ACP 后端支持，Antigravity、OpenCode、Gemini CLI、Qwen Code、Pi 与自定义 ACP 代理都可通过 /kernel 选择；同版把主验证内核推进到 DSH 0.3.0-rc.5，并修复 /resume 列出未落盘空会话等问题。上一期采集以来默认分支新增 4 笔提交，即上述发布准备、内核升级与两项修复。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2026-08-13，默认分支为 main，许可证为 MIT，最近推送时间为 2026-12-26T00:17Z。仓库根目录包含 src、cli、docs、presets、tui-profile 等目录。本报告未安装或运行 DSH TUI。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>在 Node 版本满足 README 要求的机器上，按 README 用 npm 全局安装 DSH 与 dsh-tui，先在一个测试目录中启动，用 /kernel 查看可选后端，并检查当前权限与审批设置是否符合预期，再交给它一个只读的小任务。</p>
+  </section>
+  </article><article class="card pick" id="pick-4">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">4</div>
+      <div>
+        <h3><a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">OpenUI</a></h3>
+        <p class="repo"><a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">https://github.com/thesysdev/openui</a></p>
+        <div class="badges"><span class="badge">再次入选</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://www.openui.com" target="_blank" rel="noopener noreferrer">https://www.openui.com</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>25,994</dd></div><div class="metric"><dt>今日新增</dt><dd>+354</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 25,994 stars · 今日 +354</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 OpenUI 是围绕一种紧凑、面向流式输出的语言构建的全栈、框架无关的生成式 UI 框架：模型不再只输出文本，而是按你定义的组件库生成结构化界面。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 介绍：框架无关的核心之上有 React、Vue、Svelte、Angular、SwiftUI 与 Jetpack Compose 的官方运行时，channels 包可把同样的输出渲染为 Slack、Microsoft Teams、Discord、Telegram 与 WhatsApp 中的原生交互消息；React 另附图表、表单、表格等内置组件库与聊天界面。README 称 OpenUI Lang 比 JSON 最多节省 67% 的 token，这是项目自述。项目还提供供 Claude Code、Codex、Cursor、Copilot 等编码助手使用的 Agent Skill。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对希望让模型直接生成可交互界面、并在多种前端框架或聊天平台中复用同一套组件定义的开发者，OpenUI 提供了语言、渲染器与组件库的完整组合。它适合先在示例应用中评估生成结果的稳定性，再决定是否接入产品。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>上一次出现是 2026-12-09，当时记录语言运行时处于 1.3.0 系列。此后 Release 记录显示 12-23 发布了一批补丁版本：lang-core 与 react-lang 为 1.4.2，vue-lang、svelte-lang 与 angular-lang 为 1.3.2，发布说明写明 Vue、Svelte 与 Angular 加入了与 react-lang 一致的 refresh()，会重新执行所有查询并保留筛选条件与屏幕上的数据。12-24 默认分支还有让 Python 服务端的 generate_system_prompt 与服务端包保持一致、限定 intelligent-ui 表单动作范围等提交。上一期采集以来默认分支没有新增提交，最近推送时间为 2026-12-25T11:21Z。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2024-12-02，默认分支为 main，许可证为 MIT，主页为项目站点。仓库根目录包含 packages、templates、examples、spec、benchmarks 等目录。本报告未安装任何 OpenUI 包。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>可以先在项目站点的 Playground 中用默认组件库体验生成效果；若要在本地尝试，可按 README 运行其 CLI 创建示例应用，接入自己已有的模型后，让它生成一个带表格和图表的简单界面，观察流式渲染过程。</p>
+  </section>
+  </article><article class="card pick" id="pick-5">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">5</div>
+      <div>
+        <h3><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener noreferrer">Agent Sprite Forge</a></h3>
+        <p class="repo"><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener noreferrer">https://github.com/0x0funky/agent-sprite-forge</a></p>
+        
+        
+        
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>7,402</dd></div><div class="metric"><dt>今日新增</dt><dd>+142</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 7,402 stars · 今日 +142</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Agent Sprite Forge 是一组 Agent Skills，把一句需求变成 2D 游戏美术资源，包括角色、动作、地图，以及现在可在浏览器中游玩的完整游戏，面向 Claude Code、Codex、Grok 与 Antigravity。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 描述的流程是：先生成并确认一张角色主图，再为每个动作生成一段图生视频，然后由确定性的 Python 工具完成筛选、抠图、对齐、循环、调速与打包，导出给 Godot、Aseprite 或网页游戏使用。v1.0 起，代理还可以生成三种完整的单文件 HTML 游戏：HD-2D 风格的 Boss 战、有真实纵深的横版关卡与可走动的俯视地图。图像来源可以是配置的 API 密钥，也可以是本机已登录的 Codex、Antigravity 或 Grok 命令行工具。这些均为项目自述。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对用编码代理制作 2D 游戏原型、需要把生成图像整理成可用精灵动画的开发者，这个项目把生成与确定性的后处理串成了可重复的流程。它依赖图像与视频生成能力，效果取决于所用模型；偏游戏美术方向，与通用工程效率的关系较间接。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>本系列历史各期均未收录 Agent Sprite Forge，今日首次展开。Release 记录显示 v1.0.0 于 2026-12-24T06:23Z 发布，v1.0.1 于 2026-12-25T14:20Z 发布。v1.0.1 是小型修复版本：部分图像模型会把要求的纯品红背景画成偏暗或偏红的粉色，导致成品精灵残留背景或误删角色本身的粉色部分，该版本修复了这一问题；发布说明称 42 张曾残留完整背景的真实素材中有 40 张现在可以干净抠出。上一期采集以来默认分支新增 2 笔提交，分别是 v1.0.1 发布与 README 补充说明。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2026-04-23，默认分支为 main，许可证为 MIT，最近推送时间为 2026-12-25T23:31Z，仓库没有设置主页。仓库根目录包含 skills、tools、shared、src、tests 等目录以及多语言 README。本报告未安装这些 skills，也未运行其中的工具。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>如果本机已登录 Codex 或已配置图像 API，可按 README 为所用代理安装 skills，在一个空目录中请代理为一个简单角色生成待机与行走两组动画，检查导出的精灵表是否对齐、背景是否干净。</p>
+  </section>
+  </article><article class="card pick" id="pick-6">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">6</div>
+      <div>
+        <h3><a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener noreferrer">Open Code Review</a></h3>
+        <p class="repo"><a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener noreferrer">https://github.com/alibaba/open-code-review</a></p>
+        <div class="badges"><span class="badge">再次入选</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://open-codereview.ai" target="_blank" rel="noopener noreferrer">https://open-codereview.ai</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Go</dd></div><div class="metric"><dt>Star 总数</dt><dd>61,267</dd></div><div class="metric"><dt>今日新增</dt><dd>+469</dd></div></dl>
+    <p class="as-recorded">榜单实录：Go · 61,267 stars · 今日 +469</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Open Code Review 是一个混合架构的代码评审工具，结合确定性流水线与 LLM 代理，给出精确到行的评审意见，内置多语言规则集，并兼容 OpenAI 与 Anthropic 接口。12-23 已展开，12-24 追踪过 v1.15.1，12-25 在文末点名。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>榜单描述与 README 强调确定性流水线与 LLM 代理结合、行级评论，以及空指针、线程安全、XSS、SQL 注入等内置规则。这些均为项目自述。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对希望把 AI 代码评审接入团队流程的开发者，v1.15.2 的配置取消与重试上限设置值得留意；昨日以来的变化以修复和小功能为主，没有改变工具定位。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>上一期采集以来发布了 v1.15.2（2026-12-25T14:12Z）。发布说明列出的功能包括：允许取消 LLM 与提供商的请求覆盖配置、新增带 OCR 健康检查的 DeepSeek Harness bundle、SDK 重试上限可配置、模型建议中加入 Claude Opus 5.6 与 Sonnet 5.6；修复包括等待工作槽位后重新检查 token 预算、PR 关闭或合并时取消未完成的检查与评审、scan 在保存的会话中记录 git 分支。其中 DeepSeek Harness bundle、重试上限与模型建议等项，昨日点名时已作为默认分支提交记录过，今日进入正式版本。同期默认分支新增 4 笔提交，包括避免在评审进行中处理发现项、Windows 文件信息缓冲区对齐等修复。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认默认分支为 main，许可证为 Apache-2.0，最近推送时间为 2026-12-25T15:47Z。本报告未安装 CLI 或运行评审。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>如果已经在测试仓库中安装过，可升级到 v1.15.2 后对一个小的本地 diff 运行一次评审，比较输出与之前版本是否一致；尚未安装的话，可先阅读 README 中的安装与配置说明。</p>
+  </section>
+  </article><article class="card pick" id="pick-7">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">7</div>
+      <div>
+        <h3><a href="https://github.com/BerriAI/litellm" target="_blank" rel="noopener noreferrer">LiteLLM</a></h3>
+        <p class="repo"><a href="https://github.com/BerriAI/litellm" target="_blank" rel="noopener noreferrer">https://github.com/BerriAI/litellm</a></p>
+        <div class="badges"><span class="badge">再次入选</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://docs.litellm.ai/docs/" target="_blank" rel="noopener noreferrer">https://docs.litellm.ai/docs/</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>66,047</dd></div><div class="metric"><dt>今日新增</dt><dd>+271</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 66,047 stars · 今日 +271</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 LiteLLM 是一个开源 AI 网关，用 OpenAI 格式或各提供商原生格式调用 100 多家 LLM API，并提供花费跟踪、护栏、负载均衡与日志。昨日（12-25）首次展开，本期追踪新增变化。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 列出的网关能力包括花费跟踪、护栏、负载均衡与日志，支持 Bedrock、Azure、OpenAI、Anthropic、Vertex AI、vLLM 等提供商。这些均为项目自述，与昨日相比定位没有变化。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>正在使用 LiteLLM 代理并接入 Claude 多步工具调用的团队，可以关注这次关于 thinking block 签名的修复；升级前仍需核对 PgBouncer 密码这一变更。昨日以来以修复为主，没有改变项目定位。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>与昨日相比：上一期采集之后发布了 v1.114.3（2026-12-25T01:55Z）与 v1.115.1（2026-12-25T02:10Z）。两者的发布说明都重复了昨日提到的注意事项：启用花费日志收集 sidecar 与内置 PgBouncer 的部署需确保数据库连接串包含密码；并修复了 Claude 在文本之后再次思考再调用工具时出现的 400 Invalid signature in thinking block 错误，以及 pip 安装后 /ui 返回 404 的问题。v1.115.1 另修复了 Fireworks 调用丢失响应头的问题，并新增 Entra SCIM 的用户名属性映射。同期默认分支新增 88 笔提交，其中 71 笔为修复、13 笔为测试，包括为 MCP 服务器保存命名账号并创建使用这些账号的密钥、护栏拒绝前已发送的 Responses 流内容计入计费等。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>通过 GitHub 只读接口确认默认分支为 main，最近推送时间为 2026-12-26T00:19Z。GitHub 将许可证标记为 Other（NOASSERTION）；昨日核对 LICENSE 文件时记录为 MIT 与 enterprise 目录单独许可证并存。本报告未部署代理或调用任何模型接口。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>如果已经在本地运行 LiteLLM 代理，可查看 v1.115.1 发布说明，确认是否涉及自己使用的提供商与部署方式；尚未使用的话，可先阅读文档中的代理快速开始，再决定是否在本地试用。</p>
+  </section>
+  </article>
+    <section class="card" id="mentions">
+      <h2>其余上榜项目</h2>
+      <p class="kicker">点名，未展开。数字仍是采集当时的实录。</p>
+      <article class="mention">
+    <h3><a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener noreferrer">Thysrael/Horizon</a></h3>
+    <p class="repo"><a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener noreferrer">https://github.com/Thysrael/Horizon</a></p>
+    <p class="mention-metrics">Star 总数 18,029 · 今日新增 +950</p>
+    <p>居本期榜单第 1，今日 +950。仓库描述称可用 AI 生成中英文每日新闻简报，昨日在文末点名。上一期采集以来默认分支新增 28 笔提交，包括新增阿拉伯语从右到左排版的简报、每次运行后汇总流水线与投递结果，以及多项修复与重构；最新 Release 仍为 v2.0.0（2026-12-24）。偏资讯聚合应用，只作记录。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener noreferrer">google-gemini/demolab</a></h3>
+    <p class="repo"><a href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener noreferrer">https://github.com/google-gemini/demolab</a></p>
+    <p class="mention-metrics">Star 总数 10,180 · 今日新增 +870</p>
+    <p>居本期榜单第 3，今日 +870。用于构建和复现 Gemini 模型演示的 skills、提示词与脚本，昨日首次展开。上一期采集以来默认分支没有新增提交，最近推送仍为 2026-12-24T15:00Z，仓库没有 Release 记录。没有新变化，今日只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/mlflow/mlflow" target="_blank" rel="noopener noreferrer">mlflow/mlflow</a></h3>
+    <p class="repo"><a href="https://github.com/mlflow/mlflow" target="_blank" rel="noopener noreferrer">https://github.com/mlflow/mlflow</a></p>
+    <p class="mention-metrics">Star 总数 30,303 · 今日新增 +69</p>
+    <p>居本期榜单第 5，今日 +69。面向代理、大语言模型与机器学习模型的开源 AI 工程平台，12-24 作为重点展开。上一期采集以来默认分支新增 17 笔提交，多为修复，包括内置评分器只评判列表输出第一项、Haystack 与 DSPy 检索 span 上下文为空等，另有归档 trace 时流式处理 span、PII 检测新增可选类型，以及移除多项依赖版本上限；另有 1 笔提交晚于本次采集，未计入。最新正式 Release 仍为 v3.19.0（2026-12-21）。今日只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener noreferrer">nextlevelbuilder/ui-ux-pro-max-skill</a></h3>
+    <p class="repo"><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener noreferrer">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</a></p>
+    <p class="mention-metrics">Star 总数 171,747 · 今日新增 +1,962</p>
+    <p>居本期榜单第 6，今日 +1,962。面向编码代理的 UI/UX 设计技能库，12-23 已展开，12-24 与 12-25 在文末点名。上一期采集以来默认分支新增 8 笔提交，全部为修复，涉及搜索匹配简写十六进制颜色、uipro update 只刷新已安装的助手、图库预览标签可读性等。最新 Release 仍为 v2.15.0（2026-08-13）。今日只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener noreferrer">kalil0321/reverse-api-engineer</a></h3>
+    <p class="repo"><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener noreferrer">https://github.com/kalil0321/reverse-api-engineer</a></p>
+    <p class="mention-metrics">Star 总数 11,512 · 今日新增 +1,504</p>
+    <p>居本期榜单第 7，今日 +1,504。榜单描述称可把任意网站逆向为类型化 API 客户端，12-23 至 12-25 均在文末点名。上一期采集以来默认分支没有新增提交，最新 Release 仍为 v0.19.0（2026-12-23）。涉及对第三方网站接口的逆向，使用前需确认目标网站条款与授权，本期只作记录，不展开也不提供使用建议。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/Gamer92000/echo-dot-assist" target="_blank" rel="noopener noreferrer">Gamer92000/echo-dot-assist</a></h3>
+    <p class="repo"><a href="https://github.com/Gamer92000/echo-dot-assist" target="_blank" rel="noopener noreferrer">https://github.com/Gamer92000/echo-dot-assist</a></p>
+    <p class="mention-metrics">Star 总数 3,760 · 今日新增 +281</p>
+    <p>居本期榜单第 8，今日 +281。仓库描述称可把 Amazon Echo 设备变成 Home Assistant 本地语音卫星。上一期采集以来默认分支新增 4 笔提交，包括音量键步长设置、可关闭长按动作键恢复出厂设置、Zigbee 网络密钥格式修正；最近的 Release 均为 beta 预发布。偏智能家居应用，与本期开发工具主线不符，只作记录。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/pydantic/monty" target="_blank" rel="noopener noreferrer">pydantic/monty</a></h3>
+    <p class="repo"><a href="https://github.com/pydantic/monty" target="_blank" rel="noopener noreferrer">https://github.com/pydantic/monty</a></p>
+    <p class="mention-metrics">Star 总数 10,207 · 今日新增 +294</p>
+    <p>居本期榜单第 10，今日 +294。用 Rust 编写、面向 AI 所写代码的 Python 沙箱，昨日首次展开。上一期采集以来默认分支新增 1 笔提交，修复 Rust 1.101 下的 Clippy 与堆读取快照问题。最新 Release 仍为预发布 v1.8.0-beta.4（2026-12-18）。今日只点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/armanlife/arman-vpn-client" target="_blank" rel="noopener noreferrer">armanlife/arman-vpn-client</a></h3>
+    <p class="repo"><a href="https://github.com/armanlife/arman-vpn-client" target="_blank" rel="noopener noreferrer">https://github.com/armanlife/arman-vpn-client</a></p>
+    <p class="mention-metrics">Star 总数 2,476 · 今日新增 +340</p>
+    <p>居本期榜单第 11，今日 +340。仓库描述称其为面向 Android、Windows、macOS 与 Linux 的非官方 Firefox VPN 客户端。上一期采集以来默认分支没有新增提交，最近推送为 2026-12-22T19:14Z，最新 Release 为 v1.0.24（2026-12-09）。偏网络客户端应用，只作记录。</p>
+  </article>
+    </section>
+    <section class="card">
+      <h2>数据说明</h2>
+      <p>官方每日榜单页面（<a href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">https://github.com/trending?since=daily</a>）在 2026-12-26 08:19（Asia/Shanghai，CST）通过 curl 完整采集并保存，页面标题为当日（today）榜单，共列出 15 个仓库，各行均显示 stars today。页面未显示许可证，因此指标里不填写许可证；语言、star 总数与今日新增均直接引自当日官方 HTML。仓库许可证、默认分支、创建时间、最近推送时间与 Release 通过 GitHub 只读接口读取；armanlife/arman-vpn-client 与 BerriAI/litellm 的部分接口请求因未认证请求频率限制返回 403，改用 GitHub 只读接口的另一通道读取。BerriAI/litellm 的许可证被 GitHub 标记为 Other。默认分支提交记录按上次采集 2026-12-25T00:22:23Z 起拉取；ccch1mneyyy/dsh-Go、alibaba/open-code-review、ccch1mneyyy/dsh-TUI、pydantic/monty 的提交请求一度返回 403，改用 GitHub 只读接口的另一通道读取，pingdotgg/t3code 的提交同样通过该通道分页拉取，共 3 页。统计时剔除了晚于本次采集时刻 2026-12-26T00:19:37Z 的提交（pingdotgg/t3code 1 笔、mlflow/mlflow 1 笔）。Release 时间取自 GitHub Release 记录的发布时间。本报告未克隆仓库、未安装或运行任何仓库代码，也未调用额外翻译或模型 API。</p>
+      <p>语言、许可证、star 总数或今日新增如果当时没有记到，页面就留空，不补 0，也不写「未知」。</p>
+    </section>
+    <footer>
+      <nav aria-label="归档"><a href="../index.html">精选归档</a></nav>
+      <p>正式刊在 trending/2026-12-26/。根目录仍是 AI Builders Digest，不受本页影响。</p>
+    </footer>
+  </div>
+</body>
+</html>
