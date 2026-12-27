@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="index,follow" />
+  <meta name="gt-edition" content="official" />
+  <meta name="gt-date" content="2026-12-27" />
+  <meta name="gt-label" content="2026-12-27" />
+  
+  <title>GitHub Trending 精选 — 2026-12-27</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7f7f7; color: #222222; font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: #ff385c; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 72px; }
+    .banner { background: #fff1f2; border: 1px solid #ffd5dc; border-radius: 14px; padding: 14px 16px; }
+    .banner strong { display: block; color: #ff385c; font-size: 14px; line-height: 1.5; }
+    .banner p, .source p, .block p, .mention p, .intro p, .lede p { margin: 8px 0 0; font-size: 15px; line-height: 1.75; color: #3f3f3f; }
+    .path { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+    .mast { margin: 22px 0 8px; }
+    .pill { display: inline-block; background: #fff1f2; color: #ff385c; border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700; }
+    h1 { margin: 12px 0 0; font-size: 32px; line-height: 1.25; font-weight: 600; letter-spacing: -0.03em; }
+    .sub { margin: 8px 0 0; color: #6a6a6a; font-size: 15px; line-height: 1.5; }
+    h2 { margin: 0 0 8px; font-size: 20px; line-height: 1.35; font-weight: 600; }
+    h3 { margin: 0; font-size: 20px; line-height: 1.35; font-weight: 600; }
+    h3 a, .repo a { text-decoration: none; }
+    h3 a:hover, .repo a:hover, .toc a:hover { text-decoration: underline; }
+    .card { background: #ffffff; border: 1px solid #ebebeb; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); padding: 22px 24px; margin-top: 14px; }
+    .featured { box-shadow: inset 3px 0 0 #ff385c, 0 2px 8px rgba(0,0,0,0.04); }
+    .kicker { margin: 0 0 6px; font-size: 12px; font-weight: 700; color: #6a6a6a; }
+    .pick-head { display: flex; gap: 14px; align-items: flex-start; }
+    .rank { flex: 0 0 auto; width: 36px; height: 36px; border-radius: 999px; background: #fff1f2; color: #ff385c; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+    .repo, .recorded-title, .as-recorded, .license, .mention-metrics { margin: 6px 0 0; color: #6a6a6a; font-size: 13px; line-height: 1.6; word-break: break-word; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .badge { background: #f7f7f7; border-radius: 999px; padding: 3px 8px; font-size: 12px; font-weight: 600; color: #222222; }
+    .metrics { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
+    .metric { min-width: 108px; border: 1px solid #ebebeb; border-radius: 10px; padding: 10px 12px; background: #ffffff; }
+    .metric dt { margin: 0; font-size: 11px; font-weight: 700; color: #6a6a6a; }
+    .metric dd { margin: 4px 0 0; font-size: 18px; line-height: 1.2; font-weight: 700; }
+    .block { margin-top: 16px; }
+    .block h4 { margin: 0; font-size: 13px; }
+    .fact, .try { border-radius: 10px; padding: 12px 14px; }
+    .fact { background: #f7f7f7; }
+    .try { background: #fff1f2; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; }
+    .toc a { font-size: 14px; font-weight: 600; text-decoration: none; }
+    .mention { padding: 16px 0; border-top: 1px solid #ebebeb; }
+    .mention:first-of-type { border-top: 0; padding-top: 0; }
+    .mention h3 { font-size: 16px; }
+    footer { margin-top: 18px; color: #6a6a6a; font-size: 13px; line-height: 1.7; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; background: #f7f7f7; border-radius: 4px; padding: 0 4px; }
+    @media (max-width: 640px) {
+      .wrap { padding: 16px 14px 48px; }
+      h1 { font-size: 26px; }
+      .card { padding: 16px; }
+      .metric { min-width: calc(50% - 8px); flex: 1 1 calc(50% - 8px); }
+      .metric dd { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" data-gt-page="issue">
+    
+    <header class="mast">
+      <span class="pill">独立精选 · 不是 GitHub 官方界面</span>
+      <h1>GitHub Trending 精选</h1>
+      <p class="sub">2026-12-27</p>
+    </header>
+    <section class="card source">
+      <h2>榜单从哪里来</h2>
+      <p>唯一榜单事实来源是 GitHub 官方 Trending，范围是每日、所有编程语言。本页不另排榜，也不把 star 热度写成成熟度。</p>
+      <p><a href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">https://github.com/trending?since=daily</a></p>
+      <p>采集时间 <time datetime="2026-12-27T08:19:35+08:00">2026-12-27 08:19</time>（Asia/Shanghai，CST）。当日页面列出 15 个仓库，这里展开 7 个，点名 8 个。</p>
+    </section>
+    <section class="card intro">
+      <h2>今天怎么读</h2>
+      <p>2026-12-27（周日）官方 GitHub Trending 每日全语言榜单共收录 15 个仓库。本期围绕编码协作、AI 辅助开发、工程可观测性与前端工具链精选 7 个项目（含 6 个首次展开项与 1 个昨日返榜精简项），其余 8 个上榜仓库在文末点名说明。文中功能定位与特性以各仓库 README 自述为准，语言、star 数、许可证、提交与发布记录核对自当日榜单页与 GitHub 公开元数据，不将榜单热度等同于生产成熟度。</p>
+    </section>
+    <section class="card lede featured">
+      <p class="kicker">开头先看</p>
+      <h2>今天值得先打开的</h2>
+      <p>今天最值得先看的是首次展开的 Reverse API Engineer 与首次进入本系列的 Future AGI。Reverse API Engineer（kalil0321/reverse-api-engineer）居今日榜单第 5，今日新增 1,380 为全榜最高，README 自述可将任意网站的真实网络请求逆向生成带类型的 API 客户端，并支持 Claude Code、Codex、Cursor 与 OpenCode 等编码代理驱动；最新版本为 v0.19.0（12-23 发布），上一期采集以来默认分支新增 16 笔提交。Future AGI（future-agi/future-agi）居第 10，今日新增 906，README 自述为开源、可自托管的 LLM 与 AI 代理评估观测平台，覆盖 Tracing、Evals、Simulations、Datasets、Gateway 与 Guardrails；最新版本为 v1.68.2（12-25 发布），上一期采集以来默认分支没有新增提交。以上功能描述来自项目自述，许可证、提交与发布记录核对自 GitHub 公开元数据，本报告未安装或运行这两个项目。</p>
+    </section>
+    <nav class="toc" aria-label="本页目录"><a href="#pick-1">1 Reverse API Engineer</a><a href="#pick-2">2 Future AGI</a><a href="#pick-3">3 Claude Code Action</a><a href="#pick-4">4 Astryx</a><a href="#pick-5">5 Pi Web</a><a href="#pick-6">6 MinerU</a><a href="#pick-7">7 OpenUI</a><a href="#mentions">其余点名</a></nav>
+    <article class="card pick featured" id="pick-1">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">1</div>
+      <div>
+        <h3><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener noreferrer">Reverse API Engineer</a></h3>
+        <p class="repo"><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener noreferrer">https://github.com/kalil0321/reverse-api-engineer</a></p>
+        <div class="badges"><span class="badge">先看</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://reverseapi.dev" target="_blank" rel="noopener noreferrer">https://reverseapi.dev</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>12,873</dd></div><div class="metric"><dt>今日新增</dt><dd>+1,380</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 12,873 stars · 今日 +1,380</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述该项目把网站变成可编程 API：由人工或 AI 代理操作浏览器访问目标站点、录制网络流量为 HAR 文件，再由配置的模型读取流量生成带类型的 API 客户端代码。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 介绍其支持 Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C 与 PowerShell 等多语言客户端生成，提供 manual（人工操作浏览器）、agent（代理经 Playwright/Chrome DevTools MCP 或 agent-browser CLI 自动抓取）与 engineer（基于已有 HAR 重新生成）三种模式，并可通过 npx skills add 安装为 Claude Code、Codex、Cursor 与 OpenCode 的技能。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对经常需要对接无公开 API 的内部后台或第三方站点的开发者，它把“开 DevTools 复制 cURL 再手写封装”的重复劳动流程化，且能直接交给现有编码代理调用。实际使用时仍需遵守目标站点的访问条款与授权边界。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>该项目在 12-23 至 12-26 曾连续出现在本系列点名列表中，今日以 +1,380 居全榜当日新增首位并首次展开。上一期采集（2026-12-26 08:19 CST）以来默认分支新增 16 笔提交，涵盖手动模式起始页与 /new 命令、保留录制 HAR 中的全部 Cookie、限制 DevTools WebSocket 消息大小以及重新校验已生成客户端等改动；最新正式发布为 v0.19.0（12-23）。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2025-12-23，默认分支为 main，许可证为 MIT，主页为 <a href="https://reverseapi.dev" target="_blank" rel="noopener noreferrer">https://reverseapi.dev</a>，最近推送时间为 2026-12-26T21:10:08Z。README 注明因 cryptography 依赖变化，不再支持 Intel macOS 与 32 位 Windows。本报告未安装或运行该项目。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>可先在本地用 uv tool install reverse-api-engineer 安装 CLI，对一个公开、无需登录的简单网页（如公开招聘页或静态目录页）试用 manual 模式录制一次查询，检查生成的客户端代码与 README 是否符合项目规范。</p>
+  </section>
+  </article><article class="card pick featured" id="pick-2">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">2</div>
+      <div>
+        <h3><a href="https://github.com/future-agi/future-agi" target="_blank" rel="noopener noreferrer">Future AGI</a></h3>
+        <p class="repo"><a href="https://github.com/future-agi/future-agi" target="_blank" rel="noopener noreferrer">https://github.com/future-agi/future-agi</a></p>
+        <div class="badges"><span class="badge">先看</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://futureagi.com" target="_blank" rel="noopener noreferrer">https://futureagi.com</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>6,473</dd></div><div class="metric"><dt>今日新增</dt><dd>+906</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 6,473 stars · 今日 +906</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Future AGI 是面向 AI 代理与 LLM 应用的开源、可自托管端到端平台，围绕“追踪—评估—仿真—改进”闭环整合 Tracing、Evals、Simulations、Datasets、Gateway 与 Guardrails。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 介绍其支持按步骤追踪代理运行、运行代码/LLM/复合评估并接入 CI、在仿真环境中用不同用户画像测试文本与语音代理，再把失败案例反馈到提示词优化与实验对比；同时提供 Python、TypeScript、Java、Go、C# 及 Platform/Gateway SDK。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>随着代理工作流进入真实业务，单靠换更强模型难以定位退化原因。对于希望在自托管环境中把线上 trace、离线数据集评估与上线前回归串成一条链路的团队，这类一体化平台值得列入技术选型对比。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>首次进入本系列。GitHub Release 记录显示最新正式版为 v1.68.2（12-25 发布），此前 12-22 发布 v1.68.1、12-16 发布 v1.68.0；上一期采集以来默认分支没有新增提交，仓库最近推送时间为 2026-12-27T00:17:50Z。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2026-04-23，默认分支为 main，许可证为 Apache-2.0，主页为 <a href="https://futureagi.com" target="_blank" rel="noopener noreferrer">https://futureagi.com</a>，当日榜单显示 6,473 stars、今日新增 906。本报告未部署或运行该平台。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>先浏览仓库文档中的 Self-host 与 SDK 接入说明，选一条非生产环境的测试代理调用链接入 Tracing 与 1–2 个轻量评估指标，确认自托管依赖与资源开销是否匹配团队现有基础设施。</p>
+  </section>
+  </article><article class="card pick" id="pick-3">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">3</div>
+      <div>
+        <h3><a href="https://github.com/anthropics/claude-code-action" target="_blank" rel="noopener noreferrer">Claude Code Action</a></h3>
+        <p class="repo"><a href="https://github.com/anthropics/claude-code-action" target="_blank" rel="noopener noreferrer">https://github.com/anthropics/claude-code-action</a></p>
+        
+        
+        
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>11,014</dd></div><div class="metric"><dt>今日新增</dt><dd>+253</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 11,014 stars · 今日 +253</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述这是面向 GitHub PR 与 Issue 的通用 Claude Code Action，可根据工作流上下文响应 @claude 提及、Issue 指派或显式提示词，完成问答、代码评审与代码修改。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 介绍其具备智能模式识别、在 PR/Issue 评论中动态更新勾选进度条、输出结构化 JSON 作为 Action outputs，且运行在用户自己的 GitHub Runner 上；鉴权支持 Anthropic 直连（API Key 或工作负载身份联合）、Amazon Bedrock、Google Vertex AI 与 Microsoft Foundry。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对已经把协作重心放在 GitHub PR 与 Actions 的研发团队，它提供了把编码代理接入评审与小修补流程的官方参考实现，且支持通过云厂商托管模型与自有 Runner 控制权限边界。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>首次进入本系列。GitHub Release 记录显示最新标签为 v1.0.298（12-12 发布），主版本别名 v1 仍在维护；上一期采集以来默认分支没有新增提交，最近推送时间为 2026-12-24T04:04:43Z。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2025-05-19，默认分支为 main，许可证为 MIT，仓库未设置 description 与 homepage 字段。本报告未在仓库中配置或触发该 Action。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>可在一个测试仓库中按 README 配置最小只读权限的 PR 评论触发工作流，先仅用于解释某个 PR 的改动与风险点，观察在自有 Runner 上的耗时与 token 消耗，再决定是否放开写分支权限。</p>
+  </section>
+  </article><article class="card pick" id="pick-4">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">4</div>
+      <div>
+        <h3><a href="https://github.com/meta/astryx" target="_blank" rel="noopener noreferrer">Astryx</a></h3>
+        <p class="repo"><a href="https://github.com/meta/astryx" target="_blank" rel="noopener noreferrer">https://github.com/meta/astryx</a></p>
+        
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://astryx.atmeta.com" target="_blank" rel="noopener noreferrer">https://astryx.atmeta.com</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>37,830</dd></div><div class="metric"><dt>今日新增</dt><dd>+183</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 37,830 stars · 今日 +183</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Astryx 是源自 Meta 内部八年演进的开源设计系统（当前处于 Beta），基于 React 19+ 与 StyleX 构建，强调可完全定制且同时面向人类开发者与编码代理。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 介绍其提供 150+ 无障碍组件、基于 CSS 自定义属性的品牌主题与暗色模式，消费端只需引入预构建 CSS 与带类型 React 组件而无需引入构建插件或锁定样式方案，支持通过 swizzle 弹出组件源码；配套 CLI 的 init 命令会把使用指南写入 AGENTS.md/CLAUDE.md 以便 AI 助手按同一规范编写界面。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对使用 React 19+ 的前端团队而言，它把“开放内部原语 + 零构建插件门槛 + 显式写入 AGENTS.md/CLAUDE.md”的代理友好思路做成了一套完整组件库，值得前端与设计系统工程师关注其架构取舍。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>首次进入本系列。上一期采集以来默认分支新增 16 笔提交，包括 Typeahead 组件支持由应用初始化与修改输入查询（#11526）、无障碍浏览器测试超时调整、CI 检出超时保护与字体回退文档修订；最新正式发布为 v0.7.36（12-25），近三日保持每日发版节奏（v0.7.34 至 v0.7.36）。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2026-01-09，默认分支为 main，许可证为 MIT，最近推送时间为 2026-12-27T00:12:55Z，README 中给出 HTTPS 文档、Storybook 与 Sandbox 链接（<a href="https://astryx.atmeta.com" target="_blank" rel="noopener noreferrer">https://astryx.atmeta.com</a>）。本报告未安装或运行其 npm 包。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>可先在官网 Storybook 或 Sandbox 中在线浏览组件与主题变量，再在独立的 React 19 示例项目里安装 @astryxdesign/core 与 @astryxdesign/cli 并运行一次 init，检查生成到 AGENTS.md/CLAUDE.md 中的规范是否清晰实用。</p>
+  </section>
+  </article><article class="card pick" id="pick-5">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">5</div>
+      <div>
+        <h3><a href="https://github.com/agegr/pi-web" target="_blank" rel="noopener noreferrer">Pi Web</a></h3>
+        <p class="repo"><a href="https://github.com/agegr/pi-web" target="_blank" rel="noopener noreferrer">https://github.com/agegr/pi-web</a></p>
+        
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://agegr.github.io/pi-web/" target="_blank" rel="noopener noreferrer">https://agegr.github.io/pi-web/</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>9,297</dd></div><div class="metric"><dt>今日新增</dt><dd>+157</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 9,297 stars · 今日 +157</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Pi Web 是面向 pi 编码代理（earendil-works/pi）的本地浏览器界面，直接复用 pi 的本地配置与会话文件，便于在浏览器中管理会话、查看文件与调整模型配置。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 介绍其支持按项目分组浏览与恢复会话、两种会话分支方式（从历史消息派生独立新会话或原会话内分支）、在输入框用 # 引用其他会话上下文、侧边栏切换 Git worktree、预览代码/Markdown/图片/音频/PDF/DOCX 与 Git diff，并提供简体中文等多语言界面及桌面端下载。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>如果你已经在用 pi 编码代理，或正在调研终端代理如何与 Web 工作台结合，Pi Web 在多会话分支、跨会话引用与 Git worktree 管理上的交互设计有很强的参考价值。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>首次进入本系列。上一期采集以来默认分支新增 25 笔提交，包含 Markdown 预览划词引用（#2354）、输入框 PageUp/PageDown 滚动会话记录（#2353）、通过 Tailscale 在 NAS 上经 HTTPS 访问的 Docker 文档（#2355）以及会话请求头与构建追踪修复；最新正式版为 v0.25.0（12-24）。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2026-03-22，默认分支为 main，许可证为 MIT，主页为 <a href="https://agegr.github.io/pi-web/" target="_blank" rel="noopener noreferrer">https://agegr.github.io/pi-web/</a>，最近推送时间为 2026-12-26T18:03:21Z。本报告未安装或运行该应用。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>若本地已有 pi 历史会话，可按 README 的快速启动说明在仅监听本机的前提下打开 Pi Web，试一次会话分支与 Git diff 预览；未安装 pi 时可先阅读其中文文档评估工作流是否契合。</p>
+  </section>
+  </article><article class="card pick" id="pick-6">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">6</div>
+      <div>
+        <h3><a href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener noreferrer">MinerU</a></h3>
+        <p class="repo"><a href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener noreferrer">https://github.com/opendatalab/MinerU</a></p>
+        
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://opendatalab.github.io/MinerU/" target="_blank" rel="noopener noreferrer">https://opendatalab.github.io/MinerU/</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>86,305</dd></div><div class="metric"><dt>今日新增</dt><dd>+71</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 86,305 stars · 今日 +71</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>仓库简介与 README 自述 MinerU 用于把 PDF、Office 文档与扫描图片等复杂文档解析为面向 LLM 与 Agent 工作流的 Markdown 或结构化 JSON，支持文本、表格、公式与插图提取及页/块级引用。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 顶部同时以 Agent Skill 形式声明了其适用场景（分段阅读长文档、OCR 识别与带原始页/块引用的结构化输出），并提供在线 Web 体验与 PyPI 包；近一日围绕 Middle JSON 2.1 迁移与可视块坐标文档进行了密集更新。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>文档解析质量往往决定了 RAG 与知识库代理的上限。对需要稳定抽取学术论文、财报或复杂排版 PDF 的工程团队，关注其 4.5.6 版本与 Middle JSON 2.1 格式变化有助于减少下游切分与引用定位的返工。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    
+    <p>首次进入本系列。上一期采集以来默认分支（master）新增 28 笔提交，且 12-26 当天连续发布 mineru-4.5.4-released、mineru-4.5.5-released 与 mineru-4.5.6-released 三个版本，并合入了 Middle JSON 2.1 与相关迁移文档。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2024-02-29，默认分支为 master，主页为 <a href="https://opendatalab.github.io/MinerU/" target="_blank" rel="noopener noreferrer">https://opendatalab.github.io/MinerU/</a>，最近推送时间为 2026-12-26T21:19:20Z；GitHub API 将其许可证标记为 NOASSERTION，且仓库根目录未直接提供标准 LICENSE 文件，使用前需在仓库文档中自行核对具体许可条款。本报告未安装或运行 MinerU。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>准备一份包含多栏排版、表格和公式的脱敏测试 PDF，对照官方文档先在隔离 Python 环境或公开在线入口试跑一次解析，对比输出的 Markdown 与 Middle JSON 2.1 结构是否满足下游检索需求。</p>
+  </section>
+  </article><article class="card pick" id="pick-7">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">7</div>
+      <div>
+        <h3><a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">OpenUI</a></h3>
+        <p class="repo"><a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">https://github.com/thesysdev/openui</a></p>
+        <div class="badges"><span class="badge">再次入选</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://www.openui.com" target="_blank" rel="noopener noreferrer">https://www.openui.com</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>26,780</dd></div><div class="metric"><dt>今日新增</dt><dd>+938</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 26,780 stars · 今日 +938</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>昨日已展开的开源生成式 UI 框架（README 自述）：通过面向流式输出的紧凑语言让模型按预定义组件库直接生成结构化界面，支持 React/Vue/Svelte/Angular/SwiftUI/Jetpack Compose 及多款聊天平台通道。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>核心定位与昨日一致，在此精简：今日榜单热度明显抬升，当日新增 star 由昨日的 +354 增至 +938，排在全榜第 7 位。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>适合持续观察其在多框架运行时上的生态进展，但默认分支近 24 小时无实质代码变化，昨日已了解的读者无需重复投入时间。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>上一期采集（2026-12-26 08:19 CST）以来默认分支没有新增提交，最新 npm 包发布仍为 12-23 的 1.4.2 / 1.3.2 系列；仓库最近推送时间更新为 2026-12-26T17:32:56Z（非默认分支活动）。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据确认仓库创建于 2024-12-02，默认分支为 main，许可证为 MIT，主页为 <a href="https://www.openui.com" target="_blank" rel="noopener noreferrer">https://www.openui.com</a>。本报告未安装任何 OpenUI 包。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>昨日若已试过，可仅收藏其 Release 页面待下一次主版本更新再测；新读者可直接用官网 Playground 体验默认组件库的流式生成效果。</p>
+  </section>
+  </article>
+    <section class="card" id="mentions">
+      <h2>其余上榜项目</h2>
+      <p class="kicker">点名，未展开。数字仍是采集当时的实录。</p>
+      <article class="mention">
+    <h3><a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener noreferrer">Thysrael/Horizon</a></h3>
+    <p class="repo"><a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener noreferrer">https://github.com/Thysrael/Horizon</a></p>
+    <p class="mention-metrics">Star 总数 19,586 · 今日新增 +1,276</p>
+    <p>榜单第 1，AI 新闻雷达与中英文每日简报工具；近 24 小时默认分支活跃（30+ 笔提交，含 Twitter/OpenBB/Webhook 修复），最新版 v2.0.0（12-24），偏个人资讯聚合而非核心研发工具，故置点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener noreferrer">0x0funky/agent-sprite-forge</a></h3>
+    <p class="repo"><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener noreferrer">https://github.com/0x0funky/agent-sprite-forge</a></p>
+    <p class="mention-metrics">Star 总数 8,029 · 今日新增 +512</p>
+    <p>榜单第 2，昨日已展开的 2D 游戏美术与浏览器小游戏生成 Agent Skills，今日仍居高位，此处不重复展开。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener noreferrer">nextlevelbuilder/ui-ux-pro-max-skill</a></h3>
+    <p class="repo"><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener noreferrer">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</a></p>
+    <p class="mention-metrics">Star 总数 172,979 · 今日新增 +1,299</p>
+    <p>榜单第 3，跨平台 UI/UX 设计智能 AI Skill，近期多次上榜并在 12-23 已展开，今日继续点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/google/or-tools" target="_blank" rel="noopener noreferrer">google/or-tools</a></h3>
+    <p class="repo"><a href="https://github.com/google/or-tools" target="_blank" rel="noopener noreferrer">https://github.com/google/or-tools</a></p>
+    <p class="mention-metrics">Star 总数 15,305 · 今日新增 +207</p>
+    <p>榜单第 4，Google 经典 C++ 运筹优化工具套件（线性规划、约束求解、路径规划等），老牌成熟库今日再度上榜。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener noreferrer">alibaba/open-code-review</a></h3>
+    <p class="repo"><a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener noreferrer">https://github.com/alibaba/open-code-review</a></p>
+    <p class="mention-metrics">Star 总数 61,881 · 今日新增 +433</p>
+    <p>榜单第 8，昨日已展开的混合架构代码评审工具；上一期采集以来默认分支无新增提交，最新版仍为 v1.15.2（12-25），故精简点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener noreferrer">google-gemini/demolab</a></h3>
+    <p class="repo"><a href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener noreferrer">https://github.com/google-gemini/demolab</a></p>
+    <p class="mention-metrics">Star 总数 10,775 · 今日新增 +740</p>
+    <p>榜单第 9，用于复现 Gemini 模型演示的 Skills、提示词与脚本集合，12-25 已展开。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/sergebulaev/linkedin-skills" target="_blank" rel="noopener noreferrer">sergebulaev/linkedin-skills</a></h3>
+    <p class="repo"><a href="https://github.com/sergebulaev/linkedin-skills" target="_blank" rel="noopener noreferrer">https://github.com/sergebulaev/linkedin-skills</a></p>
+    <p class="mention-metrics">Star 总数 7,268 · 今日新增 +71</p>
+    <p>榜单第 11，面向 LinkedIn 内容创作与互动的 12 个 Claude Code / Codex Skills，偏社媒运营场景，故置点名。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/RxinnotRstar/Rxinns-video-museum" target="_blank" rel="noopener noreferrer">RxinnotRstar/Rxinns-video-museum</a></h3>
+    <p class="repo"><a href="https://github.com/RxinnotRstar/Rxinns-video-museum" target="_blank" rel="noopener noreferrer">https://github.com/RxinnotRstar/Rxinns-video-museum</a></p>
+    <p class="mention-metrics">Star 总数 6,316 · 今日新增 +930</p>
+    <p>榜单第 13，视频收录类仓库，与编码与工程效率关联度较低，按惯例仅点名记录。</p>
+  </article>
+    </section>
+    <section class="card">
+      <h2>数据说明</h2>
+      <p>官方每日榜单页面（<a href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">https://github.com/trending?since=daily</a>）在 2026-12-27 08:19（Asia/Shanghai，CST）通过 curl 完整采集并保存（588,164 字节），共列出 15 个仓库，各行均显示语言、star 总数与 stars today。榜单页面未展示许可证，因此 metrics 字段不填写许可证；各展开项的许可证、默认分支、创建时间、最近推送时间、Release 与默认分支提交记录均通过 GitHub 只读接口核对。其中 opendatalab/MinerU 在 GitHub 元数据中许可证标记为 NOASSERTION 且根目录无标准 LICENSE 文件，已在已核对事实中如实说明。默认分支提交按上一期采集时刻 2026-12-26T00:19:37Z 起拉取；未克隆任何仓库、未安装或运行任何仓库代码，也未调用额外翻译或模型 API。</p>
+      <p>语言、许可证、star 总数或今日新增如果当时没有记到，页面就留空，不补 0，也不写「未知」。</p>
+    </section>
+    <footer>
+      <nav aria-label="归档"><a href="../index.html">精选归档</a></nav>
+      <p>正式刊在 trending/2026-12-27/。根目录仍是 AI Builders Digest，不受本页影响。</p>
+    </footer>
+  </div>
+</body>
+</html>
