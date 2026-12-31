@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="index,follow" />
+  <meta name="gt-edition" content="official" />
+  <meta name="gt-date" content="2026-12-31" />
+  <meta name="gt-label" content="2026-12-31" />
+  
+  <title>GitHub Trending 精选 — 2026-12-31</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7f7f7; color: #222222; font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: #ff385c; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 72px; }
+    .banner { background: #fff1f2; border: 1px solid #ffd5dc; border-radius: 14px; padding: 14px 16px; }
+    .banner strong { display: block; color: #ff385c; font-size: 14px; line-height: 1.5; }
+    .banner p, .source p, .block p, .mention p, .intro p, .lede p { margin: 8px 0 0; font-size: 15px; line-height: 1.75; color: #3f3f3f; }
+    .path { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+    .mast { margin: 22px 0 8px; }
+    .pill { display: inline-block; background: #fff1f2; color: #ff385c; border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700; }
+    h1 { margin: 12px 0 0; font-size: 32px; line-height: 1.25; font-weight: 600; letter-spacing: -0.03em; }
+    .sub { margin: 8px 0 0; color: #6a6a6a; font-size: 15px; line-height: 1.5; }
+    h2 { margin: 0 0 8px; font-size: 20px; line-height: 1.35; font-weight: 600; }
+    h3 { margin: 0; font-size: 20px; line-height: 1.35; font-weight: 600; }
+    h3 a, .repo a { text-decoration: none; }
+    h3 a:hover, .repo a:hover, .toc a:hover { text-decoration: underline; }
+    .card { background: #ffffff; border: 1px solid #ebebeb; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); padding: 22px 24px; margin-top: 14px; }
+    .featured { box-shadow: inset 3px 0 0 #ff385c, 0 2px 8px rgba(0,0,0,0.04); }
+    .kicker { margin: 0 0 6px; font-size: 12px; font-weight: 700; color: #6a6a6a; }
+    .pick-head { display: flex; gap: 14px; align-items: flex-start; }
+    .rank { flex: 0 0 auto; width: 36px; height: 36px; border-radius: 999px; background: #fff1f2; color: #ff385c; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+    .repo, .recorded-title, .as-recorded, .license, .mention-metrics { margin: 6px 0 0; color: #6a6a6a; font-size: 13px; line-height: 1.6; word-break: break-word; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .badge { background: #f7f7f7; border-radius: 999px; padding: 3px 8px; font-size: 12px; font-weight: 600; color: #222222; }
+    .metrics { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
+    .metric { min-width: 108px; border: 1px solid #ebebeb; border-radius: 10px; padding: 10px 12px; background: #ffffff; }
+    .metric dt { margin: 0; font-size: 11px; font-weight: 700; color: #6a6a6a; }
+    .metric dd { margin: 4px 0 0; font-size: 18px; line-height: 1.2; font-weight: 700; }
+    .block { margin-top: 16px; }
+    .block h4 { margin: 0; font-size: 13px; }
+    .fact, .try { border-radius: 10px; padding: 12px 14px; }
+    .fact { background: #f7f7f7; }
+    .try { background: #fff1f2; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; }
+    .toc a { font-size: 14px; font-weight: 600; text-decoration: none; }
+    .mention { padding: 16px 0; border-top: 1px solid #ebebeb; }
+    .mention:first-of-type { border-top: 0; padding-top: 0; }
+    .mention h3 { font-size: 16px; }
+    footer { margin-top: 18px; color: #6a6a6a; font-size: 13px; line-height: 1.7; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; background: #f7f7f7; border-radius: 4px; padding: 0 4px; }
+    @media (max-width: 640px) {
+      .wrap { padding: 16px 14px 48px; }
+      h1 { font-size: 26px; }
+      .card { padding: 16px; }
+      .metric { min-width: calc(50% - 8px); flex: 1 1 calc(50% - 8px); }
+      .metric dd { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" data-gt-page="issue">
+    
+    <header class="mast">
+      <span class="pill">独立精选 · 不是 GitHub 官方界面</span>
+      <h1>GitHub Trending 精选</h1>
+      <p class="sub">2026-12-31</p>
+    </header>
+    <section class="card source">
+      <h2>榜单从哪里来</h2>
+      <p>唯一榜单事实来源是 GitHub 官方 Trending，范围是每日、所有编程语言。本页不另排榜，也不把 star 热度写成成熟度。</p>
+      <p><a href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">https://github.com/trending?since=daily</a></p>
+      <p>采集时间 <time datetime="2026-12-31T08:23:04+08:00">2026-12-31 08:23</time>（Asia/Shanghai，CST）。当日页面列出 16 个仓库，这里展开 7 个，点名 9 个。</p>
+    </section>
+    <section class="card intro">
+      <h2>今天怎么读</h2>
+      <p>2026-12-31（周四）官方 GitHub Trending 每日全语言榜单共有 16 个仓库。本期展开 7 个项目，涉及编码代理插件、文档解析、网页资料获取、知识库和语音合成；其余 9 个在文末简要记录。功能描述来自项目自述，许可证、提交和发布记录核对自 GitHub 公开信息，榜单热度不代表项目成熟度。</p>
+    </section>
+    <section class="card lede featured">
+      <p class="kicker">开头先看</p>
+      <h2>今天值得先打开的</h2>
+      <p>今天建议先看 Cursor plugins 和 MinerU。Cursor plugins（cursor/plugins）位居榜首，提供团队协作和代码评审插件，也可作为团队自建代理插件的参考。MinerU（opendatalab/MinerU）昨天发布了 4.5.7 和 4.5.8，发布说明称新增了多种文档输入格式，并改进了扫描件和表格解析。</p>
+    </section>
+    <nav class="toc" aria-label="本页目录"><a href="#pick-1">1 Cursor plugins</a><a href="#pick-2">2 MinerU</a><a href="#pick-3">3 Firecrawl</a><a href="#pick-4">4 RAGFlow</a><a href="#pick-5">5 Superpowers</a><a href="#pick-6">6 VoxCPM</a><a href="#pick-7">7 Hermes Agent</a><a href="#mentions">其余点名</a></nav>
+    <article class="card pick featured" id="pick-1">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">1</div>
+      <div>
+        <h3><a href="https://github.com/cursor/plugins" target="_blank" rel="noopener noreferrer">Cursor plugins</a></h3>
+        <p class="repo"><a href="https://github.com/cursor/plugins" target="_blank" rel="noopener noreferrer">https://github.com/cursor/plugins</a></p>
+        <div class="badges"><span class="badge">先看</span><span class="badge">再次入选</span></div>
+        
+        
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>32,642</dd></div><div class="metric"><dt>今日新增</dt><dd>+2,574</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 32,642 stars · 今日 +2,574</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述这是 Cursor 官方插件合集，把开发工具、框架和常用 SaaS 服务接入 Cursor，并展示一套可复用的插件目录结构。今日居榜单第 1。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>根目录用 .cursor-plugin/marketplace.json 列出全部插件，每个插件可包含自己的清单、skills、rules 和 MCP 配置。README 介绍的官方插件涵盖团队 CI 与代码评审流程（cursor-team-kit）、从对话记录增量维护 AGENTS.md（continual-learning），以及供用户创建插件的 create-plugin。README 还说明，符合严格条件的新增第三方托管 MCP 插件可自动合并，其余提交需人工审核。以上均为项目自述。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>适合使用 Cursor 的团队：可以直接参考插件清单和技能文件，把团队的评审、发布规范整理成统一分发的插件。其他编辑器用户主要可借鉴其组织方式；启用第三方插件前应检查它会连接哪些服务、申请哪些权限。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>本系列上次展开是 2026-12-05，最近三期未收录。12 月下旬第三方托管 MCP 插件持续增加：提交说明称 12-27 新增 79 个，12-29 又分两批新增 23 个和 6 个，并更新了 8 个已有条目。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据显示：创建于 2026-01-23 CST，未归档，默认分支 main，采集后核对的最近推送时间为 2026-12-31 07:22 CST，最新默认分支提交时间为 2026-12-30 04:19 CST；没有 GitHub Releases。GitHub API 未返回许可证，README 写明 MIT，示意图中各插件也可自带 LICENSE。本报告未安装或运行该项目。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>先在线阅读 continual-learning 或 cursor-team-kit 的 README 和一个 SKILL.md，挑选一条适合团队的规则，写入测试项目的 AGENTS.md 或 .cursor/rules 中对照试用。</p>
+  </section>
+  </article><article class="card pick featured" id="pick-2">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">2</div>
+      <div>
+        <h3><a href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener noreferrer">MinerU</a></h3>
+        <p class="repo"><a href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener noreferrer">https://github.com/opendatalab/MinerU</a></p>
+        <div class="badges"><span class="badge">先看</span><span class="badge">再次入选</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://opendatalab.github.io/MinerU/" target="_blank" rel="noopener noreferrer">https://opendatalab.github.io/MinerU/</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>89,706</dd></div><div class="metric"><dt>今日新增</dt><dd>+403</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 89,706 stars · 今日 +403</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 MinerU 将复杂 PDF、OFD、图片和办公文档转换为可供 LLM 及代理使用的 Markdown 与结构化数据。今日居榜单第 10。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 称其可直接处理 Microsoft Office、WPS Office 和 Apple iWork 文件，无需先转成 PDF，并对扫描件和照片做倾斜与透视校正。Python SDK 无需启动服务即可在本地解析，输出 Markdown 和 JSON；文档库组件 Doclib 支持缓存和跨文档搜索。以上功能及 README 中的评测成绩均为项目自述。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>适合为编码代理或知识库准备内部文档的工程师，尤其是常处理扫描件、表格和多种办公格式的团队。发布说明提醒，导出内容默认包含批注作者、已解决批注和演讲者备注，分享前需要检查。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>再次入选。12-28 展开、12-29 简要提及，当时最新版本仍为 4.5.6。此后连发 4.5.7（2026-12-30 01:16 CST）和 4.5.8（2026-12-30 20:35 CST）。发布说明称：4.5.7 的 Flash 增加 WPS、iWork 和 LaTeX 输入，并保留 Word 批注与演讲者备注；4.5.8 减少混合方向扫描件的页码误读，修复漏检或被拆分的 PDF 表格，并减少重复文字。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据显示：创建于 2024-02-29 CST，未归档，默认分支 master，最近推送 2026-12-31 05:19 CST，最新正式 Release 为 mineru-4.5.8-released。自 12-29 采集以来默认分支新增 49 笔提交。GitHub API 许可证字段为 NOASSERTION；README 称采用 MinerU Open Source License，基于 Apache 2.0 并附加条件。本报告未安装或运行该项目。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>在在线演示中上传一份不含敏感信息的双栏或带表格的公开 PDF，对比解析出的表格和阅读顺序；升级现有环境时，按发布说明将 mineru 与 mineru-webui 一起升级到 4.5.8。</p>
+  </section>
+  </article><article class="card pick" id="pick-3">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">3</div>
+      <div>
+        <h3><a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener noreferrer">Firecrawl</a></h3>
+        <p class="repo"><a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener noreferrer">https://github.com/firecrawl/firecrawl</a></p>
+        <div class="badges"><span class="badge">再次入选</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://firecrawl.dev" target="_blank" rel="noopener noreferrer">https://firecrawl.dev</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>226,377</dd></div><div class="metric"><dt>今日新增</dt><dd>+515</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 226,377 stars · 今日 +515</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Firecrawl 为 AI 代理提供网页搜索、抓取、站点爬取和 URL 发现，把网页内容转换成代理易读的 Markdown 等格式。今日居榜单第 11。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 介绍了三种使用方式：单二进制的 Firecrawl Local、托管的 Firecrawl Cloud，以及自行部署完整服务。Local 不需要数据库、消息队列或容器，并提供 MCP 服务。需要注意，本地单页抓取失败时，默认会回退到 Firecrawl Cloud；设置 FIRECRAWL_CLOUD=off 才会全部留在本机。以上均为项目自述。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>适合需要给编码代理补充在线文档或技术资料的开发者，可省去为每个网站单独编写清洗脚本。处理内部或敏感页面时应先确认数据流向，并遵守目标网站的抓取政策。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>最近三期未收录，本系列上次记录是 2026-12-03 的简要提及。此后默认分支增加了多项提取能力，包括确定性 CSS 解析规则、搜索日期与域名筛选，以及可按需启用的正文提取功能。今晨的提交还修复了 HTML 转 Markdown 时元素间空白和价格上标丢失的问题（#6827），并新增可选的正文 DOM 裁剪功能（#6832）。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据显示：创建于 2024-04-16 CST，未归档，默认分支 main，最近推送 2026-12-31 05:11 CST，许可证为 AGPL-3.0；README 补充说 SDK 和部分 UI 组件使用 MIT。GitHub 上最新的带说明 Release 为 v2.11.0（2026-06-19 CST），但默认分支持续有新提交。本报告未安装或运行该项目。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>先对照 README 中的本地与云端功能表，确定数据要求；再阅读单页抓取示例，选一个允许抓取的公开文档页面，检查转换后的代码块和表格是否完整。</p>
+  </section>
+  </article><article class="card pick" id="pick-4">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">4</div>
+      <div>
+        <h3><a href="https://github.com/infiniflow/ragflow" target="_blank" rel="noopener noreferrer">RAGFlow</a></h3>
+        <p class="repo"><a href="https://github.com/infiniflow/ragflow" target="_blank" rel="noopener noreferrer">https://github.com/infiniflow/ragflow</a></p>
+        <div class="badges"><span class="badge">再次入选</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://ragflow.io" target="_blank" rel="noopener noreferrer">https://ragflow.io</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Go</dd></div><div class="metric"><dt>Star 总数</dt><dd>97,204</dd></div><div class="metric"><dt>今日新增</dt><dd>+635</dd></div></dl>
+    <p class="as-recorded">榜单实录：Go · 97,204 stars · 今日 +635</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 RAGFlow 是融合代理能力的开源检索增强生成（RAG）引擎，为 LLM 提供基于文档的上下文。今日居榜单第 7。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 介绍其支持多种格式的文档解析、按模板分块和可追溯到原文的引用，还能把资料编译成知识结构并进行多步检索。以上均为项目自述。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>适合需要建设团队知识库、并且要求回答能回溯原文的工程团队。README 建议的 Docker 起步配置为 4 核 CPU、16 GB 内存和 50 GB 可用磁盘，小型试用也要考虑部署成本。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>昨天（12-30）已展开。自昨天采集以来，默认分支新增 77 笔提交，包括为 PDF 和图片新增 OvisOCR3 识别、数据集支持导入 TSV、CLI 列表命令增加 CSV 输出，以及修复 PDF 跨行连字符和 Word 图片题注保留等问题。最新正式版本仍为 v1.1.0，这些改动目前在 main 分支上可见。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据显示：创建于 2023-12-12 CST，未归档，默认分支 main，许可证 Apache-2.0，最近推送 2026-12-30 21:39 CST，最新正式 Release 为 v1.1.0（2026-12-07 CST）。本报告未安装或运行该项目。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>已在使用 RAGFlow 的读者可先查看上述与自身文档类型相关的提交；初次接触的读者可阅读本地部署说明，或通过 README 提供的云端试用入口，用一份公开文档检查引用是否准确。</p>
+  </section>
+  </article><article class="card pick" id="pick-5">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">5</div>
+      <div>
+        <h3><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">Superpowers</a></h3>
+        <p class="repo"><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">https://github.com/obra/superpowers</a></p>
+        <div class="badges"><span class="badge">再次入选</span></div>
+        
+        
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Shell</dd></div><div class="metric"><dt>Star 总数</dt><dd>346,116</dd></div><div class="metric"><dt>今日新增</dt><dd>+541</dd></div></dl>
+    <p class="as-recorded">榜单实录：Shell · 346,116 stars · 今日 +541</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Superpowers 是一套面向编码代理的软件开发方法，由可组合技能和引导代理自动使用这些技能的初始指令组成。今日居榜单第 12。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 描述的流程依次为：澄清需求并确认设计、拆分带文件路径和验证步骤的任务、创建独立 git worktree、测试驱动开发、代码评审和收尾。它支持 Claude Code、Codex、Cursor、GitHub Copilot CLI 等多种工具，每个工具需要分别安装。以上均为项目自述。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>适合希望减少编码代理跳过设计、直接写代码的开发者和团队。这套流程覆盖范围较完整，小改动可能显得步骤偏多；只想借鉴个别实践的人，也可以单独阅读其中一个技能。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>最近三期未收录。与 2026-12-19 上次展开时相比，默认分支没有新增提交，最新正式版本仍为 v7.1.0（2026-12-12 CST），没有明显变化。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据显示：创建于 2025-10-10 CST，未归档，默认分支 main，许可证 MIT。最新默认分支提交为 2026-12-12 08:00 CST；仓库最近推送记录为 2026-12-31 06:19 CST，但该推送没有改变默认分支的最新提交。本报告未安装或运行该项目。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>先阅读 skills 目录中的 brainstorming 或 writing-plans，拿一个小型个人项目需求，让编码代理按其中的提问方式生成一份简短设计，确认后再决定是否安装整套插件。</p>
+  </section>
+  </article><article class="card pick" id="pick-6">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">6</div>
+      <div>
+        <h3><a href="https://github.com/OpenBMB/VoxCPM" target="_blank" rel="noopener noreferrer">VoxCPM</a></h3>
+        <p class="repo"><a href="https://github.com/OpenBMB/VoxCPM" target="_blank" rel="noopener noreferrer">https://github.com/OpenBMB/VoxCPM</a></p>
+        
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://voxcpm.com" target="_blank" rel="noopener noreferrer">https://voxcpm.com</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>46,690</dd></div><div class="metric"><dt>今日新增</dt><dd>+495</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 46,690 stars · 今日 +495</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 VoxCPM 是不使用离散分词的文本转语音系统，可直接生成连续语音表示。今日居榜单第 4。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 称 VoxCPM2 有 20 亿参数，支持 30 种语言，可根据文字描述设计声音，也可参考音频克隆声音，并输出 48kHz 音频。项目还提供流式合成、LoRA 微调，以及基于 vLLM-Omni 的 OpenAI 兼容服务。以上均为项目自述。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>适合希望在应用中自行部署语音播报、辅助阅读或语音交互的开发者。克隆声音应取得声音所有者同意，README 也建议明确标注 AI 生成内容，并在上线前做安全评估。</p>
+  </section>
+    
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据显示：创建于 2025-09-16 CST，未归档，默认分支 main，许可证 Apache-2.0，最近推送 2026-11-09 15:36 CST，最新正式 Release 为 2.0.3（2026-05-11 CST）。本系列历史记录中未收录过该项目。本报告未安装或运行该项目。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>先浏览 README 的模型与版本对照及性能说明，确认现有硬件是否满足要求；再在独立的 Python 环境中用 pip install voxcpm 安装，只合成一句简短的中文文字。</p>
+  </section>
+  </article><article class="card pick" id="pick-7">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">7</div>
+      <div>
+        <h3><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">Hermes Agent</a></h3>
+        <p class="repo"><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">https://github.com/NousResearch/hermes-agent</a></p>
+        <div class="badges"><span class="badge">再次入选</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://hermesagent.com" target="_blank" rel="noopener noreferrer">https://hermesagent.com</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>278,212</dd></div><div class="metric"><dt>今日新增</dt><dd>+776</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 278,212 stars · 今日 +776</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Hermes Agent 是 Nous Research 的自我改进型 AI 代理，可记住用户偏好、检索过往对话，并把复杂任务转成可复用技能。今日居榜单第 15。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 介绍其可通过 hermes model 切换多种模型服务或自建端点，提供终端交互界面，支持在笔记本或服务器运行。以上均为项目自述。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>适合关注长期记忆和跨设备代理的开发者，用作设计持久化代理工作流的参考。迭代速度较快，使用时建议固定正式版本。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>昨天（12-30）已展开。此后默认分支仍有大量提交，主要涉及桌面端和上下文压缩处理：提交说明包括在桌面端搜索更早的对话、从资料库条目跳回原回复，以及改用存储标记识别压缩摘要。另于 2026-12-30 15:24 CST 发布了一个 canary 预发布版，最新正式版本仍为 v1.1.2。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据显示：创建于 2025-07-23 CST，未归档，默认分支 main，采集后核对时最近推送为 2026-12-31 08:23 CST，最新正式 Release 为 v1.1.2（2026-12-28 CST）。GitHub API 许可证字段为 NOASSERTION，README 声明为 MIT。本报告未安装或运行该项目。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>阅读 v1.1.2 发布说明和仓库许可证文件；若要动手试用，可在隔离的测试环境中启动终端模式，只交给它一个读取公开文档并总结的任务。</p>
+  </section>
+  </article>
+    <section class="card" id="mentions">
+      <h2>其余上榜项目</h2>
+      <p class="kicker">点名，未展开。数字仍是采集当时的实录。</p>
+      <article class="mention">
+    <h3><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener noreferrer">0x0funky/agent-sprite-forge</a></h3>
+    <p class="repo"><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener noreferrer">https://github.com/0x0funky/agent-sprite-forge</a></p>
+    <p class="mention-metrics">Star 总数 14,755 · 今日新增 +2,326</p>
+    <p>榜单第 2。12-29 和 12-30 已展开的 2D 游戏素材与浏览器小游戏生成技能集。自昨天采集以来没有明显变化：默认分支无新增提交，最新版本仍为 v1.2.1（2026-12-30 CST）。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">mattpocock/skills</a></h3>
+    <p class="repo"><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">https://github.com/mattpocock/skills</a></p>
+    <p class="mention-metrics">Star 总数 362,366 · 今日新增 +1,689</p>
+    <p>榜单第 3。12-30 已展开的小型、可组合工程技能集。自昨天采集以来没有明显变化：默认分支无新增提交，最新版本仍为 v1.3.2（2026-10-29 CST）。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/pbakaus/impeccable" target="_blank" rel="noopener noreferrer">pbakaus/impeccable</a></h3>
+    <p class="repo"><a href="https://github.com/pbakaus/impeccable" target="_blank" rel="noopener noreferrer">https://github.com/pbakaus/impeccable</a></p>
+    <p class="mention-metrics">Star 总数 133,992 · 今日新增 +1,065</p>
+    <p>榜单第 5。12-30 已展开的编码代理设计审查工具。自昨天采集以来没有明显变化：默认分支无新增提交，最新记录的 Release 仍为 engine-v0.1.58（2026-12-29 CST）。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener noreferrer">BitterSecurity/Decepticon</a></h3>
+    <p class="repo"><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener noreferrer">https://github.com/BitterSecurity/Decepticon</a></p>
+    <p class="mention-metrics">Star 总数 32,078 · 今日新增 +2,052</p>
+    <p>榜单第 6。昨天已简要记录的红队自主攻击代理。仓库元数据显示 2026-12-31 08:22 CST 有推送，本期未进一步核对具体提交。属于进攻性安全工具，与本期主线不符，仅作记录。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/thisnick/agent-wechat" target="_blank" rel="noopener noreferrer">thisnick/agent-wechat</a></h3>
+    <p class="repo"><a href="https://github.com/thisnick/agent-wechat" target="_blank" rel="noopener noreferrer">https://github.com/thisnick/agent-wechat</a></p>
+    <p class="mention-metrics">Star 总数 5,775 · 今日新增 +1,024</p>
+    <p>榜单第 8。12-29 已展开。作者于 2026-12-30 18:06 CST 提交“Pause Agent WeChat”，README 现称项目已暂停，发布下载已移除，Issue 和 Pull Request 也暂停处理；作者还提醒，12 月 27 日有用户反馈账号受到限制。榜单显示的主要语言由 12-29 的 Rust 变为 HTML。不再推荐试用。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/coreyhaines31/marketingskills" target="_blank" rel="noopener noreferrer">coreyhaines31/marketingskills</a></h3>
+    <p class="repo"><a href="https://github.com/coreyhaines31/marketingskills" target="_blank" rel="noopener noreferrer">https://github.com/coreyhaines31/marketingskills</a></p>
+    <p class="mention-metrics">Star 总数 69,914 · 今日新增 +313</p>
+    <p>榜单第 9。README 自述为面向营销任务的代理技能集，覆盖转化优化、文案、SEO 和分析。最新版本为 v2.14.66（2026-12-29 CST），自昨天采集以来默认分支无新增提交。与编码主线关系较远。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/physicsdolphin/nv-uefi-unlocker" target="_blank" rel="noopener noreferrer">physicsdolphin/nv-uefi-unlocker</a></h3>
+    <p class="repo"><a href="https://github.com/physicsdolphin/nv-uefi-unlocker" target="_blank" rel="noopener noreferrer">https://github.com/physicsdolphin/nv-uefi-unlocker</a></p>
+    <p class="mention-metrics">Star 总数 5,847 · 今日新增 +1,170</p>
+    <p>榜单第 13。仓库描述称其为修改 NVIDIA GPU 行为的 UEFI 预驱动工具，主题集中在硬件固件，本期仅记录。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/yushui2022/Moltskin-Browser" target="_blank" rel="noopener noreferrer">yushui2022/Moltskin-Browser</a></h3>
+    <p class="repo"><a href="https://github.com/yushui2022/Moltskin-Browser" target="_blank" rel="noopener noreferrer">https://github.com/yushui2022/Moltskin-Browser</a></p>
+    <p class="mention-metrics">Star 总数 2,804 · 今日新增 +520</p>
+    <p>榜单第 14。12-28 已展开的反检测指纹浏览器。昨日以来默认分支仍有更新，其中 2026-12-30 的一条提交说明称新增了对更多外部代理框架的支持（#347）。涉及设备指纹模拟，本期仅简要记录。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/togg53192-cmd/jailbreaks" target="_blank" rel="noopener noreferrer">togg53192-cmd/jailbreaks</a></h3>
+    <p class="repo"><a href="https://github.com/togg53192-cmd/jailbreaks" target="_blank" rel="noopener noreferrer">https://github.com/togg53192-cmd/jailbreaks</a></p>
+    <p class="mention-metrics">Star 总数 32,932 · 今日新增 +1,164</p>
+    <p>榜单第 16。仓库描述称这是一份清单，与本期主线不符，仅作记录。榜单未显示该仓库的编程语言。</p>
+  </article>
+    </section>
+    <section class="card">
+      <h2>数据说明</h2>
+      <p>官方每日全语言榜单于 2026-12-31 08:23 CST（Asia/Shanghai）采集完成，共列出 16 个仓库。语言和 star 数据直接取自榜单各行；togg53192-cmd/jailbreaks 未显示编程语言，因此省略该项。榜单不显示许可证，所以各展开项的 metrics 均未填写许可证，许可证另在已核对事实中说明。MinerU 和 Hermes Agent 的 GitHub API 许可证字段为 NOASSERTION，对应条目已注明 README 的声明。文中时间均为 Asia/Shanghai（CST）。本次未克隆仓库、未运行仓库代码，也未调用额外的模型或翻译 API。</p>
+      <p>语言、许可证、star 总数或今日新增如果当时没有记到，页面就留空，不补 0，也不写「未知」。</p>
+    </section>
+    <footer>
+      <nav aria-label="归档"><a href="../index.html">精选归档</a></nav>
+      <p>正式刊在 trending/2026-12-31/。根目录仍是 AI Builders Digest，不受本页影响。</p>
+    </footer>
+  </div>
+</body>
+</html>
