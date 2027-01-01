@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="index,follow" />
+  <meta name="gt-edition" content="official" />
+  <meta name="gt-date" content="2027-01-01" />
+  <meta name="gt-label" content="2027-01-01" />
+  
+  <title>GitHub Trending 精选 — 2027-01-01</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7f7f7; color: #222222; font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: #ff385c; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 72px; }
+    .banner { background: #fff1f2; border: 1px solid #ffd5dc; border-radius: 14px; padding: 14px 16px; }
+    .banner strong { display: block; color: #ff385c; font-size: 14px; line-height: 1.5; }
+    .banner p, .source p, .block p, .mention p, .intro p, .lede p { margin: 8px 0 0; font-size: 15px; line-height: 1.75; color: #3f3f3f; }
+    .path { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+    .mast { margin: 22px 0 8px; }
+    .pill { display: inline-block; background: #fff1f2; color: #ff385c; border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700; }
+    h1 { margin: 12px 0 0; font-size: 32px; line-height: 1.25; font-weight: 600; letter-spacing: -0.03em; }
+    .sub { margin: 8px 0 0; color: #6a6a6a; font-size: 15px; line-height: 1.5; }
+    h2 { margin: 0 0 8px; font-size: 20px; line-height: 1.35; font-weight: 600; }
+    h3 { margin: 0; font-size: 20px; line-height: 1.35; font-weight: 600; }
+    h3 a, .repo a { text-decoration: none; }
+    h3 a:hover, .repo a:hover, .toc a:hover { text-decoration: underline; }
+    .card { background: #ffffff; border: 1px solid #ebebeb; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); padding: 22px 24px; margin-top: 14px; }
+    .featured { box-shadow: inset 3px 0 0 #ff385c, 0 2px 8px rgba(0,0,0,0.04); }
+    .kicker { margin: 0 0 6px; font-size: 12px; font-weight: 700; color: #6a6a6a; }
+    .pick-head { display: flex; gap: 14px; align-items: flex-start; }
+    .rank { flex: 0 0 auto; width: 36px; height: 36px; border-radius: 999px; background: #fff1f2; color: #ff385c; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+    .repo, .recorded-title, .as-recorded, .license, .mention-metrics { margin: 6px 0 0; color: #6a6a6a; font-size: 13px; line-height: 1.6; word-break: break-word; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .badge { background: #f7f7f7; border-radius: 999px; padding: 3px 8px; font-size: 12px; font-weight: 600; color: #222222; }
+    .metrics { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
+    .metric { min-width: 108px; border: 1px solid #ebebeb; border-radius: 10px; padding: 10px 12px; background: #ffffff; }
+    .metric dt { margin: 0; font-size: 11px; font-weight: 700; color: #6a6a6a; }
+    .metric dd { margin: 4px 0 0; font-size: 18px; line-height: 1.2; font-weight: 700; }
+    .block { margin-top: 16px; }
+    .block h4 { margin: 0; font-size: 13px; }
+    .fact, .try { border-radius: 10px; padding: 12px 14px; }
+    .fact { background: #f7f7f7; }
+    .try { background: #fff1f2; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; }
+    .toc a { font-size: 14px; font-weight: 600; text-decoration: none; }
+    .mention { padding: 16px 0; border-top: 1px solid #ebebeb; }
+    .mention:first-of-type { border-top: 0; padding-top: 0; }
+    .mention h3 { font-size: 16px; }
+    footer { margin-top: 18px; color: #6a6a6a; font-size: 13px; line-height: 1.7; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; background: #f7f7f7; border-radius: 4px; padding: 0 4px; }
+    @media (max-width: 640px) {
+      .wrap { padding: 16px 14px 48px; }
+      h1 { font-size: 26px; }
+      .card { padding: 16px; }
+      .metric { min-width: calc(50% - 8px); flex: 1 1 calc(50% - 8px); }
+      .metric dd { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" data-gt-page="issue">
+    
+    <header class="mast">
+      <span class="pill">独立精选 · 不是 GitHub 官方界面</span>
+      <h1>GitHub Trending 精选</h1>
+      <p class="sub">2027-01-01</p>
+    </header>
+    <section class="card source">
+      <h2>榜单从哪里来</h2>
+      <p>唯一榜单事实来源是 GitHub 官方 Trending，范围是每日、所有编程语言。本页不另排榜，也不把 star 热度写成成熟度。</p>
+      <p><a href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">https://github.com/trending?since=daily</a></p>
+      <p>采集时间 <time datetime="2027-01-01T08:25:00+08:00">2027-01-01 08:25</time>（Asia/Shanghai，CST）。当日页面列出 11 个仓库，这里展开 7 个，点名 4 个。</p>
+    </section>
+    <section class="card intro">
+      <h2>今天怎么读</h2>
+      <p>2027 年首日官方每日全语言榜单共列出 11 个仓库，重心依旧落在代理运行时、工作流编排、自动化安全测试与多模态模型。本期精选 7 个偏向编码、AI 辅助开发与工程效率的项目展开，其余 4 个（包括昨日或前日已展开且近 24 小时无默认分支提交的熟面孔，以及偏安全取证与底层硬件的工具）留在文末简要提及。</p>
+    </section>
+    <section class="card lede featured">
+      <p class="kicker">开头先看</p>
+      <h2>今天值得先打开的</h2>
+      <p>本期先重点看两个首次在本系列展开的工程底座：DeerFlow（bytedance/deer-flow）将早期的深度研究框架重写为自带沙箱、记忆和子代理编排的通用代理运行时；Hatchet（hatchet-dev/hatchet）则以 Postgres 为持久化层，为后台任务、AI 代理和长时工作流提供队列、重试与可观测性。</p>
+    </section>
+    <nav class="toc" aria-label="本页目录"><a href="#pick-1">1 DeerFlow</a><a href="#pick-2">2 Hatchet</a><a href="#pick-3">3 Shannon</a><a href="#pick-4">4 MiniCPM-o</a><a href="#pick-5">5 Agent Sprite Forge</a><a href="#pick-6">6 raea</a><a href="#pick-7">7 Firecrawl</a><a href="#mentions">其余点名</a></nav>
+    <article class="card pick featured" id="pick-1">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">1</div>
+      <div>
+        <h3><a href="https://github.com/bytedance/deer-flow" target="_blank" rel="noopener noreferrer">DeerFlow</a></h3>
+        <p class="repo"><a href="https://github.com/bytedance/deer-flow" target="_blank" rel="noopener noreferrer">https://github.com/bytedance/deer-flow</a></p>
+        <div class="badges"><span class="badge">先看</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://deerflow.tech" target="_blank" rel="noopener noreferrer">https://deerflow.tech</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>88,275</dd></div><div class="metric"><dt>今日新增</dt><dd>+376</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 88,275 stars · 今日 +376</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 DeerFlow 2.0 是基于 LangGraph 与 LangChain 从零重写的开源通用代理运行时（Super Agent Harness），用于编排子代理、记忆、可扩展技能与沙箱执行，支持调研、编码与内容生成等长周期任务。今日居榜单第 9。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>项目自述称其不再只是单一深度研究框架（1.x 已移至 main-1.x 分支维护），而是开箱即用的代理基础设施：内置文件系统、记忆、技能与沙箱感知执行，提供 Docker 与本地两套启动流程，以及交互式配置向导 make setup 和配置体检命令 make doctor。发布说明称 2.2.0 进一步强调目标驱动的定时工作流、多网关实例协同与可插拔扩展。以上功能表述均来自项目自述与发布说明。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>适合正在搭建长周期多步代理或内部研发助手的团队：可以直接参考其沙箱边界隔离、上下文压缩与子代理委派的工程拆解，而不必从零拼接运行时。引入生产前仍需留意 README 单独提示的安全说明与模型凭据管理，不要因高 star 数默认其开箱即适合公网暴露。</p>
+  </section>
+    
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据显示：仓库创建于 2025-05-07 CST，未归档，默认分支 main，许可证为 MIT，最近推送时间为 2026-12-31 21:56 CST，最新正式 Release 为 v2.2.0（2026-11-04 20:56 CST）。12-31 当日默认分支新增 4 笔提交，提交说明涉及沙箱提供方边界解耦（#10113）、上下文压缩时保留工具执行状态（#10114）、回滚上传批次时保留同名新文件（#10134）以及扩展 API 的预模型提前终止支持。本报告未安装或运行该项目。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>先在线浏览官网无需登录的只读案例展示，或阅读仓库中的 Install.md 与安全说明；若决定本地试用，先在隔离测试环境执行 make check 与 make doctor 检查依赖与凭据配置，再跑一个只读调研任务观察沙箱日志。</p>
+  </section>
+  </article><article class="card pick featured" id="pick-2">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">2</div>
+      <div>
+        <h3><a href="https://github.com/hatchet-dev/hatchet" target="_blank" rel="noopener noreferrer">Hatchet</a></h3>
+        <p class="repo"><a href="https://github.com/hatchet-dev/hatchet" target="_blank" rel="noopener noreferrer">https://github.com/hatchet-dev/hatchet</a></p>
+        <div class="badges"><span class="badge">先看</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://hatchet.run" target="_blank" rel="noopener noreferrer">https://hatchet.run</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Go</dd></div><div class="metric"><dt>Star 总数</dt><dd>8,755</dd></div><div class="metric"><dt>今日新增</dt><dd>+35</dd></div></dl>
+    <p class="as-recorded">榜单实录：Go · 8,755 stars · 今日 +35</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Hatchet 是面向后台任务、AI 代理与持久化工作流的编排引擎，支持 Python、TypeScript、Go 和 Ruby SDK，可通过 Hatchet Cloud 或自托管方式部署。今日居榜单第 8。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>项目自述强调其与同类调度系统的主要差异在于直接以 Postgres 同时承担任务运行时持久化与可观测性存储，降低自托管组件复杂度。能力覆盖普通后台任务、指数退避重试、定时任务、基于 Worker 标签与亲和度的路由、DAG 与可暂停/恢复的持久化任务，以及优先级、动态限流和基于动态键的公平并发控制。以上均为项目自述。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>适合已经在生产中运行多步代理、异步数据流水线或批量回填任务、希望在可控依赖下获得重试、限流与故障恢复能力的后端团队。其单日新增 star 不算高，但仓库更新频率高、定位清晰，值得从架构匹配度而非热度来评估。</p>
+  </section>
+    
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据显示：仓库创建于 2023-12-16 CST，未归档，默认分支 main，许可证为 MIT，最近推送时间为 2027-01-01 07:09 CST。最新 Release 为 Ruby SDK 的 rb/0.16.0（2027-01-01 04:35 CST），发布说明称新增 hatchet.webhooks 出站 Webhook 管理接口。12-31 以来默认分支持续有提交，提交说明包括引擎侧内部事件出站 Webhook（#5905）、超时与重分配死锁修复（#5941）及控制台事件通知改进（#5945）。本报告未安装或运行该项目。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>先在本地有 Docker 的开发机上查阅官方 Cookbooks 中的一个最小工作流示例，对比现有队列方案在限流、并发键与失败重试上的写法，确认与团队现有 Postgres 运维能力匹配后再做小范围原型验证。</p>
+  </section>
+  </article><article class="card pick" id="pick-3">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">3</div>
+      <div>
+        <h3><a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">Shannon</a></h3>
+        <p class="repo"><a href="https://github.com/KeygraphHQ/shannon" target="_blank" rel="noopener noreferrer">https://github.com/KeygraphHQ/shannon</a></p>
+        <div class="badges"><span class="badge">再次入选</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://keygraph.io/" target="_blank" rel="noopener noreferrer">https://keygraph.io/</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>55,996</dd></div><div class="metric"><dt>今日新增</dt><dd>+207</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 55,996 stars · 今日 +207</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述 Shannon 是面向 Web 应用与 API 的自主 AI 渗透测试代理，结合源码分析与实机漏洞利用验证问题，主打“无有效利用就不写入报告”。今日居榜单第 3。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>项目自述称其先静态分析应用源码以识别潜在攻击路径，再调用浏览器自动化和命令行工具针对运行中的服务与 API 执行真实验证，只把带可复现 PoC 的漏洞纳入最终报告；支持本地 CLI（npx @keygraph/shannon@latest）、Git worktree 直接扫描、自带模型密钥（BYOK）及 GitHub Actions 集成。以上均为项目自述。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>适合高频交付的 Web 与 API 研发团队，用于把安全回归前置到预发环境而不是只依赖年度渗透测试。需特别注意其会执行真实攻击载荷，只能在明确授权的本地或隔离测试环境运行，且仓库采用 AGPL-3.0 协议，企业集成前需确认合规边界。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>最近三期未收录，本系列此前仅在 2026-12-14 和 12-15 作过简要提及，本期首次展开。12 月底仓库持续维护，并于 2026-12-31 04:22 CST 发布 v3.7.1，发布说明称修复了对模型安全拒答的识别并补充了配置指引；随后默认分支还合并了更新 playwright-cli 与修复容器问题的提交（#570）。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据显示：仓库创建于 2025-09-27 CST，未归档，默认分支 main，许可证为 AGPL-3.0，最近推送时间为 2026-12-31 04:22 CST，最新正式 Release 为 v3.7.1（2026-12-31 04:22 CST），最新默认分支提交时间为 2026-12-31 04:06 CST。本报告未安装或运行该项目。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>先阅读仓库的 Safety, Scope, and Limitations 章节与 llms.txt 索引，确认授权与隔离要求后，再在一个本地无敏感数据的靶场或演示 API 上试跑一次最小扫描。</p>
+  </section>
+  </article><article class="card pick" id="pick-4">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">4</div>
+      <div>
+        <h3><a href="https://github.com/OpenBMB/MiniCPM-o" target="_blank" rel="noopener noreferrer">MiniCPM-o</a></h3>
+        <p class="repo"><a href="https://github.com/OpenBMB/MiniCPM-o" target="_blank" rel="noopener noreferrer">https://github.com/OpenBMB/MiniCPM-o</a></p>
+        
+        
+        
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>28,037</dd></div><div class="metric"><dt>今日新增</dt><dd>+213</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 28,037 stars · 今日 +213</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述该项目开源了原生全双工全模态代理模型 MiniCPM-o 5.5，定位为在持续接收实时视频与音频流的同时进行对话、推理与工具调用。今日居榜单第 11。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>README 自述 2026-12-29 刚刚开源 MiniCPM-o 5.5 权重与部署指南，采用 35B-A3B MoE 架构，通过 OmniAgent-Flow 在同一时间轴上交错处理实时音视频、语音输出、推理和工具调用，支持在工具执行期间继续听看并响应用户打断；还提到 DuFlex 轻量配置机制与面向桌面端操作的 Computer Use（CUA）支持。文中多项基准分数均为项目自述，尚未经独立复现。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>适合探索实时语音/视频交互助手、端侧或中小规模自托管多模态代理的算法与工程开发者：35B-A3B 稀疏激活结构让本地或单机集群验证全双工交互成为可能。评估时建议先对照硬件显存与推理延迟，而不是仅看自述榜单分数。</p>
+  </section>
+    
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据显示：仓库创建于 2024-01-29 CST，未归档，默认分支 main，许可证为 Apache-2.0，最近推送时间为 2026-12-31 09:27 CST。GitHub Releases 页面最新一条仍为 20250527（2025-05-27 CST），近期更新主要通过默认分支提交发布；12-31 当日新增 3 笔文档提交，补充了 CPM-o Desktop 的 Computer Use 配置说明（#1190）。本报告未安装或运行该项目。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>先查看 README 中指向的 MiniCPM-o 5.5 在线体验入口或部署文档，核对所需显存与推理后端，再用一段包含语音打断的短测试场景验证实时交互延迟。</p>
+  </section>
+  </article><article class="card pick" id="pick-5">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">5</div>
+      <div>
+        <h3><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener noreferrer">Agent Sprite Forge</a></h3>
+        <p class="repo"><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener noreferrer">https://github.com/0x0funky/agent-sprite-forge</a></p>
+        <div class="badges"><span class="badge">再次入选</span></div>
+        
+        
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>Python</dd></div><div class="metric"><dt>Star 总数</dt><dd>15,933</dd></div><div class="metric"><dt>今日新增</dt><dd>+1,260</dd></div></dl>
+    <p class="as-recorded">榜单实录：Python · 15,933 stars · 今日 +1,260</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>面向编码代理的 2D 游戏素材与浏览器小游戏生成技能集，覆盖角色精灵图、动作帧、地图与多引擎导出流程。今日重返榜单第 1。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>核心思路是用确定性脚本接管抠图、尺寸对齐、帧序整理和地图导出，减少纯生成模型在像素一致性和精灵表拼接上的失真。每次小版本发布说明都会给出基于固定样本集的回归对比，体现较强的工程回归意识（样本回归数据来自发布说明自述）。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>适合独立游戏开发者或想参考“AI 代理 + 确定性素材管线”范式的工程师：即使不做游戏，也可以借鉴它把多语言文档、导出校验和回归测试纳入代理技能仓库的组织方式。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>再次入选且今晨发布新版本。12-29、12-30 曾连续展开，12-31 简要提及，当时最新版本为 v1.2.1。自昨日采集以来，默认分支新增超过 10 笔提交，并于 2027-01-01 03:33 CST 发布 v1.2.2：发布说明称合并了来自 9 位贡献者的 10 项改进，最新提交记录包括导出器将每个对象保留在独立对象层（#101）、新增土耳其语 README（#42）、补充各语言文档中的 Codex 安装说明与贡献指南。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据显示：仓库创建于 2026-04-24 CST，未归档，默认分支 main，许可证为 MIT，最近推送时间为 2027-01-01 03:33 CST，最新正式 Release 为 v1.2.2（2027-01-01 03:33 CST）。本报告未安装或运行该项目。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>已经用过 v1.2.1 的读者可直接对照 v1.2.2 发布说明与 PR #101 检查对象层导出改动是否影响现有引擎导入；首次接触者可先阅读一个导出脚本，了解其确定性后处理步骤。</p>
+  </section>
+  </article><article class="card pick" id="pick-6">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">6</div>
+      <div>
+        <h3><a href="https://github.com/shinyobjectz/raea" target="_blank" rel="noopener noreferrer">raea</a></h3>
+        <p class="repo"><a href="https://github.com/shinyobjectz/raea" target="_blank" rel="noopener noreferrer">https://github.com/shinyobjectz/raea</a></p>
+        <div class="badges"><span class="badge">再次入选</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://renderanything.ai" target="_blank" rel="noopener noreferrer">https://renderanything.ai</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>9,558</dd></div><div class="metric"><dt>今日新增</dt><dd>+318</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 9,558 stars · 今日 +318</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>README 自述为 Render Anything Engine，让 AI 代理用 TypeScript 编写并本地渲染视频、动效、3D 画面与小游戏。今日居榜单第 7。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>用代码描述时间轴、镜头与材质，使编码代理能像改前端代码一样迭代视觉产出，并通过命令行检查与渲染减少人工剪辑介入。发布说明亦明确标注该项目目前仍处于实验阶段。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>适合需要批量生成产品演示视频、动效卡片或程序化 3D 片段的开发者，可重点观察其 v0.3 重写后的 CLI 校验闭环（如 raea check）。因项目仍标为实验性且许可证非标准开源协议，暂不宜直接押注核心生产管线。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>12-30 展开时最新 Release 仍为 v0.2.0，之后 48 小时变化显著：12-30 12:04 CST 发布从零重写的 v0.3.0，12-31 04:19 CST 紧接着发布 v0.3.1（发布说明称改进了光线追踪画面与 GPU 加速，并减少代理产出成片的试错轮次）。v0.3.1 之后默认分支仍持续高频推进，截至 2027-01-01 06:55 CST 又新增至少 10 笔提交，涉及 raea check 支持按时长区间校验（#1050）、按字体文件渲染实体文字、补齐 easeIn 缓动以及本地读取文件实时重绘等。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据显示：仓库创建于 2026-10-19 CST，未归档，默认分支 main，最近推送时间为 2027-01-01 06:55 CST，最新正式 Release 为 v0.3.1（2026-12-31 04:19 CST）。GitHub API 许可证字段为 NOASSERTION（前次核对 README 徽章标注为 FSL-1.1-ALv2）。本报告未安装或运行该项目。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>先在仓库 Releases 页面对比 v0.3.0 与 v0.3.1 的变更说明，确认许可条款可接受后，在沙箱目录用官方最小示例测试一次代码生成与 raea check 校验流程。</p>
+  </section>
+  </article><article class="card pick" id="pick-7">
+    <header class="pick-head">
+      <div class="rank" aria-hidden="true">7</div>
+      <div>
+        <h3><a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener noreferrer">Firecrawl</a></h3>
+        <p class="repo"><a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener noreferrer">https://github.com/firecrawl/firecrawl</a></p>
+        <div class="badges"><span class="badge">再次入选</span></div>
+        
+        <p class="repo">项目站点（仓库给出的地址）：<a href="https://firecrawl.dev" target="_blank" rel="noopener noreferrer">https://firecrawl.dev</a></p>
+      </div>
+    </header>
+    <dl class="metrics"><div class="metric"><dt>语言</dt><dd>TypeScript</dd></div><div class="metric"><dt>Star 总数</dt><dd>227,357</dd></div><div class="metric"><dt>今日新增</dt><dd>+1,189</dd></div></dl>
+    <p class="as-recorded">榜单实录：TypeScript · 227,357 stars · 今日 +1,189</p>
+    <section class="block ">
+    <h4>用途</h4>
+    <p class="kicker">含项目自述</p>
+    <p>面向 AI 代理的网页抓取与结构化提取基础设施，将站点内容转换为适合大模型消费的 Markdown 与结构化数据。今日居榜单第 6。</p>
+  </section>
+    <section class="block ">
+    <h4>亮点</h4>
+    
+    <p>支持单页抓取、全站爬取、搜索与正文提取，并提供云端与自托管路径，适合作为代理检索与知识库入库的前置层（以上为项目自述）。昨日已介绍其整体能力，今日重点看默认分支的最新工程改动。</p>
+  </section>
+    <section class="block ">
+    <h4>对你的具体价值</h4>
+    
+    <p>对于已经在自托管或跟踪 Firecrawl 主分支的团队，这批提交直接涉及正文提取质量与 Postgres 查询性能，值得关注升级节奏；首次了解者可先从昨日已展开的整体架构入手，注意主仓库为 AGPL-3.0 协议。</p>
+  </section>
+    <section class="block ">
+    <h4>相对上次</h4>
+    <p class="kicker">再次入选时只写变化；没有变化就写没有变化</p>
+    <p>昨日（12-31）已展开。自昨日采集以来，默认分支又新增 7 笔提交：核心改动是将可选的 GBDT 正文裁剪器升级为 128 特征的 v2 版本（#6856）并补充隐藏 DOM 占比保护与空输出兜底；同时修复了 nuq-postgres 爬取收尾查询退化为嵌套循环计划的问题（#6868），并在 API 侧优化了运行中任务轮询时的额度读取共享（#6786）与抓取追踪负载大小（#6737）。</p>
+  </section>
+    
+    <section class="block fact">
+    <h4>已核对事实</h4>
+    <p class="kicker">不是从 star 数量推断的</p>
+    <p>GitHub 公开元数据显示：仓库创建于 2024-04-16 CST，未归档，默认分支 main，许可证为 AGPL-3.0，最近推送时间为 2027-01-01 04:42 CST，最新默认分支提交时间为 2026-12-31 22:57 CST；最新带说明的 GitHub Release 仍为 v2.11.0（2026-06-19 CST）。本报告未安装或运行该项目。</p>
+  </section>
+    <section class="block try">
+    <h4>试用建议</h4>
+    <p class="kicker">轻量、可停、不碰生产密钥</p>
+    <p>已自托管的团队可重点阅读 PR #6868（Postgres 收尾查询优化）与 #6856（正文裁剪器 v2），在测试库上对照抽样网页评估正文去噪效果与数据库负载变化。</p>
+  </section>
+  </article>
+    <section class="card" id="mentions">
+      <h2>其余上榜项目</h2>
+      <p class="kicker">点名，未展开。数字仍是采集当时的实录。</p>
+      <article class="mention">
+    <h3><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">mattpocock/skills</a></h3>
+    <p class="repo"><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">https://github.com/mattpocock/skills</a></p>
+    <p class="mention-metrics">Star 总数 363,592 · 今日新增 +1,489</p>
+    <p>榜单第 2。12-30 已展开、12-31 简要提及的工程向代理技能集合。与昨日相比无明显变化：默认分支仍停留在 2026-12-29 00:13 CST 的提交，最新 Release 仍为 v1.3.2。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener noreferrer">opendatalab/MinerU</a></h3>
+    <p class="repo"><a href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener noreferrer">https://github.com/opendatalab/MinerU</a></p>
+    <p class="mention-metrics">Star 总数 90,573 · 今日新增 +968</p>
+    <p>榜单第 4。昨日（12-31）已作为重点项目展开的复杂文档解析工具。自昨日采集以来默认分支无新增提交，最新正式 Release 仍为 mineru-4.5.8-released（2026-12-30 20:35 CST），无明显变化。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/soxoj/maigret" target="_blank" rel="noopener noreferrer">soxoj/maigret</a></h3>
+    <p class="repo"><a href="https://github.com/soxoj/maigret" target="_blank" rel="noopener noreferrer">https://github.com/soxoj/maigret</a></p>
+    <p class="mention-metrics">Star 总数 42,930 · 今日新增 +152</p>
+    <p>榜单第 5。按用户名在大量网站聚合公开档案的 OSINT 信息收集工具（MIT 协议，12-31 发布 v0.6.8），偏开源情报检索而非日常编码与研发效率场景，故仅作简要提及。</p>
+  </article><article class="mention">
+    <h3><a href="https://github.com/physicsdolphin/nv-uefi-unlocker" target="_blank" rel="noopener noreferrer">physicsdolphin/nv-uefi-unlocker</a></h3>
+    <p class="repo"><a href="https://github.com/physicsdolphin/nv-uefi-unlocker" target="_blank" rel="noopener noreferrer">https://github.com/physicsdolphin/nv-uefi-unlocker</a></p>
+    <p class="mention-metrics">Star 总数 7,763 · 今日新增 +1,774</p>
+    <p>榜单第 10。昨日已简要提及的 NVIDIA GPU UEFI 预驱动解锁工具（GPL-2.0）。近 24 小时默认分支继续有 ACPI 扫描修复与文档更新，最新预发布版仍为 v2.3.0-rc7；属小众硬件底层折腾方向且涉及固件风险，故不展开。</p>
+  </article>
+    </section>
+    <section class="card">
+      <h2>数据说明</h2>
+      <p>官方每日全语言榜单于 2027-01-01 08:25 CST（Asia/Shanghai）采集完成，共列出 11 个仓库（7 个展开精选 + 4 个简要提及，listedRepoCount=11）。各条目的编程语言、累计 star 与当日新增 star 均直接取自官方榜单原始记录；榜单页面不展示许可证，因此各展开项的 metrics 中均省略 license 字段，许可证信息均通过 GitHub 公开 API 核对并在已核对事实中注明（shinyobjectz/raea 的 API 许可证字段为 NOASSERTION，已同步注明前次核对的 README 徽章声明）。文中所有时间均已换算为 Asia/Shanghai（CST）。本次采集未克隆任何仓库、未执行任何仓库代码，也未调用额外模型或翻译 API。</p>
+      <p>语言、许可证、star 总数或今日新增如果当时没有记到，页面就留空，不补 0，也不写「未知」。</p>
+    </section>
+    <footer>
+      <nav aria-label="归档"><a href="../index.html">精选归档</a></nav>
+      <p>正式刊在 trending/2027-01-01/。根目录仍是 AI Builders Digest，不受本页影响。</p>
+    </footer>
+  </div>
+</body>
+</html>
